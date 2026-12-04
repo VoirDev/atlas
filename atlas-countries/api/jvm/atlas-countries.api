@@ -1,0 +1,61 @@
+public final class dev/voir/atlas/countries/Countries : dev/voir/atlas/Dataset, dev/voir/atlas/DatasetInstallation {
+	public static final field INSTANCE Ldev/voir/atlas/countries/Countries;
+	public fun getDataset ()Ldev/voir/atlas/Dataset;
+	public fun getName ()Ljava/lang/String;
+	public fun load (Ldev/voir/atlas/DatasetContext;)Ldev/voir/atlas/countries/CountryCatalog;
+	public synthetic fun load (Ldev/voir/atlas/DatasetContext;)Ljava/lang/Object;
+}
+
+public final class dev/voir/atlas/countries/CountriesKt {
+	public static final fun getCountries (Ldev/voir/atlas/Atlas;)Ldev/voir/atlas/countries/CountryCatalog;
+}
+
+public final class dev/voir/atlas/countries/Country {
+	public final fun getAlpha3Code ()Ljava/lang/String;
+	public final fun getCode-_jbdEDs ()Ljava/lang/String;
+	public final fun getCoordinates ()Ldev/voir/atlas/Coordinates;
+	public final fun getCurrencyCodes ()Ljava/util/List;
+	public final fun getFlagId-LvvaHsw ()Ljava/lang/String;
+	public final fun getName ()Ldev/voir/atlas/LocalizedName;
+	public final fun getNativeName ()Ljava/lang/String;
+	public final fun getNumericCode ()Ljava/lang/String;
+	public final fun getOfficialLanguageCodes ()Ljava/util/List;
+	public final fun getOtherLanguageCodes ()Ljava/util/List;
+	public final fun getPhoneCode ()Ljava/lang/String;
+	public final fun getRegionId-4Ft62QA ()Ljava/lang/String;
+	public final fun getSubregionId-LvRXz_I ()Ljava/lang/String;
+	public final fun getTimezoneIds ()Ljava/util/List;
+	public final fun getTopLevelDomain ()Ljava/lang/String;
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/voir/atlas/countries/CountryCatalog {
+	public final fun byCurrency (Ljava/lang/String;Ljava/lang/String;)Ljava/util/List;
+	public static synthetic fun byCurrency$default (Ldev/voir/atlas/countries/CountryCatalog;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Ljava/util/List;
+	public final fun byCurrency-J_U9Q7c (Ljava/lang/String;Ljava/lang/String;)Ljava/util/List;
+	public static synthetic fun byCurrency-J_U9Q7c$default (Ldev/voir/atlas/countries/CountryCatalog;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Ljava/util/List;
+	public final fun byLanguage (Ljava/lang/String;Ljava/lang/String;)Ljava/util/List;
+	public static synthetic fun byLanguage$default (Ldev/voir/atlas/countries/CountryCatalog;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Ljava/util/List;
+	public final fun byLanguage-ygWYnxA (Ljava/lang/String;Ljava/lang/String;)Ljava/util/List;
+	public static synthetic fun byLanguage-ygWYnxA$default (Ldev/voir/atlas/countries/CountryCatalog;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Ljava/util/List;
+	public final fun byRegion (Ljava/lang/String;Ljava/lang/String;)Ljava/util/List;
+	public static synthetic fun byRegion$default (Ldev/voir/atlas/countries/CountryCatalog;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Ljava/util/List;
+	public final fun byRegion-jzNa56k (Ljava/lang/String;Ljava/lang/String;)Ljava/util/List;
+	public static synthetic fun byRegion-jzNa56k$default (Ldev/voir/atlas/countries/CountryCatalog;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Ljava/util/List;
+	public final fun bySubregion (Ljava/lang/String;Ljava/lang/String;)Ljava/util/List;
+	public static synthetic fun bySubregion$default (Ldev/voir/atlas/countries/CountryCatalog;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Ljava/util/List;
+	public final fun bySubregion-_aQVUCo (Ljava/lang/String;Ljava/lang/String;)Ljava/util/List;
+	public static synthetic fun bySubregion-_aQVUCo$default (Ldev/voir/atlas/countries/CountryCatalog;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Ljava/util/List;
+	public final fun byTimezone (Ljava/lang/String;Ljava/lang/String;)Ljava/util/List;
+	public static synthetic fun byTimezone$default (Ldev/voir/atlas/countries/CountryCatalog;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Ljava/util/List;
+	public final fun byTimezone-4nPL8cU (Ljava/lang/String;Ljava/lang/String;)Ljava/util/List;
+	public static synthetic fun byTimezone-4nPL8cU$default (Ldev/voir/atlas/countries/CountryCatalog;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Ljava/util/List;
+	public final fun get (Ljava/lang/String;)Ldev/voir/atlas/countries/Country;
+	public final fun get-vcHlDVw (Ljava/lang/String;)Ldev/voir/atlas/countries/Country;
+	public final fun getAll ()Ljava/util/List;
+	public final fun search (Ljava/lang/String;Ljava/lang/Integer;)Ljava/util/List;
+	public static synthetic fun search$default (Ldev/voir/atlas/countries/CountryCatalog;Ljava/lang/String;Ljava/lang/Integer;ILjava/lang/Object;)Ljava/util/List;
+	public final fun sortedByName (Ljava/lang/String;)Ljava/util/List;
+	public static synthetic fun sortedByName$default (Ldev/voir/atlas/countries/CountryCatalog;Ljava/lang/String;ILjava/lang/Object;)Ljava/util/List;
+}
+

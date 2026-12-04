@@ -1,0 +1,30 @@
+#!/usr/bin/env bash
+# Decides whether the repository is safe to merge: builds and tests every module on every target
+# this host can build, stages the publications in build/local-maven, and builds samples/consumer
+# against them, and checks ci/release/packages lists every staged artifact and the atlas-v0 skill
+# names every public type. On macOS that is the whole repository; on Linux, Kotlin/Native skips the iOS
+# simulator tests and framework links, which ci/verify-apple runs.
+#
+# Environment: none.
+set -euo pipefail
+cd "$(dirname "$0")/.."
+
+./ci/check-docs-coverage
+
+echo "==> Build and test"
+./gradlew build --no-daemon
+
+echo "==> Stage publications"
+rm -rf build/local-maven
+./gradlew publishAllPublicationsToLocalReleaseRepository --no-daemon
+
+echo "==> Release inventory"
+staged="$(ls build/local-maven/dev/voir/atlas | grep -vE -- '-(android|iosarm64|iossimulatorarm64|js|jvm|wasm-js)$')"
+listed="$(grep -vE '^[[:space:]]*(#|$)' ci/release/packages | sort)"
+if [ "$staged" != "$listed" ]; then
+  diff <(echo "$listed") <(echo "$staged") || true
+  echo "ci/release/packages does not match the staged publications (< listed, > staged)." >&2
+  exit 1
+fi
+
+./ci/verify-consumer

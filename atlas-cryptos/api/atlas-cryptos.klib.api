@@ -1,0 +1,62 @@
+// Klib ABI Dump
+// Targets: [iosArm64, iosSimulatorArm64, js, wasmJs]
+// Rendering settings:
+// - Signature version: 2
+// - Show manifest properties: true
+// - Show declarations: true
+
+// Library unique name: <dev.voir.atlas:atlas-cryptos>
+final class dev.voir.atlas.cryptos/Crypto { // dev.voir.atlas.cryptos/Crypto|null[0]
+    final val code // dev.voir.atlas.cryptos/Crypto.code|{}code[0]
+        final fun <get-code>(): kotlin/String // dev.voir.atlas.cryptos/Crypto.code.<get-code>|<get-code>(){}[0]
+    final val decimalDigits // dev.voir.atlas.cryptos/Crypto.decimalDigits|{}decimalDigits[0]
+        final fun <get-decimalDigits>(): kotlin/Int // dev.voir.atlas.cryptos/Crypto.decimalDigits.<get-decimalDigits>|<get-decimalDigits>(){}[0]
+    final val description // dev.voir.atlas.cryptos/Crypto.description|{}description[0]
+        final fun <get-description>(): kotlin/String? // dev.voir.atlas.cryptos/Crypto.description.<get-description>|<get-description>(){}[0]
+    final val id // dev.voir.atlas.cryptos/Crypto.id|{}id[0]
+        final fun <get-id>(): dev.voir.atlas.cryptos/CryptoId // dev.voir.atlas.cryptos/Crypto.id.<get-id>|<get-id>(){}[0]
+    final val introducedYear // dev.voir.atlas.cryptos/Crypto.introducedYear|{}introducedYear[0]
+        final fun <get-introducedYear>(): kotlin/Int // dev.voir.atlas.cryptos/Crypto.introducedYear.<get-introducedYear>|<get-introducedYear>(){}[0]
+    final val logoId // dev.voir.atlas.cryptos/Crypto.logoId|{}logoId[0]
+        final fun <get-logoId>(): dev.voir.atlas/MediaAssetId? // dev.voir.atlas.cryptos/Crypto.logoId.<get-logoId>|<get-logoId>(){}[0]
+    final val name // dev.voir.atlas.cryptos/Crypto.name|{}name[0]
+        final fun <get-name>(): kotlin/String // dev.voir.atlas.cryptos/Crypto.name.<get-name>|<get-name>(){}[0]
+    final val popularity // dev.voir.atlas.cryptos/Crypto.popularity|{}popularity[0]
+        final fun <get-popularity>(): kotlin/Int // dev.voir.atlas.cryptos/Crypto.popularity.<get-popularity>|<get-popularity>(){}[0]
+    final val websiteUrl // dev.voir.atlas.cryptos/Crypto.websiteUrl|{}websiteUrl[0]
+        final fun <get-websiteUrl>(): kotlin/String? // dev.voir.atlas.cryptos/Crypto.websiteUrl.<get-websiteUrl>|<get-websiteUrl>(){}[0]
+
+    final fun toString(): kotlin/String // dev.voir.atlas.cryptos/Crypto.toString|toString(){}[0]
+}
+
+final class dev.voir.atlas.cryptos/CryptoCatalog { // dev.voir.atlas.cryptos/CryptoCatalog|null[0]
+    final val all // dev.voir.atlas.cryptos/CryptoCatalog.all|{}all[0]
+        final fun <get-all>(): kotlin.collections/List<dev.voir.atlas.cryptos/Crypto> // dev.voir.atlas.cryptos/CryptoCatalog.all.<get-all>|<get-all>(){}[0]
+
+    final fun get(dev.voir.atlas.cryptos/CryptoId): dev.voir.atlas.cryptos/Crypto? // dev.voir.atlas.cryptos/CryptoCatalog.get|get(dev.voir.atlas.cryptos.CryptoId){}[0]
+    final fun get(kotlin/String): dev.voir.atlas.cryptos/Crypto? // dev.voir.atlas.cryptos/CryptoCatalog.get|get(kotlin.String){}[0]
+    final fun search(kotlin/String, kotlin/Int? = ...): kotlin.collections/List<dev.voir.atlas.cryptos/Crypto> // dev.voir.atlas.cryptos/CryptoCatalog.search|search(kotlin.String;kotlin.Int?){}[0]
+}
+
+final value class dev.voir.atlas.cryptos/CryptoId { // dev.voir.atlas.cryptos/CryptoId|null[0]
+    constructor <init>(kotlin/String) // dev.voir.atlas.cryptos/CryptoId.<init>|<init>(kotlin.String){}[0]
+
+    final val value // dev.voir.atlas.cryptos/CryptoId.value|{}value[0]
+        final fun <get-value>(): kotlin/String // dev.voir.atlas.cryptos/CryptoId.value.<get-value>|<get-value>(){}[0]
+
+    final fun equals(kotlin/Any?): kotlin/Boolean // dev.voir.atlas.cryptos/CryptoId.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // dev.voir.atlas.cryptos/CryptoId.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // dev.voir.atlas.cryptos/CryptoId.toString|toString(){}[0]
+}
+
+final object dev.voir.atlas.cryptos/Cryptos : dev.voir.atlas/Dataset<dev.voir.atlas.cryptos/CryptoCatalog>, dev.voir.atlas/DatasetInstallation<dev.voir.atlas.cryptos/CryptoCatalog> { // dev.voir.atlas.cryptos/Cryptos|null[0]
+    final val dataset // dev.voir.atlas.cryptos/Cryptos.dataset|{}dataset[0]
+        final fun <get-dataset>(): dev.voir.atlas/Dataset<dev.voir.atlas.cryptos/CryptoCatalog> // dev.voir.atlas.cryptos/Cryptos.dataset.<get-dataset>|<get-dataset>(){}[0]
+    final val name // dev.voir.atlas.cryptos/Cryptos.name|{}name[0]
+        final fun <get-name>(): kotlin/String // dev.voir.atlas.cryptos/Cryptos.name.<get-name>|<get-name>(){}[0]
+
+    final fun load(dev.voir.atlas/DatasetContext): dev.voir.atlas.cryptos/CryptoCatalog // dev.voir.atlas.cryptos/Cryptos.load|load(dev.voir.atlas.DatasetContext){}[0]
+}
+
+final val dev.voir.atlas.cryptos/cryptos // dev.voir.atlas.cryptos/cryptos|@dev.voir.atlas.Atlas{}cryptos[0]
+    final fun (dev.voir.atlas/Atlas).<get-cryptos>(): dev.voir.atlas.cryptos/CryptoCatalog // dev.voir.atlas.cryptos/cryptos.<get-cryptos>|<get-cryptos>@dev.voir.atlas.Atlas(){}[0]

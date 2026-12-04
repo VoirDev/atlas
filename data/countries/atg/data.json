@@ -1,0 +1,253 @@
+{
+  "id": "AG",
+  "name": "Antigua and Barbuda",
+  "aliases": [
+    "Antigua & Barbuda"
+  ],
+  "nativeName": "Antigua and Barbuda",
+  "iso3": "ATG",
+  "numericCode": "028",
+  "phoneCode": "1",
+  "tld": ".ag",
+  "latitude": 17.05,
+  "longitude": -61.8,
+  "flagId": "ag",
+  "regionId": "americas",
+  "subregionId": "caribbean",
+  "currencyIds": [
+    "XCD"
+  ],
+  "timezoneIds": [
+    "America/Antigua"
+  ],
+  "officialLanguageIds": [
+    "en"
+  ],
+  "otherLanguageIds": [],
+  "translations": [
+    {
+      "locale": "ko",
+      "name": "앤티가 바부다"
+    },
+    {
+      "locale": "pt-BR",
+      "name": "Antígua e Barbuda"
+    },
+    {
+      "locale": "pt",
+      "name": "Antígua e Barbuda"
+    },
+    {
+      "locale": "nl",
+      "name": "Antigua en Barbuda"
+    },
+    {
+      "locale": "hr",
+      "name": "Antigva i Barbuda"
+    },
+    {
+      "locale": "fa",
+      "name": "آنتیگوا و باربودا"
+    },
+    {
+      "locale": "de",
+      "name": "Antigua und Barbuda",
+      "aliases": [
+        "Antigua & Barbuda"
+      ]
+    },
+    {
+      "locale": "es",
+      "name": "Antigua y Barbuda"
+    },
+    {
+      "locale": "fr",
+      "name": "Antigua-et-Barbuda",
+      "aliases": [
+        "Antigue-et-Barbude"
+      ]
+    },
+    {
+      "locale": "ja",
+      "name": "アンティグア・バーブーダ"
+    },
+    {
+      "locale": "it",
+      "name": "Antigua e Barbuda"
+    },
+    {
+      "locale": "zh-CN",
+      "name": "安提瓜和巴布达",
+      "aliases": [
+        "安巴"
+      ]
+    },
+    {
+      "locale": "tr",
+      "name": "Antigua ve Barbuda"
+    },
+    {
+      "locale": "ru",
+      "name": "Антигуа и Барбуда"
+    },
+    {
+      "locale": "uk",
+      "name": "Антигуа і Барбуда"
+    },
+    {
+      "locale": "pl",
+      "name": "Antigua i Barbuda"
+    }
+  ],
+  "states": [
+    {
+      "id": "AG-11",
+      "name": "Redonda",
+      "stateCode": "11",
+      "latitude": 16.938416,
+      "longitude": -62.3455148,
+      "type": "dependency",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "AG-07",
+      "name": "Saint Peter",
+      "stateCode": "07",
+      "latitude": null,
+      "longitude": null,
+      "type": "parish",
+      "translations": [],
+      "cities": [
+        {
+          "id": 142,
+          "name": "All Saints",
+          "latitude": 17.06671,
+          "longitude": -61.79303,
+          "translations": []
+        },
+        {
+          "id": 147,
+          "name": "Parham",
+          "latitude": 17.09682,
+          "longitude": -61.77046,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "AG-06",
+      "name": "Saint Paul",
+      "stateCode": "06",
+      "latitude": null,
+      "longitude": null,
+      "type": "parish",
+      "translations": [],
+      "cities": [
+        {
+          "id": 145,
+          "name": "Falmouth",
+          "latitude": 17.02741,
+          "longitude": -61.78136,
+          "translations": []
+        },
+        {
+          "id": 146,
+          "name": "Liberta",
+          "latitude": 17.04141,
+          "longitude": -61.79052,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "AG-04",
+      "name": "Saint John",
+      "stateCode": "04",
+      "latitude": null,
+      "longitude": null,
+      "type": "parish",
+      "translations": [],
+      "cities": [
+        {
+          "id": 149,
+          "name": "Potters Village",
+          "latitude": 17.11337,
+          "longitude": -61.81962,
+          "translations": []
+        },
+        {
+          "id": 150,
+          "name": "Saint John’s",
+          "latitude": 17.12096,
+          "longitude": -61.84329,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "AG-05",
+      "name": "Saint Mary",
+      "stateCode": "05",
+      "latitude": null,
+      "longitude": null,
+      "type": "parish",
+      "translations": [],
+      "cities": [
+        {
+          "id": 143,
+          "name": "Bolands",
+          "latitude": 17.06565,
+          "longitude": -61.87466,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "AG-10",
+      "name": "Barbuda",
+      "stateCode": "10",
+      "latitude": 17.6266242,
+      "longitude": -61.7713028,
+      "type": "dependency",
+      "translations": [],
+      "cities": [
+        {
+          "id": 144,
+          "name": "Codrington",
+          "latitude": 17.63333,
+          "longitude": -61.83333,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "AG-03",
+      "name": "Saint George",
+      "stateCode": "03",
+      "latitude": null,
+      "longitude": null,
+      "type": "parish",
+      "translations": [],
+      "cities": [
+        {
+          "id": 148,
+          "name": "Piggotts",
+          "latitude": 17.11667,
+          "longitude": -61.8,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "AG-08",
+      "name": "Saint Philip",
+      "stateCode": "08",
+      "latitude": 40.4368258,
+      "longitude": -80.0685532,
+      "type": "parish",
+      "translations": [],
+      "cities": []
+    }
+  ]
+}

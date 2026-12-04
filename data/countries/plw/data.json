@@ -1,0 +1,398 @@
+{
+  "id": "PW",
+  "name": "Palau",
+  "aliases": [
+    "Republic of Palau"
+  ],
+  "nativeName": "Palau",
+  "iso3": "PLW",
+  "numericCode": "585",
+  "phoneCode": "680",
+  "tld": ".pw",
+  "latitude": 7.5,
+  "longitude": 134.5,
+  "flagId": "pw",
+  "regionId": "oceania",
+  "subregionId": "micronesia",
+  "currencyIds": [
+    "USD"
+  ],
+  "timezoneIds": [
+    "Pacific/Palau"
+  ],
+  "officialLanguageIds": [
+    "en"
+  ],
+  "otherLanguageIds": [],
+  "translations": [
+    {
+      "locale": "ko",
+      "name": "팔라우"
+    },
+    {
+      "locale": "pt-BR",
+      "name": "Palau"
+    },
+    {
+      "locale": "pt",
+      "name": "Palau"
+    },
+    {
+      "locale": "nl",
+      "name": "Palau",
+      "aliases": [
+        "Republiek Palau"
+      ]
+    },
+    {
+      "locale": "hr",
+      "name": "Palau"
+    },
+    {
+      "locale": "fa",
+      "name": "پالائو"
+    },
+    {
+      "locale": "de",
+      "name": "Palau"
+    },
+    {
+      "locale": "es",
+      "name": "Palaos",
+      "aliases": [
+        "Palau",
+        "República de Palaos"
+      ]
+    },
+    {
+      "locale": "fr",
+      "name": "Palaos",
+      "aliases": [
+        "Palau"
+      ]
+    },
+    {
+      "locale": "ja",
+      "name": "パラオ",
+      "aliases": [
+        "パラオ共和国"
+      ]
+    },
+    {
+      "locale": "it",
+      "name": "Palau"
+    },
+    {
+      "locale": "zh-CN",
+      "name": "帕劳"
+    },
+    {
+      "locale": "tr",
+      "name": "Palau"
+    },
+    {
+      "locale": "ru",
+      "name": "Палау",
+      "aliases": [
+        "Республика Палау"
+      ]
+    },
+    {
+      "locale": "uk",
+      "name": "Палау"
+    },
+    {
+      "locale": "pl",
+      "name": "Palau"
+    }
+  ],
+  "states": [
+    {
+      "id": "PW-350",
+      "name": "Peleliu",
+      "stateCode": "350",
+      "latitude": 7.0022906,
+      "longitude": 134.2431628,
+      "type": "state",
+      "translations": [],
+      "cities": [
+        {
+          "id": 89703,
+          "name": "Kloulklubed",
+          "latitude": 7.04192,
+          "longitude": 134.25561,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "PW-222",
+      "name": "Ngardmau",
+      "stateCode": "222",
+      "latitude": 7.5850486,
+      "longitude": 134.5596089,
+      "type": "state",
+      "translations": [],
+      "cities": [
+        {
+          "id": 89708,
+          "name": "Ngardmau",
+          "latitude": 7.60986,
+          "longitude": 134.5744,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "PW-004",
+      "name": "Airai",
+      "stateCode": "004",
+      "latitude": 7.3966118,
+      "longitude": 134.5690225,
+      "type": "state",
+      "translations": [],
+      "cities": [
+        {
+          "id": 89712,
+          "name": "Ngetkib",
+          "latitude": 7.36451,
+          "longitude": 134.51484,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "PW-050",
+      "name": "Hatohobei",
+      "stateCode": "050",
+      "latitude": 3.0070658,
+      "longitude": 131.1237781,
+      "type": "state",
+      "translations": [],
+      "cities": [
+        {
+          "id": 89714,
+          "name": "Tobi Village",
+          "latitude": 3.00488,
+          "longitude": 131.12168,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "PW-212",
+      "name": "Melekeok",
+      "stateCode": "212",
+      "latitude": 7.5150286,
+      "longitude": 134.5972518,
+      "type": "state",
+      "translations": [],
+      "cities": [
+        {
+          "id": 89706,
+          "name": "Melekeok Village",
+          "latitude": 7.49567,
+          "longitude": 134.63671,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "PW-224",
+      "name": "Ngatpang",
+      "stateCode": "224",
+      "latitude": 7.4710994,
+      "longitude": 134.5266466,
+      "type": "state",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "PW-150",
+      "name": "Koror",
+      "stateCode": "150",
+      "latitude": 7.3375646,
+      "longitude": 134.4889469,
+      "type": "state",
+      "translations": [],
+      "cities": [
+        {
+          "id": 89704,
+          "name": "Koror",
+          "latitude": 7.33978,
+          "longitude": 134.47326,
+          "translations": []
+        },
+        {
+          "id": 89705,
+          "name": "Koror Town",
+          "latitude": 7.34257,
+          "longitude": 134.47888,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "PW-218",
+      "name": "Ngarchelong",
+      "stateCode": "218",
+      "latitude": 7.7105469,
+      "longitude": 134.6301646,
+      "type": "state",
+      "translations": [],
+      "cities": [
+        {
+          "id": 89707,
+          "name": "Mengellang",
+          "latitude": 7.6957,
+          "longitude": 134.63054,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "PW-228",
+      "name": "Ngiwal",
+      "stateCode": "228",
+      "latitude": 7.5614764,
+      "longitude": 134.6160619,
+      "type": "state",
+      "translations": [],
+      "cities": [
+        {
+          "id": 89711,
+          "name": "Ngerkeai",
+          "latitude": 7.55456,
+          "longitude": 134.63612,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "PW-370",
+      "name": "Sonsorol",
+      "stateCode": "370",
+      "latitude": 5.3268119,
+      "longitude": 132.2239117,
+      "type": "state",
+      "translations": [],
+      "cities": [
+        {
+          "id": 89713,
+          "name": "Sonsorol Village",
+          "latitude": 5.32608,
+          "longitude": 132.21943,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "PW-226",
+      "name": "Ngchesar",
+      "stateCode": "226",
+      "latitude": 7.452328,
+      "longitude": 134.5784342,
+      "type": "state",
+      "translations": [],
+      "cities": [
+        {
+          "id": 89710,
+          "name": "Ngchesar Hamlet",
+          "latitude": 7.46932,
+          "longitude": 134.60991,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "PW-214",
+      "name": "Ngaraard",
+      "stateCode": "214",
+      "latitude": 7.60794,
+      "longitude": 134.6348645,
+      "type": "state",
+      "translations": [],
+      "cities": [
+        {
+          "id": 89715,
+          "name": "Ulimang",
+          "latitude": 7.62416,
+          "longitude": 134.64208,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "PW-010",
+      "name": "Angaur",
+      "stateCode": "010",
+      "latitude": 6.909223,
+      "longitude": 134.1387934,
+      "type": "state",
+      "translations": [],
+      "cities": [
+        {
+          "id": 89700,
+          "name": "Angaur State",
+          "latitude": 6.90601,
+          "longitude": 134.12997,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "PW-100",
+      "name": "Kayangel",
+      "stateCode": "100",
+      "latitude": 8.07,
+      "longitude": 134.702778,
+      "type": "state",
+      "translations": [],
+      "cities": [
+        {
+          "id": 89702,
+          "name": "Kayangel",
+          "latitude": 8.08228,
+          "longitude": 134.71725,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "PW-002",
+      "name": "Aimeliik",
+      "stateCode": "002",
+      "latitude": 7.4455859,
+      "longitude": 134.5030878,
+      "type": "state",
+      "translations": [],
+      "cities": [
+        {
+          "id": 89709,
+          "name": "Ngchemiangel",
+          "latitude": 7.44613,
+          "longitude": 134.47678,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "PW-227",
+      "name": "Ngeremlengui",
+      "stateCode": "227",
+      "latitude": 7.5198397,
+      "longitude": 134.5596089,
+      "type": "state",
+      "translations": [],
+      "cities": [
+        {
+          "id": 89701,
+          "name": "Imeong Hamlet",
+          "latitude": 7.53134,
+          "longitude": 134.52713,
+          "translations": []
+        }
+      ]
+    }
+  ]
+}

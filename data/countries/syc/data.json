@@ -1,0 +1,438 @@
+{
+  "id": "SC",
+  "name": "Seychelles",
+  "aliases": [
+    "Republic of Seychelles"
+  ],
+  "nativeName": "Seychelles",
+  "iso3": "SYC",
+  "numericCode": "690",
+  "phoneCode": "248",
+  "tld": ".sc",
+  "latitude": -4.58333333,
+  "longitude": 55.66666666,
+  "flagId": "sc",
+  "regionId": "africa",
+  "subregionId": "eastern-africa",
+  "currencyIds": [
+    "SCR"
+  ],
+  "timezoneIds": [
+    "Indian/Mahe"
+  ],
+  "officialLanguageIds": [
+    "en",
+    "fr"
+  ],
+  "otherLanguageIds": [],
+  "translations": [
+    {
+      "locale": "ko",
+      "name": "세이셸"
+    },
+    {
+      "locale": "pt-BR",
+      "name": "Seicheles"
+    },
+    {
+      "locale": "pt",
+      "name": "Seicheles",
+      "aliases": [
+        "Seychelles",
+        "República das Seychelles"
+      ]
+    },
+    {
+      "locale": "nl",
+      "name": "Seychellen",
+      "aliases": [
+        "Republiek der Seychellen"
+      ]
+    },
+    {
+      "locale": "hr",
+      "name": "Sejšeli"
+    },
+    {
+      "locale": "fa",
+      "name": "سیشل"
+    },
+    {
+      "locale": "de",
+      "name": "Seychellen",
+      "aliases": [
+        "Republik der Seychellen",
+        "Republik Seychellen"
+      ]
+    },
+    {
+      "locale": "es",
+      "name": "Seychelles",
+      "aliases": [
+        "República de las Seychelles"
+      ]
+    },
+    {
+      "locale": "fr",
+      "name": "Seychelles",
+      "aliases": [
+        "République des Seychelles"
+      ]
+    },
+    {
+      "locale": "ja",
+      "name": "セーシェル",
+      "aliases": [
+        "セーシェル共和国",
+        "セイシェル"
+      ]
+    },
+    {
+      "locale": "it",
+      "name": "Seychelles",
+      "aliases": [
+        "Seicelle"
+      ]
+    },
+    {
+      "locale": "zh-CN",
+      "name": "塞舌尔"
+    },
+    {
+      "locale": "tr",
+      "name": "Seyşeller",
+      "aliases": [
+        "Seyşeller Cumhuriyeti"
+      ]
+    },
+    {
+      "locale": "ru",
+      "name": "Сейшельские острова",
+      "aliases": [
+        "Сейшельские о-ва",
+        "Республика Сейшельские Острова",
+        "Сейшелы"
+      ]
+    },
+    {
+      "locale": "uk",
+      "name": "Сейшельські острови",
+      "aliases": [
+        "Республіка Сейшельські Острови"
+      ]
+    },
+    {
+      "locale": "pl",
+      "name": "Seszele",
+      "aliases": [
+        "Republika Seszeli"
+      ]
+    }
+  ],
+  "states": [
+    {
+      "id": "SC-17",
+      "name": "Mont Buxton",
+      "stateCode": "17",
+      "latitude": -4.6166667,
+      "longitude": 55.4457768,
+      "type": "district",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "SC-15",
+      "name": "La Digue",
+      "stateCode": "15",
+      "latitude": 49.7666922,
+      "longitude": -97.1546629,
+      "type": "district",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "SC-22",
+      "name": "Saint Louis",
+      "stateCode": "22",
+      "latitude": 38.6270025,
+      "longitude": -90.1994042,
+      "type": "district",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "SC-06",
+      "name": "Baie Lazare",
+      "stateCode": "06",
+      "latitude": -4.7482525,
+      "longitude": 55.4859363,
+      "type": "district",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "SC-18",
+      "name": "Mont Fleuri",
+      "stateCode": "18",
+      "latitude": -4.6356543,
+      "longitude": 55.4554688,
+      "type": "district",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "SC-24",
+      "name": "Les Mamelles",
+      "stateCode": "24",
+      "latitude": 38.8250505,
+      "longitude": -90.4834517,
+      "type": "district",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "SC-13",
+      "name": "Grand'Anse Mahé",
+      "stateCode": "13",
+      "latitude": -4.677392,
+      "longitude": 55.463777,
+      "type": "district",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "SC-25",
+      "name": "Roche Caiman",
+      "stateCode": "25",
+      "latitude": -4.6396028,
+      "longitude": 55.4679315,
+      "type": "district",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "SC-05",
+      "name": "Anse Royale",
+      "stateCode": "05",
+      "latitude": -4.7407988,
+      "longitude": 55.5081012,
+      "type": "district",
+      "translations": [],
+      "cities": [
+        {
+          "id": 102907,
+          "name": "Anse Royale",
+          "latitude": -4.73333,
+          "longitude": 55.51667,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "SC-12",
+      "name": "Glacis",
+      "stateCode": "12",
+      "latitude": 47.1157303,
+      "longitude": -70.3028183,
+      "type": "district",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "SC-14",
+      "name": "Grand'Anse Praslin",
+      "stateCode": "14",
+      "latitude": -4.3176219,
+      "longitude": 55.7078363,
+      "type": "district",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "SC-10",
+      "name": "Bel Ombre",
+      "stateCode": "10",
+      "latitude": -20.5010095,
+      "longitude": 57.4259624,
+      "type": "district",
+      "translations": [],
+      "cities": [
+        {
+          "id": 102909,
+          "name": "Bel Ombre",
+          "latitude": -4.61667,
+          "longitude": 55.41667,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "SC-01",
+      "name": "Anse-aux-Pins",
+      "stateCode": "01",
+      "latitude": -4.6900443,
+      "longitude": 55.5150289,
+      "type": "district",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "SC-21",
+      "name": "Port Glaud",
+      "stateCode": "21",
+      "latitude": -4.6488523,
+      "longitude": 55.4194753,
+      "type": "district",
+      "translations": [],
+      "cities": [
+        {
+          "id": 102911,
+          "name": "Port Glaud",
+          "latitude": -4.66667,
+          "longitude": 55.41667,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "SC-04",
+      "name": "Au Cap",
+      "stateCode": "04",
+      "latitude": -4.7059723,
+      "longitude": 55.5081012,
+      "type": "district",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "SC-23",
+      "name": "Takamaka",
+      "stateCode": "23",
+      "latitude": 37.9645917,
+      "longitude": -1.2217727,
+      "type": "district",
+      "translations": [],
+      "cities": [
+        {
+          "id": 102912,
+          "name": "Takamaka",
+          "latitude": -4.76667,
+          "longitude": 55.5,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "SC-20",
+      "name": "Pointe La Rue",
+      "stateCode": "20",
+      "latitude": -4.680489,
+      "longitude": 55.5191857,
+      "type": "district",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "SC-19",
+      "name": "Plaisance",
+      "stateCode": "19",
+      "latitude": 45.607095,
+      "longitude": -75.1142745,
+      "type": "district",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "SC-08",
+      "name": "Beau Vallon",
+      "stateCode": "08",
+      "latitude": -4.6210967,
+      "longitude": 55.4277802,
+      "type": "district",
+      "translations": [],
+      "cities": [
+        {
+          "id": 102908,
+          "name": "Beau Vallon",
+          "latitude": -4.62091,
+          "longitude": 55.43015,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "SC-02",
+      "name": "Anse Boileau",
+      "stateCode": "02",
+      "latitude": -4.7047268,
+      "longitude": 55.4859363,
+      "type": "district",
+      "translations": [],
+      "cities": [
+        {
+          "id": 102906,
+          "name": "Anse Boileau",
+          "latitude": -4.71667,
+          "longitude": 55.48333,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "SC-07",
+      "name": "Baie Sainte Anne",
+      "stateCode": "07",
+      "latitude": 47.05259,
+      "longitude": -64.9524579,
+      "type": "district",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "SC-09",
+      "name": "Bel Air",
+      "stateCode": "09",
+      "latitude": 34.1002455,
+      "longitude": -118.459463,
+      "type": "district",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "SC-16",
+      "name": "La Rivière Anglaise",
+      "stateCode": "16",
+      "latitude": -4.610615,
+      "longitude": 55.4540841,
+      "type": "district",
+      "translations": [],
+      "cities": [
+        {
+          "id": 102913,
+          "name": "Victoria",
+          "latitude": -4.62001,
+          "longitude": 55.45501,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "SC-11",
+      "name": "Cascade",
+      "stateCode": "11",
+      "latitude": 44.5162821,
+      "longitude": -116.0417983,
+      "type": "district",
+      "translations": [],
+      "cities": [
+        {
+          "id": 102910,
+          "name": "Cascade",
+          "latitude": -4.66667,
+          "longitude": 55.5,
+          "translations": []
+        }
+      ]
+    }
+  ]
+}

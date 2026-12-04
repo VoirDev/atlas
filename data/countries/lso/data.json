@@ -1,0 +1,316 @@
+{
+  "id": "LS",
+  "name": "Lesotho",
+  "aliases": [
+    "Kingdom of Lesotho"
+  ],
+  "nativeName": "Lesotho",
+  "iso3": "LSO",
+  "numericCode": "426",
+  "phoneCode": "266",
+  "tld": ".ls",
+  "latitude": -29.5,
+  "longitude": 28.5,
+  "flagId": "ls",
+  "regionId": "africa",
+  "subregionId": "southern-africa",
+  "currencyIds": [
+    "LSL"
+  ],
+  "timezoneIds": [
+    "Africa/Maseru"
+  ],
+  "officialLanguageIds": [
+    "en",
+    "st"
+  ],
+  "otherLanguageIds": [],
+  "translations": [
+    {
+      "locale": "ko",
+      "name": "레소토"
+    },
+    {
+      "locale": "pt-BR",
+      "name": "Lesoto"
+    },
+    {
+      "locale": "pt",
+      "name": "Lesoto"
+    },
+    {
+      "locale": "nl",
+      "name": "Lesotho",
+      "aliases": [
+        "Koninkrijk Lesotho"
+      ]
+    },
+    {
+      "locale": "hr",
+      "name": "Lesoto"
+    },
+    {
+      "locale": "fa",
+      "name": "لسوتو"
+    },
+    {
+      "locale": "de",
+      "name": "Lesotho"
+    },
+    {
+      "locale": "es",
+      "name": "Lesoto",
+      "aliases": [
+        "Lesotho",
+        "Reino de Lesotho",
+        "Reino de Lesoto"
+      ]
+    },
+    {
+      "locale": "fr",
+      "name": "Lesotho"
+    },
+    {
+      "locale": "ja",
+      "name": "レソト",
+      "aliases": [
+        "レソト王国"
+      ]
+    },
+    {
+      "locale": "it",
+      "name": "Lesotho",
+      "aliases": [
+        "Regno del Lesotho"
+      ]
+    },
+    {
+      "locale": "zh-CN",
+      "name": "莱索托",
+      "aliases": [
+        "莱索托王国"
+      ]
+    },
+    {
+      "locale": "tr",
+      "name": "Lesotho",
+      "aliases": [
+        "Lesotho Krallığı"
+      ]
+    },
+    {
+      "locale": "ru",
+      "name": "Лесото",
+      "aliases": [
+        "Королевство Лесото"
+      ]
+    },
+    {
+      "locale": "uk",
+      "name": "Лесото",
+      "aliases": [
+        "Королівство Лесото"
+      ]
+    },
+    {
+      "locale": "pl",
+      "name": "Lesotho"
+    }
+  ],
+  "states": [
+    {
+      "id": "LS-E",
+      "name": "Mafeteng",
+      "stateCode": "E",
+      "latitude": -29.8041008,
+      "longitude": 27.5026174,
+      "type": "district",
+      "translations": [],
+      "cities": [
+        {
+          "id": 66566,
+          "name": "Mafeteng",
+          "latitude": -29.82299,
+          "longitude": 27.23744,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "LS-F",
+      "name": "Mohale's Hoek",
+      "stateCode": "F",
+      "latitude": -30.1425917,
+      "longitude": 27.4673845,
+      "type": "district",
+      "translations": [],
+      "cities": [
+        {
+          "id": 66569,
+          "name": "Mohale’s Hoek",
+          "latitude": -30.15137,
+          "longitude": 27.47691,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "LS-J",
+      "name": "Mokhotlong",
+      "stateCode": "J",
+      "latitude": -29.2573193,
+      "longitude": 28.9528645,
+      "type": "district",
+      "translations": [],
+      "cities": [
+        {
+          "id": 66570,
+          "name": "Mokhotlong",
+          "latitude": -29.28939,
+          "longitude": 29.06751,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "LS-H",
+      "name": "Qacha's Nek",
+      "stateCode": "H",
+      "latitude": -30.1114565,
+      "longitude": 28.678979,
+      "type": "district",
+      "translations": [],
+      "cities": [
+        {
+          "id": 66572,
+          "name": "Qacha’s Nek",
+          "latitude": -30.11537,
+          "longitude": 28.68936,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "LS-C",
+      "name": "Leribe",
+      "stateCode": "C",
+      "latitude": -28.8638065,
+      "longitude": 28.0478826,
+      "type": "district",
+      "translations": [],
+      "cities": [
+        {
+          "id": 66565,
+          "name": "Leribe",
+          "latitude": -28.87185,
+          "longitude": 28.04501,
+          "translations": []
+        },
+        {
+          "id": 66567,
+          "name": "Maputsoe",
+          "latitude": -28.8866,
+          "longitude": 27.89915,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "LS-G",
+      "name": "Quthing",
+      "stateCode": "G",
+      "latitude": -30.4015687,
+      "longitude": 27.7080133,
+      "type": "district",
+      "translations": [],
+      "cities": [
+        {
+          "id": 66573,
+          "name": "Quthing",
+          "latitude": -30.40001,
+          "longitude": 27.70027,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "LS-A",
+      "name": "Maseru",
+      "stateCode": "A",
+      "latitude": -29.516565,
+      "longitude": 27.8311428,
+      "type": "district",
+      "translations": [],
+      "cities": [
+        {
+          "id": 66568,
+          "name": "Maseru",
+          "latitude": -29.31667,
+          "longitude": 27.48333,
+          "translations": []
+        },
+        {
+          "id": 66571,
+          "name": "Nako",
+          "latitude": -29.61667,
+          "longitude": 27.76667,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "LS-B",
+      "name": "Butha-Buthe",
+      "stateCode": "B",
+      "latitude": -28.7653754,
+      "longitude": 28.2468148,
+      "type": "district",
+      "translations": [],
+      "cities": [
+        {
+          "id": 66564,
+          "name": "Butha-Buthe",
+          "latitude": -28.76659,
+          "longitude": 28.24937,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "LS-D",
+      "name": "Berea",
+      "stateCode": "D",
+      "latitude": 41.3661614,
+      "longitude": -81.8543026,
+      "type": "district",
+      "translations": [],
+      "cities": [
+        {
+          "id": 66574,
+          "name": "Teyateyaneng",
+          "latitude": -29.14719,
+          "longitude": 27.74895,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "LS-K",
+      "name": "Thaba-Tseka",
+      "stateCode": "K",
+      "latitude": -29.5238975,
+      "longitude": 28.6089752,
+      "type": "district",
+      "translations": [],
+      "cities": [
+        {
+          "id": 66575,
+          "name": "Thaba-Tseka",
+          "latitude": -29.52204,
+          "longitude": 28.6084,
+          "translations": []
+        }
+      ]
+    }
+  ]
+}

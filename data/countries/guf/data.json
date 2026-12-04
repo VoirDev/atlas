@@ -1,0 +1,104 @@
+{
+  "id": "GF",
+  "name": "French Guiana",
+  "aliases": [],
+  "nativeName": "Guyane française",
+  "iso3": "GUF",
+  "numericCode": "254",
+  "phoneCode": "594",
+  "tld": ".gf",
+  "latitude": 4,
+  "longitude": -53,
+  "flagId": "gf",
+  "regionId": "americas",
+  "subregionId": "south-america",
+  "currencyIds": [
+    "EUR"
+  ],
+  "timezoneIds": [
+    "America/Cayenne"
+  ],
+  "officialLanguageIds": [
+    "fr"
+  ],
+  "otherLanguageIds": [],
+  "translations": [
+    {
+      "locale": "ko",
+      "name": "프랑스령 기아나"
+    },
+    {
+      "locale": "pt-BR",
+      "name": "Guiana Francesa"
+    },
+    {
+      "locale": "pt",
+      "name": "Guiana Francesa"
+    },
+    {
+      "locale": "nl",
+      "name": "Frans-Guyana"
+    },
+    {
+      "locale": "hr",
+      "name": "Francuska Gvajana",
+      "aliases": [
+        "Francuska Gijana"
+      ]
+    },
+    {
+      "locale": "fa",
+      "name": "گویان فرانسه"
+    },
+    {
+      "locale": "de",
+      "name": "Französisch-Guayana"
+    },
+    {
+      "locale": "es",
+      "name": "Guayana Francesa"
+    },
+    {
+      "locale": "fr",
+      "name": "Guyane française",
+      "aliases": [
+        "Guyane"
+      ]
+    },
+    {
+      "locale": "ja",
+      "name": "フランス領ギアナ",
+      "aliases": [
+        "仏領ギアナ"
+      ]
+    },
+    {
+      "locale": "it",
+      "name": "Guyana Francese",
+      "aliases": [
+        "Guiana francese"
+      ]
+    },
+    {
+      "locale": "zh-CN",
+      "name": "法属圭亚那"
+    },
+    {
+      "locale": "tr",
+      "name": "Fransız Guyanası"
+    },
+    {
+      "locale": "ru",
+      "name": "Французская Гвиана"
+    },
+    {
+      "locale": "uk",
+      "name": "Французька Гвіана"
+    },
+    {
+      "locale": "pl",
+      "name": "Gujana Francuska"
+    }
+  ],
+  "states": []
+}

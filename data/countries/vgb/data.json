@@ -1,0 +1,120 @@
+{
+  "id": "VG",
+  "name": "British Virgin Islands",
+  "aliases": [
+    "B.V.I."
+  ],
+  "nativeName": "British Virgin Islands",
+  "iso3": "VGB",
+  "numericCode": "092",
+  "phoneCode": "1",
+  "tld": ".vg",
+  "latitude": 18.431383,
+  "longitude": -64.62305,
+  "flagId": "vg",
+  "regionId": "americas",
+  "subregionId": "caribbean",
+  "currencyIds": [
+    "USD"
+  ],
+  "timezoneIds": [
+    "America/Tortola"
+  ],
+  "officialLanguageIds": [
+    "en"
+  ],
+  "otherLanguageIds": [],
+  "translations": [
+    {
+      "locale": "ko",
+      "name": "영국령 버진아일랜드",
+      "aliases": [
+        "영국령 버진 제도"
+      ]
+    },
+    {
+      "locale": "pt-BR",
+      "name": "Ilhas Virgens Britânicas"
+    },
+    {
+      "locale": "pt",
+      "name": "Ilhas Virgens Britânicas",
+      "aliases": [
+        "BVI"
+      ]
+    },
+    {
+      "locale": "nl",
+      "name": "Britse Maagdeneilanden"
+    },
+    {
+      "locale": "hr",
+      "name": "Britanski Djevičanski Otoci"
+    },
+    {
+      "locale": "fa",
+      "name": "جزایر ویرجین بریتانیا",
+      "aliases": [
+        "جزایر ویرجین انگلستان"
+      ]
+    },
+    {
+      "locale": "de",
+      "name": "Britische Jungferninseln"
+    },
+    {
+      "locale": "es",
+      "name": "Islas Vírgenes Británicas"
+    },
+    {
+      "locale": "fr",
+      "name": "Îles Vierges britanniques",
+      "aliases": [
+        "BVI"
+      ]
+    },
+    {
+      "locale": "ja",
+      "name": "イギリス領ヴァージン諸島",
+      "aliases": [
+        "英領ヴァージン諸島",
+        "イギリス領バージン諸島"
+      ]
+    },
+    {
+      "locale": "it",
+      "name": "Isole Vergini Britanniche"
+    },
+    {
+      "locale": "zh-CN",
+      "name": "英属维尔京群岛"
+    },
+    {
+      "locale": "tr",
+      "name": "Britanya Virjin Adaları",
+      "aliases": [
+        "Britanya Virgin Adaları",
+        "İngiliz Virgin Adaları"
+      ]
+    },
+    {
+      "locale": "ru",
+      "name": "Британские Виргинские острова",
+      "aliases": [
+        "Виргинские о-ва (Великобритания)"
+      ]
+    },
+    {
+      "locale": "uk",
+      "name": "Британські Віргінські острови",
+      "aliases": [
+        "Британські Вірджинські острови"
+      ]
+    },
+    {
+      "locale": "pl",
+      "name": "Brytyjskie Wyspy Dziewicze"
+    }
+  ],
+  "states": []
+}

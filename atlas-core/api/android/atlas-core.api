@@ -1,0 +1,263 @@
+public final class dev/voir/atlas/Atlas {
+	public final fun get (Ldev/voir/atlas/Dataset;)Ljava/lang/Object;
+	public final fun getDataVersion ()Ldev/voir/atlas/DataVersion;
+	public final fun getLocales ()Ldev/voir/atlas/TranslationLocales;
+	public final fun isInstalled (Ldev/voir/atlas/Dataset;)Z
+}
+
+public final class dev/voir/atlas/AtlasBuilder {
+	public final fun assetBaseUrl (Ljava/lang/String;)V
+	public final fun install (Ldev/voir/atlas/DatasetInstallation;)V
+	public final fun locales ([Ljava/lang/String;)V
+}
+
+public abstract interface annotation class dev/voir/atlas/AtlasInternalApi : java/lang/annotation/Annotation {
+}
+
+public final class dev/voir/atlas/AtlasKt {
+	public static final fun Atlas (Lkotlin/jvm/functions/Function1;)Ldev/voir/atlas/Atlas;
+}
+
+public final class dev/voir/atlas/Coordinates {
+	public fun <init> (DD)V
+	public final fun component1 ()D
+	public final fun component2 ()D
+	public final fun copy (DD)Ldev/voir/atlas/Coordinates;
+	public static synthetic fun copy$default (Ldev/voir/atlas/Coordinates;DDILjava/lang/Object;)Ldev/voir/atlas/Coordinates;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getLatitude ()D
+	public final fun getLongitude ()D
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/voir/atlas/CountryCode {
+	public static final synthetic fun box-impl (Ljava/lang/String;)Ldev/voir/atlas/CountryCode;
+	public static fun constructor-impl (Ljava/lang/String;)Ljava/lang/String;
+	public fun equals (Ljava/lang/Object;)Z
+	public static fun equals-impl (Ljava/lang/String;Ljava/lang/Object;)Z
+	public static final fun equals-impl0 (Ljava/lang/String;Ljava/lang/String;)Z
+	public final fun getValue ()Ljava/lang/String;
+	public fun hashCode ()I
+	public static fun hashCode-impl (Ljava/lang/String;)I
+	public fun toString ()Ljava/lang/String;
+	public static fun toString-impl (Ljava/lang/String;)Ljava/lang/String;
+	public final synthetic fun unbox-impl ()Ljava/lang/String;
+}
+
+public final class dev/voir/atlas/CountrySelection {
+	public static final field Companion Ldev/voir/atlas/CountrySelection$Companion;
+	public final fun resolve (Ljava/util/List;)Ljava/util/List;
+}
+
+public final class dev/voir/atlas/CountrySelection$Companion {
+	public final fun getALL ()Ldev/voir/atlas/CountrySelection;
+	public final fun of (Ljava/lang/Iterable;)Ldev/voir/atlas/CountrySelection;
+}
+
+public final class dev/voir/atlas/CurrencyCode {
+	public static final synthetic fun box-impl (Ljava/lang/String;)Ldev/voir/atlas/CurrencyCode;
+	public static fun constructor-impl (Ljava/lang/String;)Ljava/lang/String;
+	public fun equals (Ljava/lang/Object;)Z
+	public static fun equals-impl (Ljava/lang/String;Ljava/lang/Object;)Z
+	public static final fun equals-impl0 (Ljava/lang/String;Ljava/lang/String;)Z
+	public final fun getValue ()Ljava/lang/String;
+	public fun hashCode ()I
+	public static fun hashCode-impl (Ljava/lang/String;)I
+	public fun toString ()Ljava/lang/String;
+	public static fun toString-impl (Ljava/lang/String;)Ljava/lang/String;
+	public final synthetic fun unbox-impl ()Ljava/lang/String;
+}
+
+public final class dev/voir/atlas/DataVersion {
+	public final fun getDate ()Lkotlin/time/Instant;
+	public final fun getNumber ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public abstract interface class dev/voir/atlas/Dataset {
+	public abstract fun getName ()Ljava/lang/String;
+}
+
+public final class dev/voir/atlas/DatasetContext {
+	public final fun getAssetBaseUrl ()Ljava/lang/String;
+	public final fun getLocales ()Ldev/voir/atlas/TranslationLocales;
+	public final fun localizedName (Ljava/lang/String;Ljava/util/List;Ljava/util/List;Ljava/util/List;)Ldev/voir/atlas/LocalizedName;
+	public static synthetic fun localizedName$default (Ldev/voir/atlas/DatasetContext;Ljava/lang/String;Ljava/util/List;Ljava/util/List;Ljava/util/List;ILjava/lang/Object;)Ldev/voir/atlas/LocalizedName;
+}
+
+public abstract interface class dev/voir/atlas/DatasetInstallation {
+	public abstract fun getDataset ()Ldev/voir/atlas/Dataset;
+	public abstract fun load (Ldev/voir/atlas/DatasetContext;)Ljava/lang/Object;
+}
+
+public final class dev/voir/atlas/DatasetNotInstalledException : java/lang/IllegalStateException {
+	public fun <init> (Ljava/lang/String;)V
+	public final fun getDatasetName ()Ljava/lang/String;
+}
+
+public final class dev/voir/atlas/FlagId {
+	public static final synthetic fun box-impl (Ljava/lang/String;)Ldev/voir/atlas/FlagId;
+	public static fun constructor-impl (Ljava/lang/String;)Ljava/lang/String;
+	public fun equals (Ljava/lang/Object;)Z
+	public static fun equals-impl (Ljava/lang/String;Ljava/lang/Object;)Z
+	public static final fun equals-impl0 (Ljava/lang/String;Ljava/lang/String;)Z
+	public final fun getValue ()Ljava/lang/String;
+	public fun hashCode ()I
+	public static fun hashCode-impl (Ljava/lang/String;)I
+	public fun toString ()Ljava/lang/String;
+	public static fun toString-impl (Ljava/lang/String;)Ljava/lang/String;
+	public final synthetic fun unbox-impl ()Ljava/lang/String;
+}
+
+public final class dev/voir/atlas/LanguageCode {
+	public static final synthetic fun box-impl (Ljava/lang/String;)Ldev/voir/atlas/LanguageCode;
+	public static fun constructor-impl (Ljava/lang/String;)Ljava/lang/String;
+	public fun equals (Ljava/lang/Object;)Z
+	public static fun equals-impl (Ljava/lang/String;Ljava/lang/Object;)Z
+	public static final fun equals-impl0 (Ljava/lang/String;Ljava/lang/String;)Z
+	public final fun getValue ()Ljava/lang/String;
+	public fun hashCode ()I
+	public static fun hashCode-impl (Ljava/lang/String;)I
+	public fun toString ()Ljava/lang/String;
+	public static fun toString-impl (Ljava/lang/String;)Ljava/lang/String;
+	public final synthetic fun unbox-impl ()Ljava/lang/String;
+}
+
+public final class dev/voir/atlas/LocalizedName {
+	public final fun aliases (Ljava/lang/String;)Ljava/util/List;
+	public final fun get (Ljava/lang/String;)Ljava/lang/String;
+	public final fun getBase ()Ljava/lang/String;
+	public final fun matches (Ldev/voir/atlas/index/SearchQuery;)Z
+	public final fun score (Ldev/voir/atlas/index/SearchQuery;I)I
+	public final fun scoreAliases (Ldev/voir/atlas/index/SearchQuery;I)I
+}
+
+public final class dev/voir/atlas/MediaAssetId {
+	public static final synthetic fun box-impl (Ljava/lang/String;)Ldev/voir/atlas/MediaAssetId;
+	public static fun constructor-impl (Ljava/lang/String;)Ljava/lang/String;
+	public fun equals (Ljava/lang/Object;)Z
+	public static fun equals-impl (Ljava/lang/String;Ljava/lang/Object;)Z
+	public static final fun equals-impl0 (Ljava/lang/String;Ljava/lang/String;)Z
+	public final fun getValue ()Ljava/lang/String;
+	public fun hashCode ()I
+	public static fun hashCode-impl (Ljava/lang/String;)I
+	public fun toString ()Ljava/lang/String;
+	public static fun toString-impl (Ljava/lang/String;)Ljava/lang/String;
+	public final synthetic fun unbox-impl ()Ljava/lang/String;
+}
+
+public final class dev/voir/atlas/RegionId {
+	public static final synthetic fun box-impl (Ljava/lang/String;)Ldev/voir/atlas/RegionId;
+	public static fun constructor-impl (Ljava/lang/String;)Ljava/lang/String;
+	public fun equals (Ljava/lang/Object;)Z
+	public static fun equals-impl (Ljava/lang/String;Ljava/lang/Object;)Z
+	public static final fun equals-impl0 (Ljava/lang/String;Ljava/lang/String;)Z
+	public final fun getValue ()Ljava/lang/String;
+	public fun hashCode ()I
+	public static fun hashCode-impl (Ljava/lang/String;)I
+	public fun toString ()Ljava/lang/String;
+	public static fun toString-impl (Ljava/lang/String;)Ljava/lang/String;
+	public final synthetic fun unbox-impl ()Ljava/lang/String;
+}
+
+public final class dev/voir/atlas/StateId {
+	public static final synthetic fun box-impl (Ljava/lang/String;)Ldev/voir/atlas/StateId;
+	public static fun constructor-impl (Ljava/lang/String;)Ljava/lang/String;
+	public fun equals (Ljava/lang/Object;)Z
+	public static fun equals-impl (Ljava/lang/String;Ljava/lang/Object;)Z
+	public static final fun equals-impl0 (Ljava/lang/String;Ljava/lang/String;)Z
+	public final fun getValue ()Ljava/lang/String;
+	public fun hashCode ()I
+	public static fun hashCode-impl (Ljava/lang/String;)I
+	public fun toString ()Ljava/lang/String;
+	public static fun toString-impl (Ljava/lang/String;)Ljava/lang/String;
+	public final synthetic fun unbox-impl ()Ljava/lang/String;
+}
+
+public final class dev/voir/atlas/SubregionId {
+	public static final synthetic fun box-impl (Ljava/lang/String;)Ldev/voir/atlas/SubregionId;
+	public static fun constructor-impl (Ljava/lang/String;)Ljava/lang/String;
+	public fun equals (Ljava/lang/Object;)Z
+	public static fun equals-impl (Ljava/lang/String;Ljava/lang/Object;)Z
+	public static final fun equals-impl0 (Ljava/lang/String;Ljava/lang/String;)Z
+	public final fun getValue ()Ljava/lang/String;
+	public fun hashCode ()I
+	public static fun hashCode-impl (Ljava/lang/String;)I
+	public fun toString ()Ljava/lang/String;
+	public static fun toString-impl (Ljava/lang/String;)Ljava/lang/String;
+	public final synthetic fun unbox-impl ()Ljava/lang/String;
+}
+
+public final class dev/voir/atlas/TimezoneId {
+	public static final synthetic fun box-impl (Ljava/lang/String;)Ldev/voir/atlas/TimezoneId;
+	public static fun constructor-impl (Ljava/lang/String;)Ljava/lang/String;
+	public fun equals (Ljava/lang/Object;)Z
+	public static fun equals-impl (Ljava/lang/String;Ljava/lang/Object;)Z
+	public static final fun equals-impl0 (Ljava/lang/String;Ljava/lang/String;)Z
+	public final fun getValue ()Ljava/lang/String;
+	public fun hashCode ()I
+	public static fun hashCode-impl (Ljava/lang/String;)I
+	public fun toString ()Ljava/lang/String;
+	public static fun toString-impl (Ljava/lang/String;)Ljava/lang/String;
+	public final synthetic fun unbox-impl ()Ljava/lang/String;
+}
+
+public final class dev/voir/atlas/TranslationLocale {
+	public final fun getId ()Ljava/lang/String;
+	public final fun getLanguageCode-zHK-tAE ()Ljava/lang/String;
+	public final fun getName ()Ldev/voir/atlas/LocalizedName;
+	public final fun getNativeName ()Ljava/lang/String;
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/voir/atlas/TranslationLocales {
+	public static final field Companion Ldev/voir/atlas/TranslationLocales$Companion;
+	public final fun fromAcceptLanguage (Ljava/lang/String;)Ljava/lang/String;
+	public final fun getAll ()Ljava/util/List;
+	public final fun getAvailable ()Ljava/util/List;
+	public final fun resolve (Ljava/lang/String;)Ljava/lang/String;
+}
+
+public final class dev/voir/atlas/TranslationLocales$Companion {
+	public final fun getSUPPORTED ()Ljava/util/List;
+}
+
+public final class dev/voir/atlas/index/EncodedData {
+	public static final field INSTANCE Ldev/voir/atlas/index/EncodedData;
+	public final fun decode ([Ljava/lang/String;)[B
+}
+
+public final class dev/voir/atlas/index/IdIndex {
+	public static final field Companion Ldev/voir/atlas/index/IdIndex$Companion;
+	public final fun get (Ljava/lang/String;)Ljava/lang/Object;
+}
+
+public final class dev/voir/atlas/index/IdIndex$Companion {
+	public final fun grouped (Ljava/lang/Iterable;Lkotlin/jvm/functions/Function1;)Ldev/voir/atlas/index/IdIndex;
+	public final fun groupedByEach (Ljava/lang/Iterable;Lkotlin/jvm/functions/Function1;)Ldev/voir/atlas/index/IdIndex;
+	public final fun of (Ljava/lang/Iterable;Lkotlin/jvm/functions/Function1;)Ldev/voir/atlas/index/IdIndex;
+}
+
+public final class dev/voir/atlas/index/LocalizedIndex {
+	public fun <init> (Ljava/util/List;Ldev/voir/atlas/TranslationLocales;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function1;)V
+	public final fun sortSubset (Ljava/util/List;Ljava/lang/String;)Ljava/util/List;
+	public final fun sorted (Ljava/lang/String;)Ljava/util/List;
+}
+
+public final class dev/voir/atlas/index/Ranking {
+	public static final field INSTANCE Ldev/voir/atlas/index/Ranking;
+	public final fun rank (Ljava/util/List;Ldev/voir/atlas/index/SearchQuery;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function1;)Ljava/util/List;
+	public final fun search (Ljava/util/List;Ljava/lang/String;Ljava/lang/Integer;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function1;)Ljava/util/List;
+}
+
+public final class dev/voir/atlas/index/SearchQuery {
+	public static final field Companion Ldev/voir/atlas/index/SearchQuery$Companion;
+	public final fun getRaw ()Ljava/lang/String;
+	public final fun score (Ljava/lang/String;I)I
+}
+
+public final class dev/voir/atlas/index/SearchQuery$Companion {
+	public final fun of (Ljava/lang/String;)Ldev/voir/atlas/index/SearchQuery;
+}
+

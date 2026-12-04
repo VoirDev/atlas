@@ -1,0 +1,74 @@
+// Klib ABI Dump
+// Targets: [iosArm64, iosSimulatorArm64, js, wasmJs]
+// Rendering settings:
+// - Signature version: 2
+// - Show manifest properties: true
+// - Show declarations: true
+
+// Library unique name: <dev.voir.atlas:atlas-countries>
+final class dev.voir.atlas.countries/Country { // dev.voir.atlas.countries/Country|null[0]
+    final val alpha3Code // dev.voir.atlas.countries/Country.alpha3Code|{}alpha3Code[0]
+        final fun <get-alpha3Code>(): kotlin/String // dev.voir.atlas.countries/Country.alpha3Code.<get-alpha3Code>|<get-alpha3Code>(){}[0]
+    final val code // dev.voir.atlas.countries/Country.code|{}code[0]
+        final fun <get-code>(): dev.voir.atlas/CountryCode // dev.voir.atlas.countries/Country.code.<get-code>|<get-code>(){}[0]
+    final val coordinates // dev.voir.atlas.countries/Country.coordinates|{}coordinates[0]
+        final fun <get-coordinates>(): dev.voir.atlas/Coordinates // dev.voir.atlas.countries/Country.coordinates.<get-coordinates>|<get-coordinates>(){}[0]
+    final val currencyCodes // dev.voir.atlas.countries/Country.currencyCodes|{}currencyCodes[0]
+        final fun <get-currencyCodes>(): kotlin.collections/List<dev.voir.atlas/CurrencyCode> // dev.voir.atlas.countries/Country.currencyCodes.<get-currencyCodes>|<get-currencyCodes>(){}[0]
+    final val flagId // dev.voir.atlas.countries/Country.flagId|{}flagId[0]
+        final fun <get-flagId>(): dev.voir.atlas/FlagId // dev.voir.atlas.countries/Country.flagId.<get-flagId>|<get-flagId>(){}[0]
+    final val name // dev.voir.atlas.countries/Country.name|{}name[0]
+        final fun <get-name>(): dev.voir.atlas/LocalizedName // dev.voir.atlas.countries/Country.name.<get-name>|<get-name>(){}[0]
+    final val nativeName // dev.voir.atlas.countries/Country.nativeName|{}nativeName[0]
+        final fun <get-nativeName>(): kotlin/String // dev.voir.atlas.countries/Country.nativeName.<get-nativeName>|<get-nativeName>(){}[0]
+    final val numericCode // dev.voir.atlas.countries/Country.numericCode|{}numericCode[0]
+        final fun <get-numericCode>(): kotlin/String // dev.voir.atlas.countries/Country.numericCode.<get-numericCode>|<get-numericCode>(){}[0]
+    final val officialLanguageCodes // dev.voir.atlas.countries/Country.officialLanguageCodes|{}officialLanguageCodes[0]
+        final fun <get-officialLanguageCodes>(): kotlin.collections/List<dev.voir.atlas/LanguageCode> // dev.voir.atlas.countries/Country.officialLanguageCodes.<get-officialLanguageCodes>|<get-officialLanguageCodes>(){}[0]
+    final val otherLanguageCodes // dev.voir.atlas.countries/Country.otherLanguageCodes|{}otherLanguageCodes[0]
+        final fun <get-otherLanguageCodes>(): kotlin.collections/List<dev.voir.atlas/LanguageCode> // dev.voir.atlas.countries/Country.otherLanguageCodes.<get-otherLanguageCodes>|<get-otherLanguageCodes>(){}[0]
+    final val phoneCode // dev.voir.atlas.countries/Country.phoneCode|{}phoneCode[0]
+        final fun <get-phoneCode>(): kotlin/String // dev.voir.atlas.countries/Country.phoneCode.<get-phoneCode>|<get-phoneCode>(){}[0]
+    final val regionId // dev.voir.atlas.countries/Country.regionId|{}regionId[0]
+        final fun <get-regionId>(): dev.voir.atlas/RegionId // dev.voir.atlas.countries/Country.regionId.<get-regionId>|<get-regionId>(){}[0]
+    final val subregionId // dev.voir.atlas.countries/Country.subregionId|{}subregionId[0]
+        final fun <get-subregionId>(): dev.voir.atlas/SubregionId // dev.voir.atlas.countries/Country.subregionId.<get-subregionId>|<get-subregionId>(){}[0]
+    final val timezoneIds // dev.voir.atlas.countries/Country.timezoneIds|{}timezoneIds[0]
+        final fun <get-timezoneIds>(): kotlin.collections/List<dev.voir.atlas/TimezoneId> // dev.voir.atlas.countries/Country.timezoneIds.<get-timezoneIds>|<get-timezoneIds>(){}[0]
+    final val topLevelDomain // dev.voir.atlas.countries/Country.topLevelDomain|{}topLevelDomain[0]
+        final fun <get-topLevelDomain>(): kotlin/String // dev.voir.atlas.countries/Country.topLevelDomain.<get-topLevelDomain>|<get-topLevelDomain>(){}[0]
+
+    final fun toString(): kotlin/String // dev.voir.atlas.countries/Country.toString|toString(){}[0]
+}
+
+final class dev.voir.atlas.countries/CountryCatalog { // dev.voir.atlas.countries/CountryCatalog|null[0]
+    final val all // dev.voir.atlas.countries/CountryCatalog.all|{}all[0]
+        final fun <get-all>(): kotlin.collections/List<dev.voir.atlas.countries/Country> // dev.voir.atlas.countries/CountryCatalog.all.<get-all>|<get-all>(){}[0]
+
+    final fun byCurrency(dev.voir.atlas/CurrencyCode, kotlin/String? = ...): kotlin.collections/List<dev.voir.atlas.countries/Country> // dev.voir.atlas.countries/CountryCatalog.byCurrency|byCurrency(dev.voir.atlas.CurrencyCode;kotlin.String?){}[0]
+    final fun byCurrency(kotlin/String, kotlin/String? = ...): kotlin.collections/List<dev.voir.atlas.countries/Country> // dev.voir.atlas.countries/CountryCatalog.byCurrency|byCurrency(kotlin.String;kotlin.String?){}[0]
+    final fun byLanguage(dev.voir.atlas/LanguageCode, kotlin/String? = ...): kotlin.collections/List<dev.voir.atlas.countries/Country> // dev.voir.atlas.countries/CountryCatalog.byLanguage|byLanguage(dev.voir.atlas.LanguageCode;kotlin.String?){}[0]
+    final fun byLanguage(kotlin/String, kotlin/String? = ...): kotlin.collections/List<dev.voir.atlas.countries/Country> // dev.voir.atlas.countries/CountryCatalog.byLanguage|byLanguage(kotlin.String;kotlin.String?){}[0]
+    final fun byRegion(dev.voir.atlas/RegionId, kotlin/String? = ...): kotlin.collections/List<dev.voir.atlas.countries/Country> // dev.voir.atlas.countries/CountryCatalog.byRegion|byRegion(dev.voir.atlas.RegionId;kotlin.String?){}[0]
+    final fun byRegion(kotlin/String, kotlin/String? = ...): kotlin.collections/List<dev.voir.atlas.countries/Country> // dev.voir.atlas.countries/CountryCatalog.byRegion|byRegion(kotlin.String;kotlin.String?){}[0]
+    final fun bySubregion(dev.voir.atlas/SubregionId, kotlin/String? = ...): kotlin.collections/List<dev.voir.atlas.countries/Country> // dev.voir.atlas.countries/CountryCatalog.bySubregion|bySubregion(dev.voir.atlas.SubregionId;kotlin.String?){}[0]
+    final fun bySubregion(kotlin/String, kotlin/String? = ...): kotlin.collections/List<dev.voir.atlas.countries/Country> // dev.voir.atlas.countries/CountryCatalog.bySubregion|bySubregion(kotlin.String;kotlin.String?){}[0]
+    final fun byTimezone(dev.voir.atlas/TimezoneId, kotlin/String? = ...): kotlin.collections/List<dev.voir.atlas.countries/Country> // dev.voir.atlas.countries/CountryCatalog.byTimezone|byTimezone(dev.voir.atlas.TimezoneId;kotlin.String?){}[0]
+    final fun byTimezone(kotlin/String, kotlin/String? = ...): kotlin.collections/List<dev.voir.atlas.countries/Country> // dev.voir.atlas.countries/CountryCatalog.byTimezone|byTimezone(kotlin.String;kotlin.String?){}[0]
+    final fun get(dev.voir.atlas/CountryCode): dev.voir.atlas.countries/Country? // dev.voir.atlas.countries/CountryCatalog.get|get(dev.voir.atlas.CountryCode){}[0]
+    final fun get(kotlin/String): dev.voir.atlas.countries/Country? // dev.voir.atlas.countries/CountryCatalog.get|get(kotlin.String){}[0]
+    final fun search(kotlin/String, kotlin/Int? = ...): kotlin.collections/List<dev.voir.atlas.countries/Country> // dev.voir.atlas.countries/CountryCatalog.search|search(kotlin.String;kotlin.Int?){}[0]
+    final fun sortedByName(kotlin/String? = ...): kotlin.collections/List<dev.voir.atlas.countries/Country> // dev.voir.atlas.countries/CountryCatalog.sortedByName|sortedByName(kotlin.String?){}[0]
+}
+
+final object dev.voir.atlas.countries/Countries : dev.voir.atlas/Dataset<dev.voir.atlas.countries/CountryCatalog>, dev.voir.atlas/DatasetInstallation<dev.voir.atlas.countries/CountryCatalog> { // dev.voir.atlas.countries/Countries|null[0]
+    final val dataset // dev.voir.atlas.countries/Countries.dataset|{}dataset[0]
+        final fun <get-dataset>(): dev.voir.atlas/Dataset<dev.voir.atlas.countries/CountryCatalog> // dev.voir.atlas.countries/Countries.dataset.<get-dataset>|<get-dataset>(){}[0]
+    final val name // dev.voir.atlas.countries/Countries.name|{}name[0]
+        final fun <get-name>(): kotlin/String // dev.voir.atlas.countries/Countries.name.<get-name>|<get-name>(){}[0]
+
+    final fun load(dev.voir.atlas/DatasetContext): dev.voir.atlas.countries/CountryCatalog // dev.voir.atlas.countries/Countries.load|load(dev.voir.atlas.DatasetContext){}[0]
+}
+
+final val dev.voir.atlas.countries/countries // dev.voir.atlas.countries/countries|@dev.voir.atlas.Atlas{}countries[0]
+    final fun (dev.voir.atlas/Atlas).<get-countries>(): dev.voir.atlas.countries/CountryCatalog // dev.voir.atlas.countries/countries.<get-countries>|<get-countries>@dev.voir.atlas.Atlas(){}[0]

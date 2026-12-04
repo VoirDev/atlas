@@ -1,0 +1,99 @@
+{
+  "id": "EH",
+  "name": "Western Sahara",
+  "aliases": [],
+  "nativeName": "الصحراء الغربية",
+  "iso3": "ESH",
+  "numericCode": "732",
+  "phoneCode": "212",
+  "tld": ".eh",
+  "latitude": 24.5,
+  "longitude": -13,
+  "flagId": "eh",
+  "regionId": "africa",
+  "subregionId": "northern-africa",
+  "currencyIds": [
+    "MAD"
+  ],
+  "timezoneIds": [
+    "Africa/El_Aaiun"
+  ],
+  "officialLanguageIds": [
+    "ar",
+    "es"
+  ],
+  "otherLanguageIds": [],
+  "translations": [
+    {
+      "locale": "ko",
+      "name": "서사하라"
+    },
+    {
+      "locale": "pt-BR",
+      "name": "Saara Ocidental"
+    },
+    {
+      "locale": "pt",
+      "name": "Saara Ocidental",
+      "aliases": [
+        "Sara Ocidental"
+      ]
+    },
+    {
+      "locale": "nl",
+      "name": "Westelijke Sahara"
+    },
+    {
+      "locale": "hr",
+      "name": "Zapadna Sahara"
+    },
+    {
+      "locale": "fa",
+      "name": "صحرای غربی"
+    },
+    {
+      "locale": "de",
+      "name": "Westsahara"
+    },
+    {
+      "locale": "es",
+      "name": "Sáhara Occidental"
+    },
+    {
+      "locale": "fr",
+      "name": "Sahara occidental",
+      "aliases": [
+        "Sahara de l'Ouest"
+      ]
+    },
+    {
+      "locale": "ja",
+      "name": "西サハラ"
+    },
+    {
+      "locale": "it",
+      "name": "Sahara Occidentale"
+    },
+    {
+      "locale": "zh-CN",
+      "name": "西撒哈拉"
+    },
+    {
+      "locale": "tr",
+      "name": "Batı Sahra"
+    },
+    {
+      "locale": "ru",
+      "name": "Западная Сахара"
+    },
+    {
+      "locale": "uk",
+      "name": "Західна Сахара"
+    },
+    {
+      "locale": "pl",
+      "name": "Sahara Zachodnia"
+    }
+  ],
+  "states": []
+}

@@ -1,0 +1,206 @@
+{
+  "id": "AW",
+  "name": "Aruba",
+  "aliases": [
+    "Country of Aruba"
+  ],
+  "nativeName": "Aruba",
+  "iso3": "ABW",
+  "numericCode": "533",
+  "phoneCode": "297",
+  "tld": ".aw",
+  "latitude": 12.5,
+  "longitude": -69.96666666,
+  "flagId": "aw",
+  "regionId": "americas",
+  "subregionId": "caribbean",
+  "currencyIds": [
+    "AWG"
+  ],
+  "timezoneIds": [
+    "America/Aruba"
+  ],
+  "officialLanguageIds": [
+    "nl"
+  ],
+  "otherLanguageIds": [
+    "en",
+    "es"
+  ],
+  "translations": [
+    {
+      "locale": "ko",
+      "name": "아루바",
+      "aliases": [
+        "아루바섬"
+      ]
+    },
+    {
+      "locale": "pt-BR",
+      "name": "Aruba"
+    },
+    {
+      "locale": "pt",
+      "name": "Aruba",
+      "aliases": [
+        "Ilha de Aruba"
+      ]
+    },
+    {
+      "locale": "nl",
+      "name": "Aruba",
+      "aliases": [
+        "Land Aruba"
+      ]
+    },
+    {
+      "locale": "hr",
+      "name": "Aruba"
+    },
+    {
+      "locale": "fa",
+      "name": "آروبا"
+    },
+    {
+      "locale": "de",
+      "name": "Aruba"
+    },
+    {
+      "locale": "es",
+      "name": "Aruba",
+      "aliases": [
+        "Isla de Aruba"
+      ]
+    },
+    {
+      "locale": "fr",
+      "name": "Aruba"
+    },
+    {
+      "locale": "ja",
+      "name": "アルバ",
+      "aliases": [
+        "アルバ島"
+      ]
+    },
+    {
+      "locale": "it",
+      "name": "Aruba"
+    },
+    {
+      "locale": "zh-CN",
+      "name": "阿鲁巴",
+      "aliases": [
+        "阿鲁巴岛"
+      ]
+    },
+    {
+      "locale": "tr",
+      "name": "Aruba"
+    },
+    {
+      "locale": "ru",
+      "name": "Аруба"
+    },
+    {
+      "locale": "uk",
+      "name": "Аруба"
+    },
+    {
+      "locale": "pl",
+      "name": "Aruba"
+    }
+  ],
+  "states": [
+    {
+      "id": "AW-NOORD",
+      "name": "Noord",
+      "stateCode": null,
+      "latitude": 12.5824329,
+      "longitude": -70.0676118,
+      "type": "region",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "AW-ORANJESTAD-WEST",
+      "name": "Oranjestad West",
+      "stateCode": null,
+      "latitude": 12.5352293,
+      "longitude": -70.0628404,
+      "type": "region",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "AW-ORANJESTAD-EAST",
+      "name": "Oranjestad East",
+      "stateCode": null,
+      "latitude": 12.5133181,
+      "longitude": -70.0504818,
+      "type": "region",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "AW-PARADERA",
+      "name": "Paradera",
+      "stateCode": null,
+      "latitude": 12.5362871,
+      "longitude": -70.0148511,
+      "type": "region",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "AW-SAN-NICOLAAS-NOORD",
+      "name": "San Nicolaas Noord",
+      "stateCode": null,
+      "latitude": 12.4642717,
+      "longitude": -69.9434939,
+      "type": "region",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "AW-SAN-NICOLAAS-ZUID",
+      "name": "San Nicolaas Zuid",
+      "stateCode": null,
+      "latitude": 12.4278558,
+      "longitude": -69.9381079,
+      "type": "region",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "AW-SANTA-CRUZ",
+      "name": "Santa Cruz",
+      "stateCode": null,
+      "latitude": 12.5112836,
+      "longitude": -69.9876966,
+      "type": "region",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "AW-SAVANETA",
+      "name": "Savaneta",
+      "stateCode": null,
+      "latitude": 12.4618419,
+      "longitude": -69.9855858,
+      "type": "region",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "AW-ORANJESTAD",
+      "name": "Oranjestad",
+      "stateCode": null,
+      "latitude": 12.5083705,
+      "longitude": -70.0545253,
+      "type": "capital city",
+      "translations": [],
+      "cities": []
+    }
+  ]
+}

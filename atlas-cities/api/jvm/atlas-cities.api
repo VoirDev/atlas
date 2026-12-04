@@ -1,0 +1,54 @@
+public final class dev/voir/atlas/cities/Cities : dev/voir/atlas/Dataset {
+	public static final field INSTANCE Ldev/voir/atlas/cities/Cities;
+	public final fun forAllCountries ()Ldev/voir/atlas/DatasetInstallation;
+	public final fun forCountries (Ljava/lang/Iterable;)Ldev/voir/atlas/DatasetInstallation;
+	public final fun forCountries ([Ljava/lang/String;)Ldev/voir/atlas/DatasetInstallation;
+	public fun getName ()Ljava/lang/String;
+}
+
+public final class dev/voir/atlas/cities/CitiesKt {
+	public static final fun getCities (Ldev/voir/atlas/Atlas;)Ldev/voir/atlas/cities/CityCatalog;
+}
+
+public final class dev/voir/atlas/cities/City {
+	public final fun getCoordinates ()Ldev/voir/atlas/Coordinates;
+	public final fun getCountryCode-_jbdEDs ()Ljava/lang/String;
+	public final fun getId-3iqPjy8 ()I
+	public final fun getName ()Ldev/voir/atlas/LocalizedName;
+	public final fun getStateId-sEfGBik ()Ljava/lang/String;
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/voir/atlas/cities/CityCatalog {
+	public final fun byCountry (Ljava/lang/String;Ljava/lang/String;)Ljava/util/List;
+	public static synthetic fun byCountry$default (Ldev/voir/atlas/cities/CityCatalog;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Ljava/util/List;
+	public final fun byCountry-WkRfUR8 (Ljava/lang/String;Ljava/lang/String;)Ljava/util/List;
+	public static synthetic fun byCountry-WkRfUR8$default (Ldev/voir/atlas/cities/CityCatalog;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Ljava/util/List;
+	public final fun byState (Ljava/lang/String;Ljava/lang/String;)Ljava/util/List;
+	public static synthetic fun byState$default (Ldev/voir/atlas/cities/CityCatalog;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Ljava/util/List;
+	public final fun byState-hEMn9F8 (Ljava/lang/String;Ljava/lang/String;)Ljava/util/List;
+	public static synthetic fun byState-hEMn9F8$default (Ldev/voir/atlas/cities/CityCatalog;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Ljava/util/List;
+	public final fun get (I)Ldev/voir/atlas/cities/City;
+	public final fun get-UXrLFiU (I)Ldev/voir/atlas/cities/City;
+	public final fun getAll ()Ljava/util/List;
+	public final fun getCountryCodes ()Ljava/util/List;
+	public final fun search (Ljava/lang/String;Ljava/lang/Integer;)Ljava/util/List;
+	public static synthetic fun search$default (Ldev/voir/atlas/cities/CityCatalog;Ljava/lang/String;Ljava/lang/Integer;ILjava/lang/Object;)Ljava/util/List;
+	public final fun sortedByName (Ljava/lang/String;)Ljava/util/List;
+	public static synthetic fun sortedByName$default (Ldev/voir/atlas/cities/CityCatalog;Ljava/lang/String;ILjava/lang/Object;)Ljava/util/List;
+}
+
+public final class dev/voir/atlas/cities/CityId {
+	public static final synthetic fun box-impl (I)Ldev/voir/atlas/cities/CityId;
+	public static fun constructor-impl (I)I
+	public fun equals (Ljava/lang/Object;)Z
+	public static fun equals-impl (ILjava/lang/Object;)Z
+	public static final fun equals-impl0 (II)Z
+	public final fun getValue ()I
+	public fun hashCode ()I
+	public static fun hashCode-impl (I)I
+	public fun toString ()Ljava/lang/String;
+	public static fun toString-impl (I)Ljava/lang/String;
+	public final synthetic fun unbox-impl ()I
+}
+

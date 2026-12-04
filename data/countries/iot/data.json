@@ -1,0 +1,120 @@
+{
+  "id": "IO",
+  "name": "British Indian Ocean Territory",
+  "aliases": [
+    "BIOT"
+  ],
+  "nativeName": "British Indian Ocean Territory",
+  "iso3": "IOT",
+  "numericCode": "086",
+  "phoneCode": "246",
+  "tld": ".io",
+  "latitude": -6,
+  "longitude": 71.5,
+  "flagId": "io",
+  "regionId": "africa",
+  "subregionId": "eastern-africa",
+  "currencyIds": [
+    "USD"
+  ],
+  "timezoneIds": [
+    "Indian/Chagos"
+  ],
+  "officialLanguageIds": [
+    "en"
+  ],
+  "otherLanguageIds": [],
+  "translations": [
+    {
+      "locale": "ko",
+      "name": "영국령 인도양 지역"
+    },
+    {
+      "locale": "pt-BR",
+      "name": "Território Britânico do Oceano Índico"
+    },
+    {
+      "locale": "pt",
+      "name": "Território Britânico do Oceano Índico"
+    },
+    {
+      "locale": "nl",
+      "name": "Britse Gebieden in de Indische Oceaan",
+      "aliases": [
+        "Brits Indische Oceaanterritorium",
+        "Brits Territorium in de Indische Oceaan"
+      ]
+    },
+    {
+      "locale": "hr",
+      "name": "Britanski Indijskooceanski teritorij",
+      "aliases": [
+        "BIOT",
+        "Britanski teritorij Indijskog oceana"
+      ]
+    },
+    {
+      "locale": "fa",
+      "name": "قلمرو بریتانیا در اقیانوس هند",
+      "aliases": [
+        "قلمرو اقیانوس هند بریتانیا"
+      ]
+    },
+    {
+      "locale": "de",
+      "name": "Britisches Territorium im Indischen Ozean"
+    },
+    {
+      "locale": "es",
+      "name": "Territorio Británico del Océano Índico",
+      "aliases": [
+        "Islas Chagos",
+        "Territorio Británico en el Océano Índico",
+        "Territorios Británicos Del Océano Índico"
+      ]
+    },
+    {
+      "locale": "fr",
+      "name": "Territoire britannique de l'océan Indien"
+    },
+    {
+      "locale": "ja",
+      "name": "イギリス領インド洋地域",
+      "aliases": [
+        "英領インド洋地域"
+      ]
+    },
+    {
+      "locale": "it",
+      "name": "Territorio britannico dell'oceano indiano",
+      "aliases": [
+        "Territori Britannici dell'Oceano Indiano"
+      ]
+    },
+    {
+      "locale": "zh-CN",
+      "name": "英属印度洋领地"
+    },
+    {
+      "locale": "tr",
+      "name": "Britanya Hint Okyanusu Toprakları",
+      "aliases": [
+        "Britanya Hint Okyanusu Bölgesi",
+        "İngiliz Hint Okyanusu Bölgesi"
+      ]
+    },
+    {
+      "locale": "ru",
+      "name": "Британская территория в Индийском океане"
+    },
+    {
+      "locale": "uk",
+      "name": "Британська територія в Індійському океані"
+    },
+    {
+      "locale": "pl",
+      "name": "Brytyjskie Terytorium Oceanu Indyjskiego"
+    }
+  ],
+  "states": []
+}

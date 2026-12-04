@@ -1,0 +1,1766 @@
+[
+  {
+    "id": "zw",
+    "caption": "Zimbabwe",
+    "emoji": "🇿🇼",
+    "square": "flag-zw-square",
+    "wide": "flag-zw-wide"
+  },
+  {
+    "id": "zm",
+    "caption": "Zambia",
+    "emoji": "🇿🇲",
+    "square": "flag-zm-square",
+    "wide": "flag-zm-wide"
+  },
+  {
+    "id": "za",
+    "caption": "South Africa",
+    "emoji": "🇿🇦",
+    "square": "flag-za-square",
+    "wide": "flag-za-wide"
+  },
+  {
+    "id": "yt",
+    "caption": "Mayotte",
+    "emoji": "🇾🇹",
+    "square": "flag-yt-square",
+    "wide": "flag-yt-wide"
+  },
+  {
+    "id": "ye",
+    "caption": "Yemen",
+    "emoji": "🇾🇪",
+    "square": "flag-ye-square",
+    "wide": "flag-ye-wide"
+  },
+  {
+    "id": "xk",
+    "caption": "Kosovo",
+    "emoji": "🇽🇰",
+    "square": "flag-xk-square",
+    "wide": "flag-xk-wide"
+  },
+  {
+    "id": "ws",
+    "caption": "Samoa",
+    "emoji": "🇼🇸",
+    "square": "flag-ws-square",
+    "wide": "flag-ws-wide"
+  },
+  {
+    "id": "wf",
+    "caption": "Wallis and Futuna Islands",
+    "emoji": "🇼🇫",
+    "square": "flag-wf-square",
+    "wide": "flag-wf-wide"
+  },
+  {
+    "id": "vu",
+    "caption": "Vanuatu",
+    "emoji": "🇻🇺",
+    "square": "flag-vu-square",
+    "wide": "flag-vu-wide"
+  },
+  {
+    "id": "vn",
+    "caption": "Vietnam",
+    "emoji": "🇻🇳",
+    "square": "flag-vn-square",
+    "wide": "flag-vn-wide"
+  },
+  {
+    "id": "vi",
+    "caption": "Virgin Islands (US)",
+    "emoji": "🇻🇮",
+    "square": "flag-vi-square",
+    "wide": "flag-vi-wide"
+  },
+  {
+    "id": "vg",
+    "caption": "Virgin Islands (British)",
+    "emoji": "🇻🇬",
+    "square": "flag-vg-square",
+    "wide": "flag-vg-wide"
+  },
+  {
+    "id": "ve",
+    "caption": "Venezuela",
+    "emoji": "🇻🇪",
+    "square": "flag-ve-square",
+    "wide": "flag-ve-wide"
+  },
+  {
+    "id": "vc",
+    "caption": "Saint Vincent and the Grenadines",
+    "emoji": "🇻🇨",
+    "square": "flag-vc-square",
+    "wide": "flag-vc-wide"
+  },
+  {
+    "id": "va",
+    "caption": "Vatican City State (Holy See)",
+    "emoji": "🇻🇦",
+    "square": "flag-va-square",
+    "wide": "flag-va-wide"
+  },
+  {
+    "id": "uz",
+    "caption": "Uzbekistan",
+    "emoji": "🇺🇿",
+    "square": "flag-uz-square",
+    "wide": "flag-uz-wide"
+  },
+  {
+    "id": "uy",
+    "caption": "Uruguay",
+    "emoji": "🇺🇾",
+    "square": "flag-uy-square",
+    "wide": "flag-uy-wide"
+  },
+  {
+    "id": "us",
+    "caption": "United States",
+    "emoji": "🇺🇸",
+    "square": "flag-us-square",
+    "wide": "flag-us-wide"
+  },
+  {
+    "id": "um",
+    "caption": "United States Minor Outlying Islands",
+    "emoji": "🇺🇲",
+    "square": "flag-um-square",
+    "wide": "flag-um-wide"
+  },
+  {
+    "id": "ug",
+    "caption": "Uganda",
+    "emoji": "🇺🇬",
+    "square": "flag-ug-square",
+    "wide": "flag-ug-wide"
+  },
+  {
+    "id": "ua",
+    "caption": "Ukraine",
+    "emoji": "🇺🇦",
+    "square": "flag-ua-square",
+    "wide": "flag-ua-wide"
+  },
+  {
+    "id": "tz",
+    "caption": "Tanzania",
+    "emoji": "🇹🇿",
+    "square": "flag-tz-square",
+    "wide": "flag-tz-wide"
+  },
+  {
+    "id": "tw",
+    "caption": "Taiwan",
+    "emoji": "🇹🇼",
+    "square": "flag-tw-square",
+    "wide": "flag-tw-wide"
+  },
+  {
+    "id": "tv",
+    "caption": "Tuvalu",
+    "emoji": "🇹🇻",
+    "square": "flag-tv-square",
+    "wide": "flag-tv-wide"
+  },
+  {
+    "id": "tt",
+    "caption": "Trinidad and Tobago",
+    "emoji": "🇹🇹",
+    "square": "flag-tt-square",
+    "wide": "flag-tt-wide"
+  },
+  {
+    "id": "tr",
+    "caption": "Turkey",
+    "emoji": "🇹🇷",
+    "square": "flag-tr-square",
+    "wide": "flag-tr-wide"
+  },
+  {
+    "id": "to",
+    "caption": "Tonga",
+    "emoji": "🇹🇴",
+    "square": "flag-to-square",
+    "wide": "flag-to-wide"
+  },
+  {
+    "id": "tn",
+    "caption": "Tunisia",
+    "emoji": "🇹🇳",
+    "square": "flag-tn-square",
+    "wide": "flag-tn-wide"
+  },
+  {
+    "id": "tm",
+    "caption": "Turkmenistan",
+    "emoji": "🇹🇲",
+    "square": "flag-tm-square",
+    "wide": "flag-tm-wide"
+  },
+  {
+    "id": "tl",
+    "caption": "Timor-Leste",
+    "emoji": "🇹🇱",
+    "square": "flag-tl-square",
+    "wide": "flag-tl-wide"
+  },
+  {
+    "id": "tk",
+    "caption": "Tokelau",
+    "emoji": "🇹🇰",
+    "square": "flag-tk-square",
+    "wide": "flag-tk-wide"
+  },
+  {
+    "id": "tj",
+    "caption": "Tajikistan",
+    "emoji": "🇹🇯",
+    "square": "flag-tj-square",
+    "wide": "flag-tj-wide"
+  },
+  {
+    "id": "th",
+    "caption": "Thailand",
+    "emoji": "🇹🇭",
+    "square": "flag-th-square",
+    "wide": "flag-th-wide"
+  },
+  {
+    "id": "tg",
+    "caption": "Togo",
+    "emoji": "🇹🇬",
+    "square": "flag-tg-square",
+    "wide": "flag-tg-wide"
+  },
+  {
+    "id": "tf",
+    "caption": "French Southern Territories",
+    "emoji": "🇹🇫",
+    "square": "flag-tf-square",
+    "wide": "flag-tf-wide"
+  },
+  {
+    "id": "td",
+    "caption": "Chad",
+    "emoji": "🇹🇩",
+    "square": "flag-td-square",
+    "wide": "flag-td-wide"
+  },
+  {
+    "id": "tc",
+    "caption": "Turks and Caicos Islands",
+    "emoji": "🇹🇨",
+    "square": "flag-tc-square",
+    "wide": "flag-tc-wide"
+  },
+  {
+    "id": "sz",
+    "caption": "Eswatini",
+    "emoji": "🇸🇿",
+    "square": "flag-sz-square",
+    "wide": "flag-sz-wide"
+  },
+  {
+    "id": "sy",
+    "caption": "Syria",
+    "emoji": "🇸🇾",
+    "square": "flag-sy-square",
+    "wide": "flag-sy-wide"
+  },
+  {
+    "id": "sx",
+    "caption": "Sint Maarten (Dutch part)",
+    "emoji": "🇸🇽",
+    "square": "flag-sx-square",
+    "wide": "flag-sx-wide"
+  },
+  {
+    "id": "sv",
+    "caption": "El Salvador",
+    "emoji": "🇸🇻",
+    "square": "flag-sv-square",
+    "wide": "flag-sv-wide"
+  },
+  {
+    "id": "st",
+    "caption": "Sao Tome and Principe",
+    "emoji": "🇸🇹",
+    "square": "flag-st-square",
+    "wide": "flag-st-wide"
+  },
+  {
+    "id": "ss",
+    "caption": "South Sudan",
+    "emoji": "🇸🇸",
+    "square": "flag-ss-square",
+    "wide": "flag-ss-wide"
+  },
+  {
+    "id": "sr",
+    "caption": "Suriname",
+    "emoji": "🇸🇷",
+    "square": "flag-sr-square",
+    "wide": "flag-sr-wide"
+  },
+  {
+    "id": "so",
+    "caption": "Somalia",
+    "emoji": "🇸🇴",
+    "square": "flag-so-square",
+    "wide": "flag-so-wide"
+  },
+  {
+    "id": "sn",
+    "caption": "Senegal",
+    "emoji": "🇸🇳",
+    "square": "flag-sn-square",
+    "wide": "flag-sn-wide"
+  },
+  {
+    "id": "sm",
+    "caption": "San Marino",
+    "emoji": "🇸🇲",
+    "square": "flag-sm-square",
+    "wide": "flag-sm-wide"
+  },
+  {
+    "id": "sl",
+    "caption": "Sierra Leone",
+    "emoji": "🇸🇱",
+    "square": "flag-sl-square",
+    "wide": "flag-sl-wide"
+  },
+  {
+    "id": "sk",
+    "caption": "Slovakia",
+    "emoji": "🇸🇰",
+    "square": "flag-sk-square",
+    "wide": "flag-sk-wide"
+  },
+  {
+    "id": "sj",
+    "caption": "Svalbard and Jan Mayen Islands",
+    "emoji": "🇸🇯",
+    "square": "flag-sj-square",
+    "wide": "flag-sj-wide"
+  },
+  {
+    "id": "si",
+    "caption": "Slovenia",
+    "emoji": "🇸🇮",
+    "square": "flag-si-square",
+    "wide": "flag-si-wide"
+  },
+  {
+    "id": "sh",
+    "caption": "Saint Helena",
+    "emoji": "🇸🇭",
+    "square": "flag-sh-square",
+    "wide": "flag-sh-wide"
+  },
+  {
+    "id": "sg",
+    "caption": "Singapore",
+    "emoji": "🇸🇬",
+    "square": "flag-sg-square",
+    "wide": "flag-sg-wide"
+  },
+  {
+    "id": "se",
+    "caption": "Sweden",
+    "emoji": "🇸🇪",
+    "square": "flag-se-square",
+    "wide": "flag-se-wide"
+  },
+  {
+    "id": "sd",
+    "caption": "Sudan",
+    "emoji": "🇸🇩",
+    "square": "flag-sd-square",
+    "wide": "flag-sd-wide"
+  },
+  {
+    "id": "sc",
+    "caption": "Seychelles",
+    "emoji": "🇸🇨",
+    "square": "flag-sc-square",
+    "wide": "flag-sc-wide"
+  },
+  {
+    "id": "sb",
+    "caption": "Solomon Islands",
+    "emoji": "🇸🇧",
+    "square": "flag-sb-square",
+    "wide": "flag-sb-wide"
+  },
+  {
+    "id": "sa",
+    "caption": "Saudi Arabia",
+    "emoji": "🇸🇦",
+    "square": "flag-sa-square",
+    "wide": "flag-sa-wide"
+  },
+  {
+    "id": "rw",
+    "caption": "Rwanda",
+    "emoji": "🇷🇼",
+    "square": "flag-rw-square",
+    "wide": "flag-rw-wide"
+  },
+  {
+    "id": "ru",
+    "caption": "Russia",
+    "emoji": "🇷🇺",
+    "square": "flag-ru-square",
+    "wide": "flag-ru-wide"
+  },
+  {
+    "id": "rs",
+    "caption": "Serbia",
+    "emoji": "🇷🇸",
+    "square": "flag-rs-square",
+    "wide": "flag-rs-wide"
+  },
+  {
+    "id": "ro",
+    "caption": "Romania",
+    "emoji": "🇷🇴",
+    "square": "flag-ro-square",
+    "wide": "flag-ro-wide"
+  },
+  {
+    "id": "re",
+    "caption": "Reunion",
+    "emoji": "🇷🇪",
+    "square": "flag-re-square",
+    "wide": "flag-re-wide"
+  },
+  {
+    "id": "qa",
+    "caption": "Qatar",
+    "emoji": "🇶🇦",
+    "square": "flag-qa-square",
+    "wide": "flag-qa-wide"
+  },
+  {
+    "id": "py",
+    "caption": "Paraguay",
+    "emoji": "🇵🇾",
+    "square": "flag-py-square",
+    "wide": "flag-py-wide"
+  },
+  {
+    "id": "pw",
+    "caption": "Palau",
+    "emoji": "🇵🇼",
+    "square": "flag-pw-square",
+    "wide": "flag-pw-wide"
+  },
+  {
+    "id": "pt",
+    "caption": "Portugal",
+    "emoji": "🇵🇹",
+    "square": "flag-pt-square",
+    "wide": "flag-pt-wide"
+  },
+  {
+    "id": "ps",
+    "caption": "Palestinian Territory Occupied",
+    "emoji": "🇵🇸",
+    "square": "flag-ps-square",
+    "wide": "flag-ps-wide"
+  },
+  {
+    "id": "pr",
+    "caption": "Puerto Rico",
+    "emoji": "🇵🇷",
+    "square": "flag-pr-square",
+    "wide": "flag-pr-wide"
+  },
+  {
+    "id": "pn",
+    "caption": "Pitcairn Island",
+    "emoji": "🇵🇳",
+    "square": "flag-pn-square",
+    "wide": "flag-pn-wide"
+  },
+  {
+    "id": "pm",
+    "caption": "Saint Pierre and Miquelon",
+    "emoji": "🇵🇲",
+    "square": "flag-pm-square",
+    "wide": "flag-pm-wide"
+  },
+  {
+    "id": "pl",
+    "caption": "Poland",
+    "emoji": "🇵🇱",
+    "square": "flag-pl-square",
+    "wide": "flag-pl-wide"
+  },
+  {
+    "id": "pk",
+    "caption": "Pakistan",
+    "emoji": "🇵🇰",
+    "square": "flag-pk-square",
+    "wide": "flag-pk-wide"
+  },
+  {
+    "id": "ph",
+    "caption": "Philippines",
+    "emoji": "🇵🇭",
+    "square": "flag-ph-square",
+    "wide": "flag-ph-wide"
+  },
+  {
+    "id": "pg",
+    "caption": "Papua New Guinea",
+    "emoji": "🇵🇬",
+    "square": "flag-pg-square",
+    "wide": "flag-pg-wide"
+  },
+  {
+    "id": "pf",
+    "caption": "French Polynesia",
+    "emoji": "🇵🇫",
+    "square": "flag-pf-square",
+    "wide": "flag-pf-wide"
+  },
+  {
+    "id": "pe",
+    "caption": "Peru",
+    "emoji": "🇵🇪",
+    "square": "flag-pe-square",
+    "wide": "flag-pe-wide"
+  },
+  {
+    "id": "pa",
+    "caption": "Panama",
+    "emoji": "🇵🇦",
+    "square": "flag-pa-square",
+    "wide": "flag-pa-wide"
+  },
+  {
+    "id": "om",
+    "caption": "Oman",
+    "emoji": "🇴🇲",
+    "square": "flag-om-square",
+    "wide": "flag-om-wide"
+  },
+  {
+    "id": "nz",
+    "caption": "New Zealand",
+    "emoji": "🇳🇿",
+    "square": "flag-nz-square",
+    "wide": "flag-nz-wide"
+  },
+  {
+    "id": "nu",
+    "caption": "Niue",
+    "emoji": "🇳🇺",
+    "square": "flag-nu-square",
+    "wide": "flag-nu-wide"
+  },
+  {
+    "id": "nr",
+    "caption": "Nauru",
+    "emoji": "🇳🇷",
+    "square": "flag-nr-square",
+    "wide": "flag-nr-wide"
+  },
+  {
+    "id": "np",
+    "caption": "Nepal",
+    "emoji": "🇳🇵",
+    "square": "flag-np-square",
+    "wide": "flag-np-wide"
+  },
+  {
+    "id": "no",
+    "caption": "Norway",
+    "emoji": "🇳🇴",
+    "square": "flag-no-square",
+    "wide": "flag-no-wide"
+  },
+  {
+    "id": "nl",
+    "caption": "Netherlands",
+    "emoji": "🇳🇱",
+    "square": "flag-nl-square",
+    "wide": "flag-nl-wide"
+  },
+  {
+    "id": "ni",
+    "caption": "Nicaragua",
+    "emoji": "🇳🇮",
+    "square": "flag-ni-square",
+    "wide": "flag-ni-wide"
+  },
+  {
+    "id": "ng",
+    "caption": "Nigeria",
+    "emoji": "🇳🇬",
+    "square": "flag-ng-square",
+    "wide": "flag-ng-wide"
+  },
+  {
+    "id": "nf",
+    "caption": "Norfolk Island",
+    "emoji": "🇳🇫",
+    "square": "flag-nf-square",
+    "wide": "flag-nf-wide"
+  },
+  {
+    "id": "ne",
+    "caption": "Niger",
+    "emoji": "🇳🇪",
+    "square": "flag-ne-square",
+    "wide": "flag-ne-wide"
+  },
+  {
+    "id": "nc",
+    "caption": "New Caledonia",
+    "emoji": "🇳🇨",
+    "square": "flag-nc-square",
+    "wide": "flag-nc-wide"
+  },
+  {
+    "id": "na",
+    "caption": "Namibia",
+    "emoji": "🇳🇦",
+    "square": "flag-na-square",
+    "wide": "flag-na-wide"
+  },
+  {
+    "id": "mz",
+    "caption": "Mozambique",
+    "emoji": "🇲🇿",
+    "square": "flag-mz-square",
+    "wide": "flag-mz-wide"
+  },
+  {
+    "id": "my",
+    "caption": "Malaysia",
+    "emoji": "🇲🇾",
+    "square": "flag-my-square",
+    "wide": "flag-my-wide"
+  },
+  {
+    "id": "mx",
+    "caption": "Mexico",
+    "emoji": "🇲🇽",
+    "square": "flag-mx-square",
+    "wide": "flag-mx-wide"
+  },
+  {
+    "id": "mw",
+    "caption": "Malawi",
+    "emoji": "🇲🇼",
+    "square": "flag-mw-square",
+    "wide": "flag-mw-wide"
+  },
+  {
+    "id": "mv",
+    "caption": "Maldives",
+    "emoji": "🇲🇻",
+    "square": "flag-mv-square",
+    "wide": "flag-mv-wide"
+  },
+  {
+    "id": "mu",
+    "caption": "Mauritius",
+    "emoji": "🇲🇺",
+    "square": "flag-mu-square",
+    "wide": "flag-mu-wide"
+  },
+  {
+    "id": "mt",
+    "caption": "Malta",
+    "emoji": "🇲🇹",
+    "square": "flag-mt-square",
+    "wide": "flag-mt-wide"
+  },
+  {
+    "id": "ms",
+    "caption": "Montserrat",
+    "emoji": "🇲🇸",
+    "square": "flag-ms-square",
+    "wide": "flag-ms-wide"
+  },
+  {
+    "id": "mr",
+    "caption": "Mauritania",
+    "emoji": "🇲🇷",
+    "square": "flag-mr-square",
+    "wide": "flag-mr-wide"
+  },
+  {
+    "id": "mq",
+    "caption": "Martinique",
+    "emoji": "🇲🇶",
+    "square": "flag-mq-square",
+    "wide": "flag-mq-wide"
+  },
+  {
+    "id": "mp",
+    "caption": "Northern Mariana Islands",
+    "emoji": "🇲🇵",
+    "square": "flag-mp-square",
+    "wide": "flag-mp-wide"
+  },
+  {
+    "id": "mo",
+    "caption": "Macau S.A.R.",
+    "emoji": "🇲🇴",
+    "square": "flag-mo-square",
+    "wide": "flag-mo-wide"
+  },
+  {
+    "id": "mn",
+    "caption": "Mongolia",
+    "emoji": "🇲🇳",
+    "square": "flag-mn-square",
+    "wide": "flag-mn-wide"
+  },
+  {
+    "id": "mm",
+    "caption": "Myanmar",
+    "emoji": "🇲🇲",
+    "square": "flag-mm-square",
+    "wide": "flag-mm-wide"
+  },
+  {
+    "id": "ml",
+    "caption": "Mali",
+    "emoji": "🇲🇱",
+    "square": "flag-ml-square",
+    "wide": "flag-ml-wide"
+  },
+  {
+    "id": "mk",
+    "caption": "North Macedonia",
+    "emoji": "🇲🇰",
+    "square": "flag-mk-square",
+    "wide": "flag-mk-wide"
+  },
+  {
+    "id": "mh",
+    "caption": "Marshall Islands",
+    "emoji": "🇲🇭",
+    "square": "flag-mh-square",
+    "wide": "flag-mh-wide"
+  },
+  {
+    "id": "mg",
+    "caption": "Madagascar",
+    "emoji": "🇲🇬",
+    "square": "flag-mg-square",
+    "wide": "flag-mg-wide"
+  },
+  {
+    "id": "mf",
+    "caption": "Saint-Martin (French part)",
+    "emoji": "🇲🇫",
+    "square": "flag-mf-square",
+    "wide": "flag-mf-wide"
+  },
+  {
+    "id": "me",
+    "caption": "Montenegro",
+    "emoji": "🇲🇪",
+    "square": "flag-me-square",
+    "wide": "flag-me-wide"
+  },
+  {
+    "id": "md",
+    "caption": "Moldova",
+    "emoji": "🇲🇩",
+    "square": "flag-md-square",
+    "wide": "flag-md-wide"
+  },
+  {
+    "id": "mc",
+    "caption": "Monaco",
+    "emoji": "🇲🇨",
+    "square": "flag-mc-square",
+    "wide": "flag-mc-wide"
+  },
+  {
+    "id": "ma",
+    "caption": "Morocco",
+    "emoji": "🇲🇦",
+    "square": "flag-ma-square",
+    "wide": "flag-ma-wide"
+  },
+  {
+    "id": "ly",
+    "caption": "Libya",
+    "emoji": "🇱🇾",
+    "square": "flag-ly-square",
+    "wide": "flag-ly-wide"
+  },
+  {
+    "id": "lv",
+    "caption": "Latvia",
+    "emoji": "🇱🇻",
+    "square": "flag-lv-square",
+    "wide": "flag-lv-wide"
+  },
+  {
+    "id": "lu",
+    "caption": "Luxembourg",
+    "emoji": "🇱🇺",
+    "square": "flag-lu-square",
+    "wide": "flag-lu-wide"
+  },
+  {
+    "id": "lt",
+    "caption": "Lithuania",
+    "emoji": "🇱🇹",
+    "square": "flag-lt-square",
+    "wide": "flag-lt-wide"
+  },
+  {
+    "id": "ls",
+    "caption": "Lesotho",
+    "emoji": "🇱🇸",
+    "square": "flag-ls-square",
+    "wide": "flag-ls-wide"
+  },
+  {
+    "id": "lr",
+    "caption": "Liberia",
+    "emoji": "🇱🇷",
+    "square": "flag-lr-square",
+    "wide": "flag-lr-wide"
+  },
+  {
+    "id": "lk",
+    "caption": "Sri Lanka",
+    "emoji": "🇱🇰",
+    "square": "flag-lk-square",
+    "wide": "flag-lk-wide"
+  },
+  {
+    "id": "li",
+    "caption": "Liechtenstein",
+    "emoji": "🇱🇮",
+    "square": "flag-li-square",
+    "wide": "flag-li-wide"
+  },
+  {
+    "id": "lc",
+    "caption": "Saint Lucia",
+    "emoji": "🇱🇨",
+    "square": "flag-lc-square",
+    "wide": "flag-lc-wide"
+  },
+  {
+    "id": "lb",
+    "caption": "Lebanon",
+    "emoji": "🇱🇧",
+    "square": "flag-lb-square",
+    "wide": "flag-lb-wide"
+  },
+  {
+    "id": "la",
+    "caption": "Laos",
+    "emoji": "🇱🇦",
+    "square": "flag-la-square",
+    "wide": "flag-la-wide"
+  },
+  {
+    "id": "kz",
+    "caption": "Kazakhstan",
+    "emoji": "🇰🇿",
+    "square": "flag-kz-square",
+    "wide": "flag-kz-wide"
+  },
+  {
+    "id": "ky",
+    "caption": "Cayman Islands",
+    "emoji": "🇰🇾",
+    "square": "flag-ky-square",
+    "wide": "flag-ky-wide"
+  },
+  {
+    "id": "kw",
+    "caption": "Kuwait",
+    "emoji": "🇰🇼",
+    "square": "flag-kw-square",
+    "wide": "flag-kw-wide"
+  },
+  {
+    "id": "kr",
+    "caption": "South Korea",
+    "emoji": "🇰🇷",
+    "square": "flag-kr-square",
+    "wide": "flag-kr-wide"
+  },
+  {
+    "id": "kp",
+    "caption": "North Korea",
+    "emoji": "🇰🇵",
+    "square": "flag-kp-square",
+    "wide": "flag-kp-wide"
+  },
+  {
+    "id": "kn",
+    "caption": "Saint Kitts and Nevis",
+    "emoji": "🇰🇳",
+    "square": "flag-kn-square",
+    "wide": "flag-kn-wide"
+  },
+  {
+    "id": "km",
+    "caption": "Comoros",
+    "emoji": "🇰🇲",
+    "square": "flag-km-square",
+    "wide": "flag-km-wide"
+  },
+  {
+    "id": "ki",
+    "caption": "Kiribati",
+    "emoji": "🇰🇮",
+    "square": "flag-ki-square",
+    "wide": "flag-ki-wide"
+  },
+  {
+    "id": "kh",
+    "caption": "Cambodia",
+    "emoji": "🇰🇭",
+    "square": "flag-kh-square",
+    "wide": "flag-kh-wide"
+  },
+  {
+    "id": "kg",
+    "caption": "Kyrgyzstan",
+    "emoji": "🇰🇬",
+    "square": "flag-kg-square",
+    "wide": "flag-kg-wide"
+  },
+  {
+    "id": "ke",
+    "caption": "Kenya",
+    "emoji": "🇰🇪",
+    "square": "flag-ke-square",
+    "wide": "flag-ke-wide"
+  },
+  {
+    "id": "jp",
+    "caption": "Japan",
+    "emoji": "🇯🇵",
+    "square": "flag-jp-square",
+    "wide": "flag-jp-wide"
+  },
+  {
+    "id": "jo",
+    "caption": "Jordan",
+    "emoji": "🇯🇴",
+    "square": "flag-jo-square",
+    "wide": "flag-jo-wide"
+  },
+  {
+    "id": "jm",
+    "caption": "Jamaica",
+    "emoji": "🇯🇲",
+    "square": "flag-jm-square",
+    "wide": "flag-jm-wide"
+  },
+  {
+    "id": "je",
+    "caption": "Jersey",
+    "emoji": "🇯🇪",
+    "square": "flag-je-square",
+    "wide": "flag-je-wide"
+  },
+  {
+    "id": "it",
+    "caption": "Italy",
+    "emoji": "🇮🇹",
+    "square": "flag-it-square",
+    "wide": "flag-it-wide"
+  },
+  {
+    "id": "is",
+    "caption": "Iceland",
+    "emoji": "🇮🇸",
+    "square": "flag-is-square",
+    "wide": "flag-is-wide"
+  },
+  {
+    "id": "ir",
+    "caption": "Iran",
+    "emoji": "🇮🇷",
+    "square": "flag-ir-square",
+    "wide": "flag-ir-wide"
+  },
+  {
+    "id": "iq",
+    "caption": "Iraq",
+    "emoji": "🇮🇶",
+    "square": "flag-iq-square",
+    "wide": "flag-iq-wide"
+  },
+  {
+    "id": "io",
+    "caption": "British Indian Ocean Territory",
+    "emoji": "🇮🇴",
+    "square": "flag-io-square",
+    "wide": "flag-io-wide"
+  },
+  {
+    "id": "im",
+    "caption": "Isle of Man",
+    "emoji": "🇮🇲",
+    "square": "flag-im-square",
+    "wide": "flag-im-wide"
+  },
+  {
+    "id": "il",
+    "caption": "Israel",
+    "emoji": "🇮🇱",
+    "square": "flag-il-square",
+    "wide": "flag-il-wide"
+  },
+  {
+    "id": "ie",
+    "caption": "Ireland",
+    "emoji": "🇮🇪",
+    "square": "flag-ie-square",
+    "wide": "flag-ie-wide"
+  },
+  {
+    "id": "id",
+    "caption": "Indonesia",
+    "emoji": "🇮🇩",
+    "square": "flag-id-square",
+    "wide": "flag-id-wide"
+  },
+  {
+    "id": "hu",
+    "caption": "Hungary",
+    "emoji": "🇭🇺",
+    "square": "flag-hu-square",
+    "wide": "flag-hu-wide"
+  },
+  {
+    "id": "ht",
+    "caption": "Haiti",
+    "emoji": "🇭🇹",
+    "square": "flag-ht-square",
+    "wide": "flag-ht-wide"
+  },
+  {
+    "id": "hr",
+    "caption": "Croatia",
+    "emoji": "🇭🇷",
+    "square": "flag-hr-square",
+    "wide": "flag-hr-wide"
+  },
+  {
+    "id": "hn",
+    "caption": "Honduras",
+    "emoji": "🇭🇳",
+    "square": "flag-hn-square",
+    "wide": "flag-hn-wide"
+  },
+  {
+    "id": "hk",
+    "caption": "Hong Kong S.A.R.",
+    "emoji": "🇭🇰",
+    "square": "flag-hk-square",
+    "wide": "flag-hk-wide"
+  },
+  {
+    "id": "gy",
+    "caption": "Guyana",
+    "emoji": "🇬🇾",
+    "square": "flag-gy-square",
+    "wide": "flag-gy-wide"
+  },
+  {
+    "id": "gw",
+    "caption": "Guinea-Bissau",
+    "emoji": "🇬🇼",
+    "square": "flag-gw-square",
+    "wide": "flag-gw-wide"
+  },
+  {
+    "id": "gu",
+    "caption": "Guam",
+    "emoji": "🇬🇺",
+    "square": "flag-gu-square",
+    "wide": "flag-gu-wide"
+  },
+  {
+    "id": "gt",
+    "caption": "Guatemala",
+    "emoji": "🇬🇹",
+    "square": "flag-gt-square",
+    "wide": "flag-gt-wide"
+  },
+  {
+    "id": "gs",
+    "caption": "South Georgia",
+    "emoji": "🇬🇸",
+    "square": "flag-gs-square",
+    "wide": "flag-gs-wide"
+  },
+  {
+    "id": "gr",
+    "caption": "Greece",
+    "emoji": "🇬🇷",
+    "square": "flag-gr-square",
+    "wide": "flag-gr-wide"
+  },
+  {
+    "id": "gq",
+    "caption": "Equatorial Guinea",
+    "emoji": "🇬🇶",
+    "square": "flag-gq-square",
+    "wide": "flag-gq-wide"
+  },
+  {
+    "id": "gp",
+    "caption": "Guadeloupe",
+    "emoji": "🇬🇵",
+    "square": "flag-gp-square",
+    "wide": "flag-gp-wide"
+  },
+  {
+    "id": "gn",
+    "caption": "Guinea",
+    "emoji": "🇬🇳",
+    "square": "flag-gn-square",
+    "wide": "flag-gn-wide"
+  },
+  {
+    "id": "gm",
+    "caption": "The Gambia",
+    "emoji": "🇬🇲",
+    "square": "flag-gm-square",
+    "wide": "flag-gm-wide"
+  },
+  {
+    "id": "gl",
+    "caption": "Greenland",
+    "emoji": "🇬🇱",
+    "square": "flag-gl-square",
+    "wide": "flag-gl-wide"
+  },
+  {
+    "id": "gi",
+    "caption": "Gibraltar",
+    "emoji": "🇬🇮",
+    "square": "flag-gi-square",
+    "wide": "flag-gi-wide"
+  },
+  {
+    "id": "gh",
+    "caption": "Ghana",
+    "emoji": "🇬🇭",
+    "square": "flag-gh-square",
+    "wide": "flag-gh-wide"
+  },
+  {
+    "id": "gg",
+    "caption": "Guernsey and Alderney",
+    "emoji": "🇬🇬",
+    "square": "flag-gg-square",
+    "wide": "flag-gg-wide"
+  },
+  {
+    "id": "gf",
+    "caption": "French Guiana",
+    "emoji": "🇬🇫",
+    "square": "flag-gf-square",
+    "wide": "flag-gf-wide"
+  },
+  {
+    "id": "ge",
+    "caption": "Georgia",
+    "emoji": "🇬🇪",
+    "square": "flag-ge-square",
+    "wide": "flag-ge-wide"
+  },
+  {
+    "id": "gd",
+    "caption": "Grenada",
+    "emoji": "🇬🇩",
+    "square": "flag-gd-square",
+    "wide": "flag-gd-wide"
+  },
+  {
+    "id": "gb",
+    "caption": "United Kingdom",
+    "emoji": "🇬🇧",
+    "square": "flag-gb-square",
+    "wide": "flag-gb-wide"
+  },
+  {
+    "id": "in",
+    "caption": "India",
+    "emoji": "🇮🇳",
+    "square": "flag-in-square",
+    "wide": "flag-in-wide"
+  },
+  {
+    "id": "ga",
+    "caption": "Gabon",
+    "emoji": "🇬🇦",
+    "square": "flag-ga-square",
+    "wide": "flag-ga-wide"
+  },
+  {
+    "id": "fr",
+    "caption": "France",
+    "emoji": "🇫🇷",
+    "square": "flag-fr-square",
+    "wide": "flag-fr-wide"
+  },
+  {
+    "id": "fo",
+    "caption": "Faroe Islands",
+    "emoji": "🇫🇴",
+    "square": "flag-fo-square",
+    "wide": "flag-fo-wide"
+  },
+  {
+    "id": "fm",
+    "caption": "Micronesia",
+    "emoji": "🇫🇲",
+    "square": "flag-fm-square",
+    "wide": "flag-fm-wide"
+  },
+  {
+    "id": "fk",
+    "caption": "Falkland Islands",
+    "emoji": "🇫🇰",
+    "square": "flag-fk-square",
+    "wide": "flag-fk-wide"
+  },
+  {
+    "id": "fj",
+    "caption": "Fiji Islands",
+    "emoji": "🇫🇯",
+    "square": "flag-fj-square",
+    "wide": "flag-fj-wide"
+  },
+  {
+    "id": "fi",
+    "caption": "Finland",
+    "emoji": "🇫🇮",
+    "square": "flag-fi-square",
+    "wide": "flag-fi-wide"
+  },
+  {
+    "id": "eu",
+    "caption": "European Union",
+    "emoji": "🇪🇺",
+    "square": "flag-eu-square",
+    "wide": "flag-eu-wide"
+  },
+  {
+    "id": "et",
+    "caption": "Ethiopia",
+    "emoji": "🇪🇹",
+    "square": "flag-et-square",
+    "wide": "flag-et-wide"
+  },
+  {
+    "id": "es",
+    "caption": "Spain",
+    "emoji": "🇪🇸",
+    "square": "flag-es-square",
+    "wide": "flag-es-wide"
+  },
+  {
+    "id": "er",
+    "caption": "Eritrea",
+    "emoji": "🇪🇷",
+    "square": "flag-er-square",
+    "wide": "flag-er-wide"
+  },
+  {
+    "id": "eh",
+    "caption": "Western Sahara",
+    "emoji": "🇪🇭",
+    "square": "flag-eh-square",
+    "wide": "flag-eh-wide"
+  },
+  {
+    "id": "eg",
+    "caption": "Egypt",
+    "emoji": "🇪🇬",
+    "square": "flag-eg-square",
+    "wide": "flag-eg-wide"
+  },
+  {
+    "id": "ee",
+    "caption": "Estonia",
+    "emoji": "🇪🇪",
+    "square": "flag-ee-square",
+    "wide": "flag-ee-wide"
+  },
+  {
+    "id": "ec",
+    "caption": "Ecuador",
+    "emoji": "🇪🇨",
+    "square": "flag-ec-square",
+    "wide": "flag-ec-wide"
+  },
+  {
+    "id": "dz",
+    "caption": "Algeria",
+    "emoji": "🇩🇿",
+    "square": "flag-dz-square",
+    "wide": "flag-dz-wide"
+  },
+  {
+    "id": "do",
+    "caption": "Dominican Republic",
+    "emoji": "🇩🇴",
+    "square": "flag-do-square",
+    "wide": "flag-do-wide"
+  },
+  {
+    "id": "dm",
+    "caption": "Dominica",
+    "emoji": "🇩🇲",
+    "square": "flag-dm-square",
+    "wide": "flag-dm-wide"
+  },
+  {
+    "id": "dk",
+    "caption": "Denmark",
+    "emoji": "🇩🇰",
+    "square": "flag-dk-square",
+    "wide": "flag-dk-wide"
+  },
+  {
+    "id": "dj",
+    "caption": "Djibouti",
+    "emoji": "🇩🇯",
+    "square": "flag-dj-square",
+    "wide": "flag-dj-wide"
+  },
+  {
+    "id": "de",
+    "caption": "Germany",
+    "emoji": "🇩🇪",
+    "square": "flag-de-square",
+    "wide": "flag-de-wide"
+  },
+  {
+    "id": "cz",
+    "caption": "Czech Republic",
+    "emoji": "🇨🇿",
+    "square": "flag-cz-square",
+    "wide": "flag-cz-wide"
+  },
+  {
+    "id": "cx",
+    "caption": "Christmas Island",
+    "emoji": "🇨🇽",
+    "square": "flag-cx-square",
+    "wide": "flag-cx-wide"
+  },
+  {
+    "id": "cv",
+    "caption": "Cape Verde",
+    "emoji": "🇨🇻",
+    "square": "flag-cv-square",
+    "wide": "flag-cv-wide"
+  },
+  {
+    "id": "cw",
+    "caption": "Curaçao",
+    "emoji": "🇨🇼",
+    "square": "flag-cw-square",
+    "wide": "flag-cw-wide"
+  },
+  {
+    "id": "cu",
+    "caption": "Cuba",
+    "emoji": "🇨🇺",
+    "square": "flag-cu-square",
+    "wide": "flag-cu-wide"
+  },
+  {
+    "id": "cr",
+    "caption": "Costa Rica",
+    "emoji": "🇨🇷",
+    "square": "flag-cr-square",
+    "wide": "flag-cr-wide"
+  },
+  {
+    "id": "co",
+    "caption": "Colombia",
+    "emoji": "🇨🇴",
+    "square": "flag-co-square",
+    "wide": "flag-co-wide"
+  },
+  {
+    "id": "cn",
+    "caption": "China",
+    "emoji": "🇨🇳",
+    "square": "flag-cn-square",
+    "wide": "flag-cn-wide"
+  },
+  {
+    "id": "cm",
+    "caption": "Cameroon",
+    "emoji": "🇨🇲",
+    "square": "flag-cm-square",
+    "wide": "flag-cm-wide"
+  },
+  {
+    "id": "ck",
+    "caption": "Cook Islands",
+    "emoji": "🇨🇰",
+    "square": "flag-ck-square",
+    "wide": "flag-ck-wide"
+  },
+  {
+    "id": "ci",
+    "caption": "Cote D'Ivoire (Ivory Coast)",
+    "emoji": "🇨🇮",
+    "square": "flag-ci-square",
+    "wide": "flag-ci-wide"
+  },
+  {
+    "id": "ch",
+    "caption": "Switzerland",
+    "emoji": "🇨🇭",
+    "square": "flag-ch-square",
+    "wide": "flag-ch-wide"
+  },
+  {
+    "id": "cg",
+    "caption": "Congo",
+    "emoji": "🇨🇬",
+    "square": "flag-cg-square",
+    "wide": "flag-cg-wide"
+  },
+  {
+    "id": "cf",
+    "caption": "Central African Republic",
+    "emoji": "🇨🇫",
+    "square": "flag-cf-square",
+    "wide": "flag-cf-wide"
+  },
+  {
+    "id": "cd",
+    "caption": "Democratic Republic of the Congo",
+    "emoji": "🇨🇩",
+    "square": "flag-cd-square",
+    "wide": "flag-cd-wide"
+  },
+  {
+    "id": "cc",
+    "caption": "Cocos (Keeling) Islands",
+    "emoji": "🇨🇨",
+    "square": "flag-cc-square",
+    "wide": "flag-cc-wide"
+  },
+  {
+    "id": "ca",
+    "caption": "Canada",
+    "emoji": "🇨🇦",
+    "square": "flag-ca-square",
+    "wide": "flag-ca-wide"
+  },
+  {
+    "id": "cl",
+    "caption": "Chile",
+    "emoji": "🇨🇱",
+    "square": "flag-cl-square",
+    "wide": "flag-cl-wide"
+  },
+  {
+    "id": "bz",
+    "caption": "Belize",
+    "emoji": "🇧🇿",
+    "square": "flag-bz-square",
+    "wide": "flag-bz-wide"
+  },
+  {
+    "id": "by",
+    "caption": "Belarus",
+    "emoji": "🇧🇾",
+    "square": "flag-by-square",
+    "wide": "flag-by-wide"
+  },
+  {
+    "id": "bw",
+    "caption": "Botswana",
+    "emoji": "🇧🇼",
+    "square": "flag-bw-square",
+    "wide": "flag-bw-wide"
+  },
+  {
+    "id": "bt",
+    "caption": "Bhutan",
+    "emoji": "🇧🇹",
+    "square": "flag-bt-square",
+    "wide": "flag-bt-wide"
+  },
+  {
+    "id": "bs",
+    "caption": "The Bahamas",
+    "emoji": "🇧🇸",
+    "square": "flag-bs-square",
+    "wide": "flag-bs-wide"
+  },
+  {
+    "id": "br",
+    "caption": "Brazil",
+    "emoji": "🇧🇷",
+    "square": "flag-br-square",
+    "wide": "flag-br-wide"
+  },
+  {
+    "id": "bq",
+    "caption": "Bonaire, Sint Eustatius and Saba",
+    "emoji": "🇧🇶",
+    "square": "flag-bq-square",
+    "wide": "flag-bq-wide"
+  },
+  {
+    "id": "bo",
+    "caption": "Bolivia",
+    "emoji": "🇧🇴",
+    "square": "flag-bo-square",
+    "wide": "flag-bo-wide"
+  },
+  {
+    "id": "bn",
+    "caption": "Brunei",
+    "emoji": "🇧🇳",
+    "square": "flag-bn-square",
+    "wide": "flag-bn-wide"
+  },
+  {
+    "id": "bm",
+    "caption": "Bermuda",
+    "emoji": "🇧🇲",
+    "square": "flag-bm-square",
+    "wide": "flag-bm-wide"
+  },
+  {
+    "id": "bl",
+    "caption": "Saint-Barthelemy",
+    "emoji": "🇧🇱",
+    "square": "flag-bl-square",
+    "wide": "flag-bl-wide"
+  },
+  {
+    "id": "bj",
+    "caption": "Benin",
+    "emoji": "🇧🇯",
+    "square": "flag-bj-square",
+    "wide": "flag-bj-wide"
+  },
+  {
+    "id": "bi",
+    "caption": "Burundi",
+    "emoji": "🇧🇮",
+    "square": "flag-bi-square",
+    "wide": "flag-bi-wide"
+  },
+  {
+    "id": "bh",
+    "caption": "Bahrain",
+    "emoji": "🇧🇭",
+    "square": "flag-bh-square",
+    "wide": "flag-bh-wide"
+  },
+  {
+    "id": "bg",
+    "caption": "Bulgaria",
+    "emoji": "🇧🇬",
+    "square": "flag-bg-square",
+    "wide": "flag-bg-wide"
+  },
+  {
+    "id": "bf",
+    "caption": "Burkina Faso",
+    "emoji": "🇧🇫",
+    "square": "flag-bf-square",
+    "wide": "flag-bf-wide"
+  },
+  {
+    "id": "be",
+    "caption": "Belgium",
+    "emoji": "🇧🇪",
+    "square": "flag-be-square",
+    "wide": "flag-be-wide"
+  },
+  {
+    "id": "bd",
+    "caption": "Bangladesh",
+    "emoji": "🇧🇩",
+    "square": "flag-bd-square",
+    "wide": "flag-bd-wide"
+  },
+  {
+    "id": "bb",
+    "caption": "Barbados",
+    "emoji": "🇧🇧",
+    "square": "flag-bb-square",
+    "wide": "flag-bb-wide"
+  },
+  {
+    "id": "az",
+    "caption": "Azerbaijan",
+    "emoji": "🇦🇿",
+    "square": "flag-az-square",
+    "wide": "flag-az-wide"
+  },
+  {
+    "id": "ax",
+    "caption": "Aland Islands",
+    "emoji": "🇦🇽",
+    "square": "flag-ax-square",
+    "wide": "flag-ax-wide"
+  },
+  {
+    "id": "aw",
+    "caption": "Aruba",
+    "emoji": "🇦🇼",
+    "square": "flag-aw-square",
+    "wide": "flag-aw-wide"
+  },
+  {
+    "id": "ba",
+    "caption": "Bosnia and Herzegovina",
+    "emoji": "🇧🇦",
+    "square": "flag-ba-square",
+    "wide": "flag-ba-wide"
+  },
+  {
+    "id": "au",
+    "caption": "Australia",
+    "emoji": "🇦🇺",
+    "square": "flag-au-square",
+    "wide": "flag-au-wide"
+  },
+  {
+    "id": "at",
+    "caption": "Austria",
+    "emoji": "🇦🇹",
+    "square": "flag-at-square",
+    "wide": "flag-at-wide"
+  },
+  {
+    "id": "as",
+    "caption": "American Samoa",
+    "emoji": "🇦🇸",
+    "square": "flag-as-square",
+    "wide": "flag-as-wide"
+  },
+  {
+    "id": "ar",
+    "caption": "Argentina",
+    "emoji": "🇦🇷",
+    "square": "flag-ar-square",
+    "wide": "flag-ar-wide"
+  },
+  {
+    "id": "ao",
+    "caption": "Angola",
+    "emoji": "🇦🇴",
+    "square": "flag-ao-square",
+    "wide": "flag-ao-wide"
+  },
+  {
+    "id": "am",
+    "caption": "Armenia",
+    "emoji": "🇦🇲",
+    "square": "flag-am-square",
+    "wide": "flag-am-wide"
+  },
+  {
+    "id": "al",
+    "caption": "Albania",
+    "emoji": "🇦🇱",
+    "square": "flag-al-square",
+    "wide": "flag-al-wide"
+  },
+  {
+    "id": "ai",
+    "caption": "Anguilla",
+    "emoji": "🇦🇮",
+    "square": "flag-ai-square",
+    "wide": "flag-ai-wide"
+  },
+  {
+    "id": "ag",
+    "caption": "Antigua and Barbuda",
+    "emoji": "🇦🇬",
+    "square": "flag-ag-square",
+    "wide": "flag-ag-wide"
+  },
+  {
+    "id": "af",
+    "caption": "Afghanistan",
+    "emoji": "🇦🇫",
+    "square": "flag-af-square",
+    "wide": "flag-af-wide"
+  },
+  {
+    "id": "ae",
+    "caption": "United Arab Emirates",
+    "emoji": "🇦🇪",
+    "square": "flag-ae-square",
+    "wide": "flag-ae-wide"
+  },
+  {
+    "id": "ad",
+    "caption": "Andorra",
+    "emoji": "🇦🇩",
+    "square": "flag-ad-square",
+    "wide": "flag-ad-wide"
+  },
+  {
+    "id": "cy",
+    "caption": "Cyprus",
+    "emoji": "🇨🇾",
+    "square": "flag-cy-square",
+    "wide": "flag-cy-wide"
+  },
+  {
+    "id": "pirate",
+    "caption": "Pirate Flag",
+    "emoji": "🏴‍☠️",
+    "square": null,
+    "wide": null
+  },
+  {
+    "id": "aq",
+    "caption": "Antarctica",
+    "emoji": "🇦🇶",
+    "square": "flag-aq-square",
+    "wide": "flag-aq-wide"
+  },
+  {
+    "id": "bv",
+    "caption": "Bouvet Island",
+    "emoji": "🇧🇻",
+    "square": "flag-bv-square",
+    "wide": "flag-bv-wide"
+  },
+  {
+    "id": "hm",
+    "caption": "Heard Island and McDonald Islands",
+    "emoji": "🇭🇲",
+    "square": "flag-hm-square",
+    "wide": "flag-hm-wide"
+  }
+]

@@ -1,0 +1,221 @@
+{
+  "id": "UM",
+  "name": "United States Minor Outlying Islands",
+  "aliases": [
+    "U.S. Outlying Islands",
+    "U.S. Minor Outlying Islands"
+  ],
+  "nativeName": "United States Minor Outlying Islands",
+  "iso3": "UMI",
+  "numericCode": "581",
+  "phoneCode": "1",
+  "tld": ".us",
+  "latitude": 0,
+  "longitude": 0,
+  "flagId": "um",
+  "regionId": "americas",
+  "subregionId": "northern-america",
+  "currencyIds": [
+    "USD"
+  ],
+  "timezoneIds": [
+    "Pacific/Midway",
+    "Pacific/Wake"
+  ],
+  "officialLanguageIds": [
+    "en"
+  ],
+  "otherLanguageIds": [],
+  "translations": [
+    {
+      "locale": "ko",
+      "name": "미국령 군소 제도",
+      "aliases": [
+        "미국령 해외 제도"
+      ]
+    },
+    {
+      "locale": "pt-BR",
+      "name": "Ilhas Menores Distantes dos Estados Unidos",
+      "aliases": [
+        "Ilhas Menores Distantes dos EUA"
+      ]
+    },
+    {
+      "locale": "pt",
+      "name": "Ilhas Menores Distantes dos Estados Unidos",
+      "aliases": [
+        "Ilhas Menores Afastadas dos EUA"
+      ]
+    },
+    {
+      "locale": "nl",
+      "name": "Kleine afgelegen eilanden van de Verenigde Staten",
+      "aliases": [
+        "Amerikaanse Kleinere Afgelegen Eilanden"
+      ]
+    },
+    {
+      "locale": "hr",
+      "name": "Mali udaljeni otoci SAD-a"
+    },
+    {
+      "locale": "fa",
+      "name": "جزایر دورافتادهٔ ایالات متحده"
+    },
+    {
+      "locale": "de",
+      "name": "Kleinere Inselbesitzungen der Vereinigten Staaten",
+      "aliases": [
+        "Amerikanische Überseeinseln",
+        "Kleinere Amerikanische Überseeinseln"
+      ]
+    },
+    {
+      "locale": "es",
+      "name": "Islas Ultramarinas Menores de Estados Unidos",
+      "aliases": [
+        "Islas menores alejadas de EE. UU.",
+        "Islas ultramarinas de Estados Unidos"
+      ]
+    },
+    {
+      "locale": "fr",
+      "name": "Îles mineures éloignées des États-Unis"
+    },
+    {
+      "locale": "ja",
+      "name": "合衆国領有小離島"
+    },
+    {
+      "locale": "it",
+      "name": "Isole minori esterne degli Stati Uniti d'America",
+      "aliases": [
+        "Isole Minori Esterne degli Stati Uniti"
+      ]
+    },
+    {
+      "locale": "zh-CN",
+      "name": "美国本土外小岛屿"
+    },
+    {
+      "locale": "tr",
+      "name": "ABD Küçük Harici Adaları"
+    },
+    {
+      "locale": "ru",
+      "name": "Малые отдаленные острова Соединенных Штатов",
+      "aliases": [
+        "Внешние малые о-ва (США)",
+        "Внешние малые острова США"
+      ]
+    },
+    {
+      "locale": "uk",
+      "name": "Малі віддалені острови Сполучених Штатів",
+      "aliases": [
+        "Віддалені острови США",
+        "Зовнішні малі острови США"
+      ]
+    },
+    {
+      "locale": "pl",
+      "name": "Mniejsze Wyspy Zewnętrzne Stanów Zjednoczonych",
+      "aliases": [
+        "Dalekie Wyspy Mniejsze Stanów Zjednoczonych"
+      ]
+    }
+  ],
+  "states": [
+    {
+      "id": "UM-81",
+      "name": "Baker Island",
+      "stateCode": "81",
+      "latitude": 0.1936266,
+      "longitude": -176.476908,
+      "type": "island",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "UM-84",
+      "name": "Howland Island",
+      "stateCode": "84",
+      "latitude": 0.8113219,
+      "longitude": -176.6182736,
+      "type": "island",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "UM-86",
+      "name": "Jarvis Island",
+      "stateCode": "86",
+      "latitude": -0.3743503,
+      "longitude": -159.9967206,
+      "type": "island",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "UM-67",
+      "name": "Johnston Atoll",
+      "stateCode": "67",
+      "latitude": 16.7295035,
+      "longitude": -169.5336477,
+      "type": "island",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "UM-89",
+      "name": "Kingman Reef",
+      "stateCode": "89",
+      "latitude": 6.383333,
+      "longitude": -162.416667,
+      "type": "island",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "UM-71",
+      "name": "Midway Islands",
+      "stateCode": "71",
+      "latitude": 28.2072168,
+      "longitude": -177.3734926,
+      "type": "island",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "UM-76",
+      "name": "Navassa Island",
+      "stateCode": "76",
+      "latitude": 18.4100689,
+      "longitude": -75.0114612,
+      "type": "island",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "UM-95",
+      "name": "Palmyra Atoll",
+      "stateCode": "95",
+      "latitude": 5.8885026,
+      "longitude": -162.0786656,
+      "type": "island",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "UM-79",
+      "name": "Wake Island",
+      "stateCode": "79",
+      "latitude": 19.279619,
+      "longitude": 166.6499348,
+      "type": "island",
+      "translations": [],
+      "cities": []
+    }
+  ]
+}

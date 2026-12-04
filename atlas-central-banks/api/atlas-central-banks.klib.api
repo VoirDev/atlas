@@ -1,0 +1,62 @@
+// Klib ABI Dump
+// Targets: [iosArm64, iosSimulatorArm64, js, wasmJs]
+// Rendering settings:
+// - Signature version: 2
+// - Show manifest properties: true
+// - Show declarations: true
+
+// Library unique name: <dev.voir.atlas:atlas-central-banks>
+final class dev.voir.atlas.centralbanks/CentralBank { // dev.voir.atlas.centralbanks/CentralBank|null[0]
+    final val countryCodes // dev.voir.atlas.centralbanks/CentralBank.countryCodes|{}countryCodes[0]
+        final fun <get-countryCodes>(): kotlin.collections/List<dev.voir.atlas/CountryCode> // dev.voir.atlas.centralbanks/CentralBank.countryCodes.<get-countryCodes>|<get-countryCodes>(){}[0]
+    final val currencyCodes // dev.voir.atlas.centralbanks/CentralBank.currencyCodes|{}currencyCodes[0]
+        final fun <get-currencyCodes>(): kotlin.collections/List<dev.voir.atlas/CurrencyCode> // dev.voir.atlas.centralbanks/CentralBank.currencyCodes.<get-currencyCodes>|<get-currencyCodes>(){}[0]
+    final val establishmentYear // dev.voir.atlas.centralbanks/CentralBank.establishmentYear|{}establishmentYear[0]
+        final fun <get-establishmentYear>(): kotlin/Int? // dev.voir.atlas.centralbanks/CentralBank.establishmentYear.<get-establishmentYear>|<get-establishmentYear>(){}[0]
+    final val id // dev.voir.atlas.centralbanks/CentralBank.id|{}id[0]
+        final fun <get-id>(): dev.voir.atlas.centralbanks/CentralBankId // dev.voir.atlas.centralbanks/CentralBank.id.<get-id>|<get-id>(){}[0]
+    final val name // dev.voir.atlas.centralbanks/CentralBank.name|{}name[0]
+        final fun <get-name>(): kotlin/String // dev.voir.atlas.centralbanks/CentralBank.name.<get-name>|<get-name>(){}[0]
+    final val nativeName // dev.voir.atlas.centralbanks/CentralBank.nativeName|{}nativeName[0]
+        final fun <get-nativeName>(): kotlin/String? // dev.voir.atlas.centralbanks/CentralBank.nativeName.<get-nativeName>|<get-nativeName>(){}[0]
+    final val websiteUrl // dev.voir.atlas.centralbanks/CentralBank.websiteUrl|{}websiteUrl[0]
+        final fun <get-websiteUrl>(): kotlin/String? // dev.voir.atlas.centralbanks/CentralBank.websiteUrl.<get-websiteUrl>|<get-websiteUrl>(){}[0]
+
+    final fun toString(): kotlin/String // dev.voir.atlas.centralbanks/CentralBank.toString|toString(){}[0]
+}
+
+final class dev.voir.atlas.centralbanks/CentralBankCatalog { // dev.voir.atlas.centralbanks/CentralBankCatalog|null[0]
+    final val all // dev.voir.atlas.centralbanks/CentralBankCatalog.all|{}all[0]
+        final fun <get-all>(): kotlin.collections/List<dev.voir.atlas.centralbanks/CentralBank> // dev.voir.atlas.centralbanks/CentralBankCatalog.all.<get-all>|<get-all>(){}[0]
+
+    final fun byCountry(dev.voir.atlas/CountryCode): kotlin.collections/List<dev.voir.atlas.centralbanks/CentralBank> // dev.voir.atlas.centralbanks/CentralBankCatalog.byCountry|byCountry(dev.voir.atlas.CountryCode){}[0]
+    final fun byCountry(kotlin/String): kotlin.collections/List<dev.voir.atlas.centralbanks/CentralBank> // dev.voir.atlas.centralbanks/CentralBankCatalog.byCountry|byCountry(kotlin.String){}[0]
+    final fun byCurrency(dev.voir.atlas/CurrencyCode): kotlin.collections/List<dev.voir.atlas.centralbanks/CentralBank> // dev.voir.atlas.centralbanks/CentralBankCatalog.byCurrency|byCurrency(dev.voir.atlas.CurrencyCode){}[0]
+    final fun byCurrency(kotlin/String): kotlin.collections/List<dev.voir.atlas.centralbanks/CentralBank> // dev.voir.atlas.centralbanks/CentralBankCatalog.byCurrency|byCurrency(kotlin.String){}[0]
+    final fun get(dev.voir.atlas.centralbanks/CentralBankId): dev.voir.atlas.centralbanks/CentralBank? // dev.voir.atlas.centralbanks/CentralBankCatalog.get|get(dev.voir.atlas.centralbanks.CentralBankId){}[0]
+    final fun get(kotlin/String): dev.voir.atlas.centralbanks/CentralBank? // dev.voir.atlas.centralbanks/CentralBankCatalog.get|get(kotlin.String){}[0]
+    final fun search(kotlin/String, kotlin/Int? = ...): kotlin.collections/List<dev.voir.atlas.centralbanks/CentralBank> // dev.voir.atlas.centralbanks/CentralBankCatalog.search|search(kotlin.String;kotlin.Int?){}[0]
+}
+
+final value class dev.voir.atlas.centralbanks/CentralBankId { // dev.voir.atlas.centralbanks/CentralBankId|null[0]
+    constructor <init>(kotlin/String) // dev.voir.atlas.centralbanks/CentralBankId.<init>|<init>(kotlin.String){}[0]
+
+    final val value // dev.voir.atlas.centralbanks/CentralBankId.value|{}value[0]
+        final fun <get-value>(): kotlin/String // dev.voir.atlas.centralbanks/CentralBankId.value.<get-value>|<get-value>(){}[0]
+
+    final fun equals(kotlin/Any?): kotlin/Boolean // dev.voir.atlas.centralbanks/CentralBankId.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // dev.voir.atlas.centralbanks/CentralBankId.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // dev.voir.atlas.centralbanks/CentralBankId.toString|toString(){}[0]
+}
+
+final object dev.voir.atlas.centralbanks/CentralBanks : dev.voir.atlas/Dataset<dev.voir.atlas.centralbanks/CentralBankCatalog>, dev.voir.atlas/DatasetInstallation<dev.voir.atlas.centralbanks/CentralBankCatalog> { // dev.voir.atlas.centralbanks/CentralBanks|null[0]
+    final val dataset // dev.voir.atlas.centralbanks/CentralBanks.dataset|{}dataset[0]
+        final fun <get-dataset>(): dev.voir.atlas/Dataset<dev.voir.atlas.centralbanks/CentralBankCatalog> // dev.voir.atlas.centralbanks/CentralBanks.dataset.<get-dataset>|<get-dataset>(){}[0]
+    final val name // dev.voir.atlas.centralbanks/CentralBanks.name|{}name[0]
+        final fun <get-name>(): kotlin/String // dev.voir.atlas.centralbanks/CentralBanks.name.<get-name>|<get-name>(){}[0]
+
+    final fun load(dev.voir.atlas/DatasetContext): dev.voir.atlas.centralbanks/CentralBankCatalog // dev.voir.atlas.centralbanks/CentralBanks.load|load(dev.voir.atlas.DatasetContext){}[0]
+}
+
+final val dev.voir.atlas.centralbanks/centralBanks // dev.voir.atlas.centralbanks/centralBanks|@dev.voir.atlas.Atlas{}centralBanks[0]
+    final fun (dev.voir.atlas/Atlas).<get-centralBanks>(): dev.voir.atlas.centralbanks/CentralBankCatalog // dev.voir.atlas.centralbanks/centralBanks.<get-centralBanks>|<get-centralBanks>@dev.voir.atlas.Atlas(){}[0]

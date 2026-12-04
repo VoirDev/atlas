@@ -1,0 +1,97 @@
+{
+  "id": "GI",
+  "name": "Gibraltar",
+  "aliases": [],
+  "nativeName": "Gibraltar",
+  "iso3": "GIB",
+  "numericCode": "292",
+  "phoneCode": "350",
+  "tld": ".gi",
+  "latitude": 36.13333333,
+  "longitude": -5.35,
+  "flagId": "gi",
+  "regionId": "europe",
+  "subregionId": "southern-europe",
+  "currencyIds": [
+    "GIP"
+  ],
+  "timezoneIds": [
+    "Europe/Gibraltar"
+  ],
+  "officialLanguageIds": [
+    "en"
+  ],
+  "otherLanguageIds": [
+    "es"
+  ],
+  "translations": [
+    {
+      "locale": "ko",
+      "name": "지브롤터"
+    },
+    {
+      "locale": "pt-BR",
+      "name": "Gibraltar"
+    },
+    {
+      "locale": "pt",
+      "name": "Gibraltar"
+    },
+    {
+      "locale": "nl",
+      "name": "Gibraltar"
+    },
+    {
+      "locale": "hr",
+      "name": "Gibraltar"
+    },
+    {
+      "locale": "fa",
+      "name": "جبل‌الطارق",
+      "aliases": [
+        "جبل طارق"
+      ]
+    },
+    {
+      "locale": "de",
+      "name": "Gibraltar"
+    },
+    {
+      "locale": "es",
+      "name": "Gibraltar"
+    },
+    {
+      "locale": "fr",
+      "name": "Gibraltar"
+    },
+    {
+      "locale": "ja",
+      "name": "ジブラルタル"
+    },
+    {
+      "locale": "it",
+      "name": "Gibilterra"
+    },
+    {
+      "locale": "zh-CN",
+      "name": "直布罗陀"
+    },
+    {
+      "locale": "tr",
+      "name": "Cebelitarık"
+    },
+    {
+      "locale": "ru",
+      "name": "Гибралтар"
+    },
+    {
+      "locale": "uk",
+      "name": "Гібралтар"
+    },
+    {
+      "locale": "pl",
+      "name": "Gibraltar"
+    }
+  ],
+  "states": []
+}

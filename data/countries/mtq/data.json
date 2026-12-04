@@ -1,0 +1,104 @@
+{
+  "id": "MQ",
+  "name": "Martinique",
+  "aliases": [
+    "Territorial Collectivity of Martinique"
+  ],
+  "nativeName": "Martinique",
+  "iso3": "MTQ",
+  "numericCode": "474",
+  "phoneCode": "596",
+  "tld": ".mq",
+  "latitude": 14.666667,
+  "longitude": -61,
+  "flagId": "mq",
+  "regionId": "americas",
+  "subregionId": "caribbean",
+  "currencyIds": [
+    "EUR"
+  ],
+  "timezoneIds": [
+    "America/Martinique"
+  ],
+  "officialLanguageIds": [
+    "fr"
+  ],
+  "otherLanguageIds": [],
+  "translations": [
+    {
+      "locale": "ko",
+      "name": "마르티니크"
+    },
+    {
+      "locale": "pt-BR",
+      "name": "Martinica"
+    },
+    {
+      "locale": "pt",
+      "name": "Martinica",
+      "aliases": [
+        "Coletividade Territorial da Martinica",
+        "Martinique"
+      ]
+    },
+    {
+      "locale": "nl",
+      "name": "Martinique"
+    },
+    {
+      "locale": "hr",
+      "name": "Martinik"
+    },
+    {
+      "locale": "fa",
+      "name": "مارتینیک"
+    },
+    {
+      "locale": "de",
+      "name": "Martinique"
+    },
+    {
+      "locale": "es",
+      "name": "Martinica"
+    },
+    {
+      "locale": "fr",
+      "name": "Martinique"
+    },
+    {
+      "locale": "ja",
+      "name": "マルティニーク"
+    },
+    {
+      "locale": "it",
+      "name": "Martinica"
+    },
+    {
+      "locale": "zh-CN",
+      "name": "马提尼克岛",
+      "aliases": [
+        "马提尼克"
+      ]
+    },
+    {
+      "locale": "tr",
+      "name": "Martinik",
+      "aliases": [
+        "Martinique"
+      ]
+    },
+    {
+      "locale": "ru",
+      "name": "Мартиника"
+    },
+    {
+      "locale": "uk",
+      "name": "Мартиніка"
+    },
+    {
+      "locale": "pl",
+      "name": "Martynika"
+    }
+  ],
+  "states": []
+}

@@ -1,0 +1,114 @@
+{
+  "id": "TK",
+  "name": "Tokelau",
+  "aliases": [
+    "Tokelau Islands"
+  ],
+  "nativeName": "Tokelau",
+  "iso3": "TKL",
+  "numericCode": "772",
+  "phoneCode": "690",
+  "tld": ".tk",
+  "latitude": -9,
+  "longitude": -172,
+  "flagId": "tk",
+  "regionId": "oceania",
+  "subregionId": "polynesia",
+  "currencyIds": [
+    "NZD"
+  ],
+  "timezoneIds": [
+    "Pacific/Fakaofo"
+  ],
+  "officialLanguageIds": [
+    "en"
+  ],
+  "otherLanguageIds": [],
+  "translations": [
+    {
+      "locale": "ko",
+      "name": "토켈라우",
+      "aliases": [
+        "토켈라우 제도"
+      ]
+    },
+    {
+      "locale": "pt-BR",
+      "name": "Tokelau"
+    },
+    {
+      "locale": "pt",
+      "name": "Toquelau",
+      "aliases": [
+        "Tokelau",
+        "Ilhas Tokelau"
+      ]
+    },
+    {
+      "locale": "nl",
+      "name": "Tokelau"
+    },
+    {
+      "locale": "hr",
+      "name": "Tokelau"
+    },
+    {
+      "locale": "fa",
+      "name": "توکلائو",
+      "aliases": [
+        "توکلایو"
+      ]
+    },
+    {
+      "locale": "de",
+      "name": "Tokelau",
+      "aliases": [
+        "Tokelau-Inseln"
+      ]
+    },
+    {
+      "locale": "es",
+      "name": "Tokelau"
+    },
+    {
+      "locale": "fr",
+      "name": "Tokelau",
+      "aliases": [
+        "Îles Tokélaou",
+        "Tokélaou"
+      ]
+    },
+    {
+      "locale": "ja",
+      "name": "トケラウ",
+      "aliases": [
+        "トケラウ諸島"
+      ]
+    },
+    {
+      "locale": "it",
+      "name": "Tokelau"
+    },
+    {
+      "locale": "zh-CN",
+      "name": "托克劳"
+    },
+    {
+      "locale": "tr",
+      "name": "Tokelau"
+    },
+    {
+      "locale": "ru",
+      "name": "Токелау"
+    },
+    {
+      "locale": "uk",
+      "name": "Токелау"
+    },
+    {
+      "locale": "pl",
+      "name": "Tokelau"
+    }
+  ],
+  "states": []
+}

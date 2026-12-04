@@ -1,0 +1,30 @@
+#!/usr/bin/env bash
+# Creates the GitHub Release of the tag, with its CHANGELOG.md section as notes and the
+# atlas-assets zip attached. A release that already exists is left as it is.
+#
+# Environment:
+#   RELEASE_TAG  The tag to release, such as v0.1.0.
+#   GH_TOKEN     Token with contents: write for this repository.
+set -euo pipefail
+cd "$(dirname "$0")/../.."
+source ci/release/common.sh
+
+: "${RELEASE_TAG:?RELEASE_TAG is required.}"
+: "${GH_TOKEN:?GH_TOKEN is required.}"
+
+version="$(read_version)"
+zip="atlas-assets/build/distributions/atlas-assets-$version.zip"
+
+if gh release view "$RELEASE_TAG" >/dev/null 2>&1; then
+  echo "The GitHub Release $RELEASE_TAG already exists."
+  exit 0
+fi
+
+echo "==> Image archive"
+./gradlew :atlas-assets:assetsZip --no-daemon
+[ -f "$zip" ] || fail "$zip was not built."
+
+echo "==> GitHub Release"
+notes="$(mktemp)"
+changelog_section "$version" > "$notes"
+gh release create "$RELEASE_TAG" "$zip" --verify-tag --title "Atlas $version" --notes-file "$notes"

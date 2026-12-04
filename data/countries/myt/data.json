@@ -1,0 +1,101 @@
+{
+  "id": "YT",
+  "name": "Mayotte",
+  "aliases": [
+    "Department of Mayotte"
+  ],
+  "nativeName": "Mayotte",
+  "iso3": "MYT",
+  "numericCode": "175",
+  "phoneCode": "262",
+  "tld": ".yt",
+  "latitude": -12.83333333,
+  "longitude": 45.16666666,
+  "flagId": "yt",
+  "regionId": "africa",
+  "subregionId": "eastern-africa",
+  "currencyIds": [
+    "EUR"
+  ],
+  "timezoneIds": [
+    "Indian/Mayotte"
+  ],
+  "officialLanguageIds": [
+    "fr"
+  ],
+  "otherLanguageIds": [],
+  "translations": [
+    {
+      "locale": "ko",
+      "name": "마요트"
+    },
+    {
+      "locale": "pt-BR",
+      "name": "Mayotte"
+    },
+    {
+      "locale": "pt",
+      "name": "Mayotte",
+      "aliases": [
+        "Maiote"
+      ]
+    },
+    {
+      "locale": "nl",
+      "name": "Mayotte"
+    },
+    {
+      "locale": "hr",
+      "name": "Mayotte"
+    },
+    {
+      "locale": "fa",
+      "name": "مایوت"
+    },
+    {
+      "locale": "de",
+      "name": "Mayotte"
+    },
+    {
+      "locale": "es",
+      "name": "Mayotte"
+    },
+    {
+      "locale": "fr",
+      "name": "Mayotte",
+      "aliases": [
+        "Département de Mayotte",
+        "Département-Région de Mayotte"
+      ]
+    },
+    {
+      "locale": "ja",
+      "name": "マヨット"
+    },
+    {
+      "locale": "it",
+      "name": "Mayotte"
+    },
+    {
+      "locale": "zh-CN",
+      "name": "马约特"
+    },
+    {
+      "locale": "tr",
+      "name": "Mayotte"
+    },
+    {
+      "locale": "ru",
+      "name": "Майотта"
+    },
+    {
+      "locale": "uk",
+      "name": "Майотта"
+    },
+    {
+      "locale": "pl",
+      "name": "Majotta"
+    }
+  ],
+  "states": []
+}

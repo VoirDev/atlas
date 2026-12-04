@@ -1,0 +1,50 @@
+// Klib ABI Dump
+// Targets: [iosArm64, iosSimulatorArm64, js, wasmJs]
+// Rendering settings:
+// - Signature version: 2
+// - Show manifest properties: true
+// - Show declarations: true
+
+// Library unique name: <dev.voir.atlas:atlas-states>
+final class dev.voir.atlas.states/State { // dev.voir.atlas.states/State|null[0]
+    final val code // dev.voir.atlas.states/State.code|{}code[0]
+        final fun <get-code>(): kotlin/String? // dev.voir.atlas.states/State.code.<get-code>|<get-code>(){}[0]
+    final val coordinates // dev.voir.atlas.states/State.coordinates|{}coordinates[0]
+        final fun <get-coordinates>(): dev.voir.atlas/Coordinates? // dev.voir.atlas.states/State.coordinates.<get-coordinates>|<get-coordinates>(){}[0]
+    final val countryCode // dev.voir.atlas.states/State.countryCode|{}countryCode[0]
+        final fun <get-countryCode>(): dev.voir.atlas/CountryCode // dev.voir.atlas.states/State.countryCode.<get-countryCode>|<get-countryCode>(){}[0]
+    final val id // dev.voir.atlas.states/State.id|{}id[0]
+        final fun <get-id>(): dev.voir.atlas/StateId // dev.voir.atlas.states/State.id.<get-id>|<get-id>(){}[0]
+    final val name // dev.voir.atlas.states/State.name|{}name[0]
+        final fun <get-name>(): dev.voir.atlas/LocalizedName // dev.voir.atlas.states/State.name.<get-name>|<get-name>(){}[0]
+    final val type // dev.voir.atlas.states/State.type|{}type[0]
+        final fun <get-type>(): kotlin/String? // dev.voir.atlas.states/State.type.<get-type>|<get-type>(){}[0]
+
+    final fun toString(): kotlin/String // dev.voir.atlas.states/State.toString|toString(){}[0]
+}
+
+final class dev.voir.atlas.states/StateCatalog { // dev.voir.atlas.states/StateCatalog|null[0]
+    final val all // dev.voir.atlas.states/StateCatalog.all|{}all[0]
+        final fun <get-all>(): kotlin.collections/List<dev.voir.atlas.states/State> // dev.voir.atlas.states/StateCatalog.all.<get-all>|<get-all>(){}[0]
+    final val countryCodes // dev.voir.atlas.states/StateCatalog.countryCodes|{}countryCodes[0]
+        final fun <get-countryCodes>(): kotlin.collections/List<dev.voir.atlas/CountryCode> // dev.voir.atlas.states/StateCatalog.countryCodes.<get-countryCodes>|<get-countryCodes>(){}[0]
+
+    final fun byCountry(dev.voir.atlas/CountryCode, kotlin/String? = ...): kotlin.collections/List<dev.voir.atlas.states/State> // dev.voir.atlas.states/StateCatalog.byCountry|byCountry(dev.voir.atlas.CountryCode;kotlin.String?){}[0]
+    final fun byCountry(kotlin/String, kotlin/String? = ...): kotlin.collections/List<dev.voir.atlas.states/State> // dev.voir.atlas.states/StateCatalog.byCountry|byCountry(kotlin.String;kotlin.String?){}[0]
+    final fun get(dev.voir.atlas/StateId): dev.voir.atlas.states/State? // dev.voir.atlas.states/StateCatalog.get|get(dev.voir.atlas.StateId){}[0]
+    final fun get(kotlin/String): dev.voir.atlas.states/State? // dev.voir.atlas.states/StateCatalog.get|get(kotlin.String){}[0]
+    final fun search(kotlin/String, kotlin/Int? = ...): kotlin.collections/List<dev.voir.atlas.states/State> // dev.voir.atlas.states/StateCatalog.search|search(kotlin.String;kotlin.Int?){}[0]
+    final fun sortedByName(kotlin/String? = ...): kotlin.collections/List<dev.voir.atlas.states/State> // dev.voir.atlas.states/StateCatalog.sortedByName|sortedByName(kotlin.String?){}[0]
+}
+
+final object dev.voir.atlas.states/States : dev.voir.atlas/Dataset<dev.voir.atlas.states/StateCatalog> { // dev.voir.atlas.states/States|null[0]
+    final val name // dev.voir.atlas.states/States.name|{}name[0]
+        final fun <get-name>(): kotlin/String // dev.voir.atlas.states/States.name.<get-name>|<get-name>(){}[0]
+
+    final fun forAllCountries(): dev.voir.atlas/DatasetInstallation<dev.voir.atlas.states/StateCatalog> // dev.voir.atlas.states/States.forAllCountries|forAllCountries(){}[0]
+    final fun forCountries(kotlin.collections/Iterable<kotlin/String>): dev.voir.atlas/DatasetInstallation<dev.voir.atlas.states/StateCatalog> // dev.voir.atlas.states/States.forCountries|forCountries(kotlin.collections.Iterable<kotlin.String>){}[0]
+    final fun forCountries(kotlin/Array<out kotlin/String>...): dev.voir.atlas/DatasetInstallation<dev.voir.atlas.states/StateCatalog> // dev.voir.atlas.states/States.forCountries|forCountries(kotlin.Array<out|kotlin.String>...){}[0]
+}
+
+final val dev.voir.atlas.states/states // dev.voir.atlas.states/states|@dev.voir.atlas.Atlas{}states[0]
+    final fun (dev.voir.atlas/Atlas).<get-states>(): dev.voir.atlas.states/StateCatalog // dev.voir.atlas.states/states.<get-states>|<get-states>@dev.voir.atlas.Atlas(){}[0]

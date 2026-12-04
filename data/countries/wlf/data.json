@@ -1,0 +1,133 @@
+{
+  "id": "WF",
+  "name": "Wallis and Futuna",
+  "aliases": [
+    "Wallis & Futuna",
+    "Wallis and Futuna Islands"
+  ],
+  "nativeName": "Wallis et Futuna",
+  "iso3": "WLF",
+  "numericCode": "876",
+  "phoneCode": "681",
+  "tld": ".wf",
+  "latitude": -13.3,
+  "longitude": -176.2,
+  "flagId": "wf",
+  "regionId": "oceania",
+  "subregionId": "polynesia",
+  "currencyIds": [
+    "XPF"
+  ],
+  "timezoneIds": [
+    "Pacific/Wallis"
+  ],
+  "officialLanguageIds": [
+    "fr"
+  ],
+  "otherLanguageIds": [],
+  "translations": [
+    {
+      "locale": "ko",
+      "name": "왈리스 푸투나",
+      "aliases": [
+        "왈리스-푸투나 제도"
+      ]
+    },
+    {
+      "locale": "pt-BR",
+      "name": "Wallis e Futuna"
+    },
+    {
+      "locale": "pt",
+      "name": "Wallis e Futuna",
+      "aliases": [
+        "Território das Ilhas Wallis e Futuna"
+      ]
+    },
+    {
+      "locale": "nl",
+      "name": "Wallis en Futuna",
+      "aliases": [
+        "Territorium Wallis en Futuna"
+      ]
+    },
+    {
+      "locale": "hr",
+      "name": "Wallis i Futuna"
+    },
+    {
+      "locale": "fa",
+      "name": "والیس و فوتونا"
+    },
+    {
+      "locale": "de",
+      "name": "Wallis und Futuna",
+      "aliases": [
+        "Wallis & Futuna"
+      ]
+    },
+    {
+      "locale": "es",
+      "name": "Wallis y Futuna",
+      "aliases": [
+        "Colectividad de Wallis y Futuna",
+        "Islas Wallis y Futuna",
+        "Territorio de las Islas Wallis y Futuna"
+      ]
+    },
+    {
+      "locale": "fr",
+      "name": "Wallis-et-Futuna",
+      "aliases": [
+        "Collectivité des Îles Wallis et Futuna",
+        "Îles Wallis et Futuna"
+      ]
+    },
+    {
+      "locale": "ja",
+      "name": "ウォリス・フツナ",
+      "aliases": [
+        "ウォリス・フツナ諸島",
+        "ワリス・フツナ諸島"
+      ]
+    },
+    {
+      "locale": "it",
+      "name": "Wallis e Futuna"
+    },
+    {
+      "locale": "zh-CN",
+      "name": "瓦利斯和富图纳"
+    },
+    {
+      "locale": "tr",
+      "name": "Wallis ve Futuna",
+      "aliases": [
+        "Wallis ve Futuna Adaları"
+      ]
+    },
+    {
+      "locale": "ru",
+      "name": "Острова Уоллис и Футуна",
+      "aliases": [
+        "Уоллис и Футуна",
+        "Валлис и Футуна"
+      ]
+    },
+    {
+      "locale": "uk",
+      "name": "Уолліс і Футуна",
+      "aliases": [
+        "Волліс і Футуна"
+      ]
+    },
+    {
+      "locale": "pl",
+      "name": "Wyspy Wallis i Futuna",
+      "aliases": [
+        "Wallis i Futuna"
+      ]
+    }
+  ],
+  "states": []
+}

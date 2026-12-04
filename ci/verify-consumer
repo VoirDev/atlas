@@ -1,0 +1,48 @@
+#!/usr/bin/env bash
+# Builds samples/consumer against the publications staged in build/local-maven: runs the JVM and
+# Spring Boot consumers' tests, compiles the multiplatform consumer for every target this host can
+# build, and checks that code using an @AtlasInternalApi declaration without opting in fails.
+#
+# Environment: ANDROID_HOME, the Android SDK; when unset, the sdk.dir of this repository's
+# local.properties, the file Android Studio writes, is used.
+set -euo pipefail
+cd "$(dirname "$0")/.."
+
+[ -d build/local-maven/dev/voir/atlas ] || {
+  echo "No staged publications in build/local-maven; run ci/verify." >&2
+  exit 1
+}
+
+if [ -z "${ANDROID_HOME:-}" ] && [ -f local.properties ]; then
+  ANDROID_HOME="$(sed -n 's/^sdk\.dir=//p' local.properties)"
+  export ANDROID_HOME
+fi
+
+tasks=(
+  :jvm:test
+  :spring:test
+  :multiplatform:compileAndroidMain
+  :multiplatform:compileKotlinJvm
+  :multiplatform:compileKotlinJs
+  :multiplatform:compileKotlinWasmJs
+)
+if [ "$(uname -s)" = "Darwin" ]; then
+  tasks+=(:multiplatform:compileKotlinIosArm64 :multiplatform:linkDebugFrameworkIosSimulatorArm64)
+fi
+
+echo "==> Consumer build"
+./gradlew -p samples/consumer "${tasks[@]}" --no-daemon
+
+echo "==> Internal API stays opt-in"
+log="$(mktemp)"
+if ./gradlew -p samples/consumer :opt-in-check:compileKotlin --no-daemon >"$log" 2>&1; then
+  cat "$log"
+  echo "Code using @AtlasInternalApi without opting in compiled." >&2
+  exit 1
+fi
+if ! grep -q "This API is for Atlas dataset modules" "$log"; then
+  cat "$log"
+  echo "The opt-in check failed for a reason other than the missing opt-in." >&2
+  exit 1
+fi
+echo "Using @AtlasInternalApi without opting in fails to compile."

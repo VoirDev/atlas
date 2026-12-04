@@ -1,0 +1,2073 @@
+[
+  {
+    "id": "africa",
+    "name": "Africa",
+    "wikiDataId": "Q15",
+    "translations": [
+      {
+        "locale": "ko",
+        "name": "아프리카"
+      },
+      {
+        "locale": "pt-BR",
+        "name": "África"
+      },
+      {
+        "locale": "pt",
+        "name": "África"
+      },
+      {
+        "locale": "nl",
+        "name": "Afrika"
+      },
+      {
+        "locale": "hr",
+        "name": "Afrika"
+      },
+      {
+        "locale": "fa",
+        "name": "افریقا"
+      },
+      {
+        "locale": "de",
+        "name": "Afrika"
+      },
+      {
+        "locale": "es",
+        "name": "África"
+      },
+      {
+        "locale": "fr",
+        "name": "Afrique"
+      },
+      {
+        "locale": "ja",
+        "name": "アフリカ"
+      },
+      {
+        "locale": "it",
+        "name": "Africa"
+      },
+      {
+        "locale": "zh-CN",
+        "name": "非洲"
+      },
+      {
+        "locale": "tr",
+        "name": "Afrika"
+      },
+      {
+        "locale": "ru",
+        "name": "Африка"
+      },
+      {
+        "locale": "uk",
+        "name": "Африка"
+      },
+      {
+        "locale": "pl",
+        "name": "Afryka"
+      }
+    ],
+    "subregions": [
+      {
+        "id": "eastern-africa",
+        "name": "Eastern Africa",
+        "wikiDataId": "Q27407",
+        "translations": [
+          {
+            "locale": "ko",
+            "name": "동부 아프리카"
+          },
+          {
+            "locale": "pt-BR",
+            "name": "África Oriental"
+          },
+          {
+            "locale": "pt",
+            "name": "África Oriental"
+          },
+          {
+            "locale": "nl",
+            "name": "Oost-Afrika"
+          },
+          {
+            "locale": "hr",
+            "name": "Istočna Afrika"
+          },
+          {
+            "locale": "fa",
+            "name": "شرق افریقا"
+          },
+          {
+            "locale": "de",
+            "name": "Ostafrika"
+          },
+          {
+            "locale": "es",
+            "name": "África oriental"
+          },
+          {
+            "locale": "fr",
+            "name": "Afrique orientale"
+          },
+          {
+            "locale": "ja",
+            "name": "東アフリカ"
+          },
+          {
+            "locale": "it",
+            "name": "Africa orientale"
+          },
+          {
+            "locale": "zh-CN",
+            "name": "东非"
+          },
+          {
+            "locale": "tr",
+            "name": "Doğu Afrika"
+          },
+          {
+            "locale": "ru",
+            "name": "Восточная Африка"
+          },
+          {
+            "locale": "uk",
+            "name": "Східна Африка"
+          },
+          {
+            "locale": "pl",
+            "name": "Afryka Wschodnia"
+          }
+        ]
+      },
+      {
+        "id": "middle-africa",
+        "name": "Middle Africa",
+        "wikiDataId": "Q27433",
+        "translations": [
+          {
+            "locale": "ko",
+            "name": "중부 아프리카"
+          },
+          {
+            "locale": "pt-BR",
+            "name": "África Central"
+          },
+          {
+            "locale": "pt",
+            "name": "África Central"
+          },
+          {
+            "locale": "nl",
+            "name": "Centraal-Afrika"
+          },
+          {
+            "locale": "hr",
+            "name": "Središnja Afrika"
+          },
+          {
+            "locale": "fa",
+            "name": "مرکز افریقا"
+          },
+          {
+            "locale": "de",
+            "name": "Zentralafrika"
+          },
+          {
+            "locale": "es",
+            "name": "África central"
+          },
+          {
+            "locale": "fr",
+            "name": "Afrique centrale"
+          },
+          {
+            "locale": "ja",
+            "name": "中部アフリカ"
+          },
+          {
+            "locale": "it",
+            "name": "Africa centrale"
+          },
+          {
+            "locale": "zh-CN",
+            "name": "中非"
+          },
+          {
+            "locale": "tr",
+            "name": "Orta Afrika"
+          },
+          {
+            "locale": "ru",
+            "name": "Центральная Африка"
+          },
+          {
+            "locale": "uk",
+            "name": "Центральна Африка"
+          },
+          {
+            "locale": "pl",
+            "name": "Afryka Środkowa"
+          }
+        ]
+      },
+      {
+        "id": "northern-africa",
+        "name": "Northern Africa",
+        "wikiDataId": "Q27381",
+        "translations": [
+          {
+            "locale": "ko",
+            "name": "북부 아프리카"
+          },
+          {
+            "locale": "pt-BR",
+            "name": "África Setentrional"
+          },
+          {
+            "locale": "pt",
+            "name": "África Setentrional"
+          },
+          {
+            "locale": "nl",
+            "name": "Noord-Afrika"
+          },
+          {
+            "locale": "hr",
+            "name": "Sjeverna Afrika"
+          },
+          {
+            "locale": "fa",
+            "name": "شمال افریقا"
+          },
+          {
+            "locale": "de",
+            "name": "Nordafrika"
+          },
+          {
+            "locale": "es",
+            "name": "África septentrional"
+          },
+          {
+            "locale": "fr",
+            "name": "Afrique septentrionale"
+          },
+          {
+            "locale": "ja",
+            "name": "北アフリカ"
+          },
+          {
+            "locale": "it",
+            "name": "Nordafrica"
+          },
+          {
+            "locale": "zh-CN",
+            "name": "北非"
+          },
+          {
+            "locale": "tr",
+            "name": "Kuzey Afrika"
+          },
+          {
+            "locale": "ru",
+            "name": "Северная Африка"
+          },
+          {
+            "locale": "uk",
+            "name": "Північна Африка"
+          },
+          {
+            "locale": "pl",
+            "name": "Afryka Północna"
+          }
+        ]
+      },
+      {
+        "id": "southern-africa",
+        "name": "Southern Africa",
+        "wikiDataId": "Q27394",
+        "translations": [
+          {
+            "locale": "ko",
+            "name": "남부 아프리카"
+          },
+          {
+            "locale": "pt-BR",
+            "name": "África Meridional"
+          },
+          {
+            "locale": "pt",
+            "name": "África Meridional"
+          },
+          {
+            "locale": "nl",
+            "name": "Zuidelijk Afrika"
+          },
+          {
+            "locale": "hr",
+            "name": "Južna Afrika"
+          },
+          {
+            "locale": "fa",
+            "name": "جنوب افریقا"
+          },
+          {
+            "locale": "de",
+            "name": "Südliches Afrika"
+          },
+          {
+            "locale": "es",
+            "name": "África meridional"
+          },
+          {
+            "locale": "fr",
+            "name": "Afrique australe"
+          },
+          {
+            "locale": "ja",
+            "name": "南部アフリカ"
+          },
+          {
+            "locale": "it",
+            "name": "Africa del Sud"
+          },
+          {
+            "locale": "zh-CN",
+            "name": "南部非洲"
+          },
+          {
+            "locale": "tr",
+            "name": "Afrika’nın Güneyi"
+          },
+          {
+            "locale": "ru",
+            "name": "Южная Африка"
+          },
+          {
+            "locale": "uk",
+            "name": "Південноафриканський регіон"
+          },
+          {
+            "locale": "pl",
+            "name": "Afryka Południowa"
+          }
+        ]
+      },
+      {
+        "id": "western-africa",
+        "name": "Western Africa",
+        "wikiDataId": "Q4412",
+        "translations": [
+          {
+            "locale": "ko",
+            "name": "서부 아프리카"
+          },
+          {
+            "locale": "pt-BR",
+            "name": "África Ocidental"
+          },
+          {
+            "locale": "pt",
+            "name": "África Ocidental"
+          },
+          {
+            "locale": "nl",
+            "name": "West-Afrika"
+          },
+          {
+            "locale": "hr",
+            "name": "Zapadna Afrika"
+          },
+          {
+            "locale": "fa",
+            "name": "غرب افریقا"
+          },
+          {
+            "locale": "de",
+            "name": "Westafrika"
+          },
+          {
+            "locale": "es",
+            "name": "África occidental"
+          },
+          {
+            "locale": "fr",
+            "name": "Afrique occidentale"
+          },
+          {
+            "locale": "ja",
+            "name": "西アフリカ"
+          },
+          {
+            "locale": "it",
+            "name": "Africa occidentale"
+          },
+          {
+            "locale": "zh-CN",
+            "name": "西非"
+          },
+          {
+            "locale": "tr",
+            "name": "Batı Afrika"
+          },
+          {
+            "locale": "ru",
+            "name": "Западная Африка"
+          },
+          {
+            "locale": "uk",
+            "name": "Західна Африка"
+          },
+          {
+            "locale": "pl",
+            "name": "Afryka Zachodnia"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "americas",
+    "name": "Americas",
+    "wikiDataId": "Q828",
+    "translations": [
+      {
+        "locale": "ko",
+        "name": "아메리카 대륙"
+      },
+      {
+        "locale": "pt-BR",
+        "name": "Américas"
+      },
+      {
+        "locale": "pt",
+        "name": "Américas"
+      },
+      {
+        "locale": "nl",
+        "name": "Amerika"
+      },
+      {
+        "locale": "hr",
+        "name": "Amerike"
+      },
+      {
+        "locale": "fa",
+        "name": "امریکا"
+      },
+      {
+        "locale": "de",
+        "name": "Amerika"
+      },
+      {
+        "locale": "es",
+        "name": "América"
+      },
+      {
+        "locale": "fr",
+        "name": "Amériques"
+      },
+      {
+        "locale": "ja",
+        "name": "アメリカ大陸"
+      },
+      {
+        "locale": "it",
+        "name": "Americhe"
+      },
+      {
+        "locale": "zh-CN",
+        "name": "美洲"
+      },
+      {
+        "locale": "tr",
+        "name": "Amerika"
+      },
+      {
+        "locale": "ru",
+        "name": "Америка"
+      },
+      {
+        "locale": "uk",
+        "name": "Американський регіон"
+      },
+      {
+        "locale": "pl",
+        "name": "Ameryka"
+      }
+    ],
+    "subregions": [
+      {
+        "id": "caribbean",
+        "name": "Caribbean",
+        "wikiDataId": "Q664609",
+        "translations": [
+          {
+            "locale": "ko",
+            "name": "카리브 제도"
+          },
+          {
+            "locale": "pt-BR",
+            "name": "Caribe"
+          },
+          {
+            "locale": "pt",
+            "name": "Caribe"
+          },
+          {
+            "locale": "nl",
+            "name": "Caribisch gebied"
+          },
+          {
+            "locale": "hr",
+            "name": "Karibi"
+          },
+          {
+            "locale": "fa",
+            "name": "کارائیب"
+          },
+          {
+            "locale": "de",
+            "name": "Karibik"
+          },
+          {
+            "locale": "es",
+            "name": "Caribe"
+          },
+          {
+            "locale": "fr",
+            "name": "Caraïbes"
+          },
+          {
+            "locale": "ja",
+            "name": "カリブ"
+          },
+          {
+            "locale": "it",
+            "name": "Caraibi"
+          },
+          {
+            "locale": "zh-CN",
+            "name": "加勒比地区"
+          },
+          {
+            "locale": "tr",
+            "name": "Karayipler"
+          },
+          {
+            "locale": "ru",
+            "name": "Карибы"
+          },
+          {
+            "locale": "uk",
+            "name": "Карибський басейн"
+          },
+          {
+            "locale": "pl",
+            "name": "Karaiby"
+          }
+        ]
+      },
+      {
+        "id": "central-america",
+        "name": "Central America",
+        "wikiDataId": "Q27611",
+        "translations": [
+          {
+            "locale": "ko",
+            "name": "중앙 아메리카"
+          },
+          {
+            "locale": "pt-BR",
+            "name": "América Central"
+          },
+          {
+            "locale": "pt",
+            "name": "América Central"
+          },
+          {
+            "locale": "nl",
+            "name": "Midden-Amerika"
+          },
+          {
+            "locale": "hr",
+            "name": "Centralna Amerika"
+          },
+          {
+            "locale": "fa",
+            "name": "امریکای مرکزی"
+          },
+          {
+            "locale": "de",
+            "name": "Mittelamerika"
+          },
+          {
+            "locale": "es",
+            "name": "Centroamérica"
+          },
+          {
+            "locale": "fr",
+            "name": "Amérique centrale"
+          },
+          {
+            "locale": "ja",
+            "name": "中央アメリカ"
+          },
+          {
+            "locale": "it",
+            "name": "America Centrale"
+          },
+          {
+            "locale": "zh-CN",
+            "name": "中美洲"
+          },
+          {
+            "locale": "tr",
+            "name": "Orta Amerika"
+          },
+          {
+            "locale": "ru",
+            "name": "Центральная Америка"
+          },
+          {
+            "locale": "uk",
+            "name": "Центральна Америка"
+          },
+          {
+            "locale": "pl",
+            "name": "Ameryka Środkowa"
+          }
+        ]
+      },
+      {
+        "id": "northern-america",
+        "name": "Northern America",
+        "wikiDataId": "Q2017699",
+        "translations": [
+          {
+            "locale": "ko",
+            "name": "북부 아메리카"
+          },
+          {
+            "locale": "pt-BR",
+            "name": "América Setentrional"
+          },
+          {
+            "locale": "pt",
+            "name": "América Setentrional"
+          },
+          {
+            "locale": "nl",
+            "name": "Noordelijk Amerika"
+          },
+          {
+            "locale": "hr",
+            "name": "Sjeverna Amerika"
+          },
+          {
+            "locale": "fa",
+            "name": "شمال امریکا"
+          },
+          {
+            "locale": "de",
+            "name": "Nördliches Amerika"
+          },
+          {
+            "locale": "es",
+            "name": "Norteamérica"
+          },
+          {
+            "locale": "fr",
+            "name": "Amérique septentrionale"
+          },
+          {
+            "locale": "ja",
+            "name": "北アメリカ"
+          },
+          {
+            "locale": "it",
+            "name": "America del Nord"
+          },
+          {
+            "locale": "zh-CN",
+            "name": "美洲北部"
+          },
+          {
+            "locale": "tr",
+            "name": "Amerika’nın Kuzeyi"
+          },
+          {
+            "locale": "ru",
+            "name": "Североамериканский регион"
+          },
+          {
+            "locale": "uk",
+            "name": "Північноамериканський регіон"
+          },
+          {
+            "locale": "pl",
+            "name": "Ameryka Północna (USA, Kanada)"
+          }
+        ]
+      },
+      {
+        "id": "south-america",
+        "name": "South America",
+        "wikiDataId": "Q18",
+        "translations": [
+          {
+            "locale": "ko",
+            "name": "남아메리카"
+          },
+          {
+            "locale": "pt-BR",
+            "name": "América do Sul"
+          },
+          {
+            "locale": "pt",
+            "name": "América do Sul"
+          },
+          {
+            "locale": "nl",
+            "name": "Zuid-Amerika"
+          },
+          {
+            "locale": "hr",
+            "name": "Južna Amerika"
+          },
+          {
+            "locale": "fa",
+            "name": "امریکای جنوبی"
+          },
+          {
+            "locale": "de",
+            "name": "Südamerika"
+          },
+          {
+            "locale": "es",
+            "name": "Sudamérica"
+          },
+          {
+            "locale": "fr",
+            "name": "Amérique du Sud"
+          },
+          {
+            "locale": "ja",
+            "name": "南アメリカ"
+          },
+          {
+            "locale": "it",
+            "name": "America del Sud"
+          },
+          {
+            "locale": "zh-CN",
+            "name": "南美洲"
+          },
+          {
+            "locale": "tr",
+            "name": "Güney Amerika"
+          },
+          {
+            "locale": "ru",
+            "name": "Южная Америка"
+          },
+          {
+            "locale": "uk",
+            "name": "Південна Америка"
+          },
+          {
+            "locale": "pl",
+            "name": "Ameryka Południowa"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "asia",
+    "name": "Asia",
+    "wikiDataId": "Q48",
+    "translations": [
+      {
+        "locale": "ko",
+        "name": "아시아"
+      },
+      {
+        "locale": "pt-BR",
+        "name": "Ásia"
+      },
+      {
+        "locale": "pt",
+        "name": "Ásia"
+      },
+      {
+        "locale": "nl",
+        "name": "Azië"
+      },
+      {
+        "locale": "hr",
+        "name": "Azija"
+      },
+      {
+        "locale": "fa",
+        "name": "آسیا"
+      },
+      {
+        "locale": "de",
+        "name": "Asien"
+      },
+      {
+        "locale": "es",
+        "name": "Asia"
+      },
+      {
+        "locale": "fr",
+        "name": "Asie"
+      },
+      {
+        "locale": "ja",
+        "name": "アジア"
+      },
+      {
+        "locale": "it",
+        "name": "Asia"
+      },
+      {
+        "locale": "zh-CN",
+        "name": "亚洲"
+      },
+      {
+        "locale": "tr",
+        "name": "Asya"
+      },
+      {
+        "locale": "ru",
+        "name": "Азия"
+      },
+      {
+        "locale": "uk",
+        "name": "Азія"
+      },
+      {
+        "locale": "pl",
+        "name": "Azja"
+      }
+    ],
+    "subregions": [
+      {
+        "id": "central-asia",
+        "name": "Central Asia",
+        "wikiDataId": "Q27275",
+        "translations": [
+          {
+            "locale": "ko",
+            "name": "중앙 아시아"
+          },
+          {
+            "locale": "pt-BR",
+            "name": "Ásia Central"
+          },
+          {
+            "locale": "pt",
+            "name": "Ásia Central"
+          },
+          {
+            "locale": "nl",
+            "name": "Centraal-Azië"
+          },
+          {
+            "locale": "hr",
+            "name": "Srednja Azija"
+          },
+          {
+            "locale": "fa",
+            "name": "آسیای مرکزی"
+          },
+          {
+            "locale": "de",
+            "name": "Zentralasien"
+          },
+          {
+            "locale": "es",
+            "name": "Asia central"
+          },
+          {
+            "locale": "fr",
+            "name": "Asie centrale"
+          },
+          {
+            "locale": "ja",
+            "name": "中央アジア"
+          },
+          {
+            "locale": "it",
+            "name": "Asia centrale"
+          },
+          {
+            "locale": "zh-CN",
+            "name": "中亚"
+          },
+          {
+            "locale": "tr",
+            "name": "Orta Asya"
+          },
+          {
+            "locale": "ru",
+            "name": "Центральная Азия"
+          },
+          {
+            "locale": "uk",
+            "name": "Центральна Азія"
+          },
+          {
+            "locale": "pl",
+            "name": "Azja Środkowa"
+          }
+        ]
+      },
+      {
+        "id": "eastern-asia",
+        "name": "Eastern Asia",
+        "wikiDataId": "Q27231",
+        "translations": [
+          {
+            "locale": "ko",
+            "name": "동아시아"
+          },
+          {
+            "locale": "pt-BR",
+            "name": "Ásia Oriental"
+          },
+          {
+            "locale": "pt",
+            "name": "Ásia Oriental"
+          },
+          {
+            "locale": "nl",
+            "name": "Oost-Azië"
+          },
+          {
+            "locale": "hr",
+            "name": "Istočna Azija"
+          },
+          {
+            "locale": "fa",
+            "name": "شرق آسیا"
+          },
+          {
+            "locale": "de",
+            "name": "Ostasien"
+          },
+          {
+            "locale": "es",
+            "name": "Asia oriental"
+          },
+          {
+            "locale": "fr",
+            "name": "Asie de l’Est"
+          },
+          {
+            "locale": "ja",
+            "name": "東アジア"
+          },
+          {
+            "locale": "it",
+            "name": "Asia orientale"
+          },
+          {
+            "locale": "zh-CN",
+            "name": "东亚"
+          },
+          {
+            "locale": "tr",
+            "name": "Doğu Asya"
+          },
+          {
+            "locale": "ru",
+            "name": "Восточная Азия"
+          },
+          {
+            "locale": "uk",
+            "name": "Східна Азія"
+          },
+          {
+            "locale": "pl",
+            "name": "Azja Wschodnia"
+          }
+        ]
+      },
+      {
+        "id": "south-eastern-asia",
+        "name": "South-eastern Asia",
+        "wikiDataId": "Q11708",
+        "translations": [
+          {
+            "locale": "ko",
+            "name": "동남아시아"
+          },
+          {
+            "locale": "pt-BR",
+            "name": "Sudeste Asiático"
+          },
+          {
+            "locale": "pt",
+            "name": "Sudeste Asiático"
+          },
+          {
+            "locale": "nl",
+            "name": "Zuidoost-Azië"
+          },
+          {
+            "locale": "hr",
+            "name": "Jugoistočna Azija"
+          },
+          {
+            "locale": "fa",
+            "name": "جنوب شرق آسیا"
+          },
+          {
+            "locale": "de",
+            "name": "Südostasien"
+          },
+          {
+            "locale": "es",
+            "name": "Sudeste asiático"
+          },
+          {
+            "locale": "fr",
+            "name": "Asie du Sud-Est"
+          },
+          {
+            "locale": "ja",
+            "name": "東南アジア"
+          },
+          {
+            "locale": "it",
+            "name": "Sud-est asiatico"
+          },
+          {
+            "locale": "zh-CN",
+            "name": "东南亚"
+          },
+          {
+            "locale": "tr",
+            "name": "Güneydoğu Asya"
+          },
+          {
+            "locale": "ru",
+            "name": "Юго-Восточная Азия"
+          },
+          {
+            "locale": "uk",
+            "name": "Південно-Східна Азія"
+          },
+          {
+            "locale": "pl",
+            "name": "Azja Południowo-Wschodnia"
+          }
+        ]
+      },
+      {
+        "id": "southern-asia",
+        "name": "Southern Asia",
+        "wikiDataId": "Q771405",
+        "translations": [
+          {
+            "locale": "ko",
+            "name": "남아시아"
+          },
+          {
+            "locale": "pt-BR",
+            "name": "Ásia Meridional"
+          },
+          {
+            "locale": "pt",
+            "name": "Ásia Meridional"
+          },
+          {
+            "locale": "nl",
+            "name": "Zuid-Azië"
+          },
+          {
+            "locale": "hr",
+            "name": "Južna Azija"
+          },
+          {
+            "locale": "fa",
+            "name": "جنوب آسیا"
+          },
+          {
+            "locale": "de",
+            "name": "Südasien"
+          },
+          {
+            "locale": "es",
+            "name": "Asia meridional"
+          },
+          {
+            "locale": "fr",
+            "name": "Asie du Sud"
+          },
+          {
+            "locale": "ja",
+            "name": "南アジア"
+          },
+          {
+            "locale": "it",
+            "name": "Asia del Sud"
+          },
+          {
+            "locale": "zh-CN",
+            "name": "南亚"
+          },
+          {
+            "locale": "tr",
+            "name": "Güney Asya"
+          },
+          {
+            "locale": "ru",
+            "name": "Южная Азия"
+          },
+          {
+            "locale": "uk",
+            "name": "Південна Азія"
+          },
+          {
+            "locale": "pl",
+            "name": "Azja Południowa"
+          }
+        ]
+      },
+      {
+        "id": "western-asia",
+        "name": "Western Asia",
+        "wikiDataId": "Q27293",
+        "translations": [
+          {
+            "locale": "ko",
+            "name": "서아시아"
+          },
+          {
+            "locale": "pt-BR",
+            "name": "Ásia Ocidental"
+          },
+          {
+            "locale": "pt",
+            "name": "Ásia Ocidental"
+          },
+          {
+            "locale": "nl",
+            "name": "West-Azië"
+          },
+          {
+            "locale": "hr",
+            "name": "Zapadna Azija"
+          },
+          {
+            "locale": "fa",
+            "name": "غرب آسیا"
+          },
+          {
+            "locale": "de",
+            "name": "Westasien"
+          },
+          {
+            "locale": "es",
+            "name": "Asia occidental"
+          },
+          {
+            "locale": "fr",
+            "name": "Asie de l’Ouest"
+          },
+          {
+            "locale": "ja",
+            "name": "西アジア"
+          },
+          {
+            "locale": "it",
+            "name": "Asia occidentale"
+          },
+          {
+            "locale": "zh-CN",
+            "name": "西亚"
+          },
+          {
+            "locale": "tr",
+            "name": "Batı Asya"
+          },
+          {
+            "locale": "ru",
+            "name": "Западная Азия"
+          },
+          {
+            "locale": "uk",
+            "name": "Західна Азія"
+          },
+          {
+            "locale": "pl",
+            "name": "Azja Zachodnia"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "europe",
+    "name": "Europe",
+    "wikiDataId": "Q46",
+    "translations": [
+      {
+        "locale": "ko",
+        "name": "유럽"
+      },
+      {
+        "locale": "pt-BR",
+        "name": "Europa"
+      },
+      {
+        "locale": "pt",
+        "name": "Europa"
+      },
+      {
+        "locale": "nl",
+        "name": "Europa"
+      },
+      {
+        "locale": "hr",
+        "name": "Europa"
+      },
+      {
+        "locale": "fa",
+        "name": "اروپا"
+      },
+      {
+        "locale": "de",
+        "name": "Europa"
+      },
+      {
+        "locale": "es",
+        "name": "Europa"
+      },
+      {
+        "locale": "fr",
+        "name": "Europe"
+      },
+      {
+        "locale": "ja",
+        "name": "ヨーロッパ"
+      },
+      {
+        "locale": "it",
+        "name": "Europa"
+      },
+      {
+        "locale": "zh-CN",
+        "name": "欧洲"
+      },
+      {
+        "locale": "tr",
+        "name": "Avrupa"
+      },
+      {
+        "locale": "ru",
+        "name": "Европа"
+      },
+      {
+        "locale": "uk",
+        "name": "Європа"
+      },
+      {
+        "locale": "pl",
+        "name": "Europa"
+      }
+    ],
+    "subregions": [
+      {
+        "id": "eastern-europe",
+        "name": "Eastern Europe",
+        "wikiDataId": "Q27468",
+        "translations": [
+          {
+            "locale": "ko",
+            "name": "동유럽"
+          },
+          {
+            "locale": "pt-BR",
+            "name": "Europa Oriental"
+          },
+          {
+            "locale": "pt",
+            "name": "Europa Oriental"
+          },
+          {
+            "locale": "nl",
+            "name": "Oost-Europa"
+          },
+          {
+            "locale": "hr",
+            "name": "Istočna Europa"
+          },
+          {
+            "locale": "fa",
+            "name": "شرق اروپا"
+          },
+          {
+            "locale": "de",
+            "name": "Osteuropa"
+          },
+          {
+            "locale": "es",
+            "name": "Europa oriental"
+          },
+          {
+            "locale": "fr",
+            "name": "Europe de l’Est"
+          },
+          {
+            "locale": "ja",
+            "name": "東ヨーロッパ"
+          },
+          {
+            "locale": "it",
+            "name": "Europa orientale"
+          },
+          {
+            "locale": "zh-CN",
+            "name": "东欧"
+          },
+          {
+            "locale": "tr",
+            "name": "Doğu Avrupa"
+          },
+          {
+            "locale": "ru",
+            "name": "Восточная Европа"
+          },
+          {
+            "locale": "uk",
+            "name": "Східна Європа"
+          },
+          {
+            "locale": "pl",
+            "name": "Europa Wschodnia"
+          }
+        ]
+      },
+      {
+        "id": "northern-europe",
+        "name": "Northern Europe",
+        "wikiDataId": "Q27479",
+        "translations": [
+          {
+            "locale": "ko",
+            "name": "북유럽"
+          },
+          {
+            "locale": "pt-BR",
+            "name": "Europa Setentrional"
+          },
+          {
+            "locale": "pt",
+            "name": "Europa Setentrional"
+          },
+          {
+            "locale": "nl",
+            "name": "Noord-Europa"
+          },
+          {
+            "locale": "hr",
+            "name": "Sjeverna Europa"
+          },
+          {
+            "locale": "fa",
+            "name": "شمال اروپا"
+          },
+          {
+            "locale": "de",
+            "name": "Nordeuropa"
+          },
+          {
+            "locale": "es",
+            "name": "Europa septentrional"
+          },
+          {
+            "locale": "fr",
+            "name": "Europe du Nord"
+          },
+          {
+            "locale": "ja",
+            "name": "北ヨーロッパ"
+          },
+          {
+            "locale": "it",
+            "name": "Europa settentrionale"
+          },
+          {
+            "locale": "zh-CN",
+            "name": "北欧"
+          },
+          {
+            "locale": "tr",
+            "name": "Kuzey Avrupa"
+          },
+          {
+            "locale": "ru",
+            "name": "Северная Европа"
+          },
+          {
+            "locale": "uk",
+            "name": "Північна Європа"
+          },
+          {
+            "locale": "pl",
+            "name": "Europa Północna"
+          }
+        ]
+      },
+      {
+        "id": "southern-europe",
+        "name": "Southern Europe",
+        "wikiDataId": "Q27449",
+        "translations": [
+          {
+            "locale": "ko",
+            "name": "남유럽"
+          },
+          {
+            "locale": "pt-BR",
+            "name": "Europa Meridional"
+          },
+          {
+            "locale": "pt",
+            "name": "Europa Meridional"
+          },
+          {
+            "locale": "nl",
+            "name": "Zuid-Europa"
+          },
+          {
+            "locale": "hr",
+            "name": "Južna Europa"
+          },
+          {
+            "locale": "fa",
+            "name": "جنوب اروپا"
+          },
+          {
+            "locale": "de",
+            "name": "Südeuropa"
+          },
+          {
+            "locale": "es",
+            "name": "Europa meridional"
+          },
+          {
+            "locale": "fr",
+            "name": "Europe du Sud"
+          },
+          {
+            "locale": "ja",
+            "name": "南ヨーロッパ"
+          },
+          {
+            "locale": "it",
+            "name": "Europa meridionale"
+          },
+          {
+            "locale": "zh-CN",
+            "name": "南欧"
+          },
+          {
+            "locale": "tr",
+            "name": "Güney Avrupa"
+          },
+          {
+            "locale": "ru",
+            "name": "Южная Европа"
+          },
+          {
+            "locale": "uk",
+            "name": "Південна Європа"
+          },
+          {
+            "locale": "pl",
+            "name": "Europa Południowa"
+          }
+        ]
+      },
+      {
+        "id": "western-europe",
+        "name": "Western Europe",
+        "wikiDataId": "Q27496",
+        "translations": [
+          {
+            "locale": "ko",
+            "name": "서유럽"
+          },
+          {
+            "locale": "pt-BR",
+            "name": "Europa Ocidental"
+          },
+          {
+            "locale": "pt",
+            "name": "Europa Ocidental"
+          },
+          {
+            "locale": "nl",
+            "name": "West-Europa"
+          },
+          {
+            "locale": "hr",
+            "name": "Zapadna Europa"
+          },
+          {
+            "locale": "fa",
+            "name": "غرب اروپا"
+          },
+          {
+            "locale": "de",
+            "name": "Westeuropa"
+          },
+          {
+            "locale": "es",
+            "name": "Europa occidental"
+          },
+          {
+            "locale": "fr",
+            "name": "Europe de l’Ouest"
+          },
+          {
+            "locale": "ja",
+            "name": "西ヨーロッパ"
+          },
+          {
+            "locale": "it",
+            "name": "Europa occidentale"
+          },
+          {
+            "locale": "zh-CN",
+            "name": "西欧"
+          },
+          {
+            "locale": "tr",
+            "name": "Batı Avrupa"
+          },
+          {
+            "locale": "ru",
+            "name": "Западная Европа"
+          },
+          {
+            "locale": "uk",
+            "name": "Західна Європа"
+          },
+          {
+            "locale": "pl",
+            "name": "Europa Zachodnia"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oceania",
+    "name": "Oceania",
+    "wikiDataId": "Q55643",
+    "translations": [
+      {
+        "locale": "ko",
+        "name": "오세아니아"
+      },
+      {
+        "locale": "pt-BR",
+        "name": "Oceania"
+      },
+      {
+        "locale": "pt",
+        "name": "Oceania"
+      },
+      {
+        "locale": "nl",
+        "name": "Oceanië"
+      },
+      {
+        "locale": "hr",
+        "name": "Oceanija"
+      },
+      {
+        "locale": "fa",
+        "name": "اقیانوسیه"
+      },
+      {
+        "locale": "de",
+        "name": "Ozeanien"
+      },
+      {
+        "locale": "es",
+        "name": "Oceanía"
+      },
+      {
+        "locale": "fr",
+        "name": "Océanie"
+      },
+      {
+        "locale": "ja",
+        "name": "オセアニア"
+      },
+      {
+        "locale": "it",
+        "name": "Oceania"
+      },
+      {
+        "locale": "zh-CN",
+        "name": "大洋洲"
+      },
+      {
+        "locale": "tr",
+        "name": "Okyanusya"
+      },
+      {
+        "locale": "ru",
+        "name": "Океания"
+      },
+      {
+        "locale": "uk",
+        "name": "Океанія"
+      },
+      {
+        "locale": "pl",
+        "name": "Oceania"
+      }
+    ],
+    "subregions": [
+      {
+        "id": "australia-and-new-zealand",
+        "name": "Australia and New Zealand",
+        "wikiDataId": "Q45256",
+        "translations": [
+          {
+            "locale": "ko",
+            "name": "오스트레일리아 및 뉴질랜드"
+          },
+          {
+            "locale": "pt-BR",
+            "name": "Austrália e Nova Zelândia"
+          },
+          {
+            "locale": "pt",
+            "name": "Austrália e Nova Zelândia"
+          },
+          {
+            "locale": "nl",
+            "name": "Australië en Nieuw-Zeeland"
+          },
+          {
+            "locale": "hr",
+            "name": "Australija i Novi Zeland"
+          },
+          {
+            "locale": "fa",
+            "name": "استرالیا و نیوزیلند"
+          },
+          {
+            "locale": "de",
+            "name": "Australien und Neuseeland"
+          },
+          {
+            "locale": "es",
+            "name": "Australia y Nueva Zelanda"
+          },
+          {
+            "locale": "fr",
+            "name": "Australie et Nouvelle-Zélande"
+          },
+          {
+            "locale": "ja",
+            "name": "オーストラリアとニュージーランド"
+          },
+          {
+            "locale": "it",
+            "name": "Australia e Nuova Zelanda"
+          },
+          {
+            "locale": "zh-CN",
+            "name": "澳大利亚和新西兰"
+          },
+          {
+            "locale": "tr",
+            "name": "Avustralya ve Yeni Zelanda"
+          },
+          {
+            "locale": "ru",
+            "name": "Австралия и Новая Зеландия"
+          },
+          {
+            "locale": "uk",
+            "name": "Австралія та Нова Зеландія"
+          },
+          {
+            "locale": "pl",
+            "name": "Australia i Nowa Zelandia"
+          }
+        ]
+      },
+      {
+        "id": "melanesia",
+        "name": "Melanesia",
+        "wikiDataId": "Q37394",
+        "translations": [
+          {
+            "locale": "ko",
+            "name": "멜라네시아"
+          },
+          {
+            "locale": "pt-BR",
+            "name": "Melanésia"
+          },
+          {
+            "locale": "pt",
+            "name": "Melanésia"
+          },
+          {
+            "locale": "nl",
+            "name": "Melanesië"
+          },
+          {
+            "locale": "hr",
+            "name": "Melanezija"
+          },
+          {
+            "locale": "fa",
+            "name": "ملانزی"
+          },
+          {
+            "locale": "de",
+            "name": "Melanesien"
+          },
+          {
+            "locale": "es",
+            "name": "Melanesia"
+          },
+          {
+            "locale": "fr",
+            "name": "Mélanésie"
+          },
+          {
+            "locale": "ja",
+            "name": "メラネシア"
+          },
+          {
+            "locale": "it",
+            "name": "Melanesia"
+          },
+          {
+            "locale": "zh-CN",
+            "name": "美拉尼西亚"
+          },
+          {
+            "locale": "tr",
+            "name": "Melanezya"
+          },
+          {
+            "locale": "ru",
+            "name": "Меланезия"
+          },
+          {
+            "locale": "uk",
+            "name": "Меланезія"
+          },
+          {
+            "locale": "pl",
+            "name": "Melanezja"
+          }
+        ]
+      },
+      {
+        "id": "micronesia",
+        "name": "Micronesia",
+        "wikiDataId": "Q3359409",
+        "translations": [
+          {
+            "locale": "ko",
+            "name": "미크로네시아"
+          },
+          {
+            "locale": "pt-BR",
+            "name": "Micronésia"
+          },
+          {
+            "locale": "pt",
+            "name": "Micronésia"
+          },
+          {
+            "locale": "nl",
+            "name": "Micronesië"
+          },
+          {
+            "locale": "hr",
+            "name": "Mikronezija"
+          },
+          {
+            "locale": "fa",
+            "name": "میکرونزی"
+          },
+          {
+            "locale": "de",
+            "name": "Mikronesien"
+          },
+          {
+            "locale": "es",
+            "name": "Micronesia"
+          },
+          {
+            "locale": "fr",
+            "name": "Micronésie"
+          },
+          {
+            "locale": "ja",
+            "name": "ミクロネシア"
+          },
+          {
+            "locale": "it",
+            "name": "Micronesia"
+          },
+          {
+            "locale": "zh-CN",
+            "name": "密克罗尼西亚"
+          },
+          {
+            "locale": "tr",
+            "name": "Mikronezya"
+          },
+          {
+            "locale": "ru",
+            "name": "Микронезия"
+          },
+          {
+            "locale": "uk",
+            "name": "Мікронезія"
+          },
+          {
+            "locale": "pl",
+            "name": "Mikronezja"
+          }
+        ]
+      },
+      {
+        "id": "polynesia",
+        "name": "Polynesia",
+        "wikiDataId": "Q35942",
+        "translations": [
+          {
+            "locale": "ko",
+            "name": "폴리네시아"
+          },
+          {
+            "locale": "pt-BR",
+            "name": "Polinésia"
+          },
+          {
+            "locale": "pt",
+            "name": "Polinésia"
+          },
+          {
+            "locale": "nl",
+            "name": "Polynesië"
+          },
+          {
+            "locale": "hr",
+            "name": "Polinezija"
+          },
+          {
+            "locale": "fa",
+            "name": "پلی‌نزی"
+          },
+          {
+            "locale": "de",
+            "name": "Polynesien"
+          },
+          {
+            "locale": "es",
+            "name": "Polinesia"
+          },
+          {
+            "locale": "fr",
+            "name": "Polynésie"
+          },
+          {
+            "locale": "ja",
+            "name": "ポリネシア"
+          },
+          {
+            "locale": "it",
+            "name": "Polinesia"
+          },
+          {
+            "locale": "zh-CN",
+            "name": "玻利尼西亚"
+          },
+          {
+            "locale": "tr",
+            "name": "Polinezya"
+          },
+          {
+            "locale": "ru",
+            "name": "Полинезия"
+          },
+          {
+            "locale": "uk",
+            "name": "Полінезія"
+          },
+          {
+            "locale": "pl",
+            "name": "Polinezja"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "antarctica",
+    "name": "Antarctica",
+    "wikiDataId": "Q51",
+    "translations": [
+      {
+        "locale": "ko",
+        "name": "남극 대륙"
+      },
+      {
+        "locale": "pt-BR",
+        "name": "Antártida"
+      },
+      {
+        "locale": "pt",
+        "name": "Antártida"
+      },
+      {
+        "locale": "nl",
+        "name": "Antarctica"
+      },
+      {
+        "locale": "hr",
+        "name": "Antarktika"
+      },
+      {
+        "locale": "fa",
+        "name": "جنوبگان"
+      },
+      {
+        "locale": "de",
+        "name": "Antarktis"
+      },
+      {
+        "locale": "es",
+        "name": "Antártida"
+      },
+      {
+        "locale": "fr",
+        "name": "Antarctique"
+      },
+      {
+        "locale": "ja",
+        "name": "南極"
+      },
+      {
+        "locale": "it",
+        "name": "Antartide"
+      },
+      {
+        "locale": "zh-CN",
+        "name": "南极洲"
+      },
+      {
+        "locale": "tr",
+        "name": "Antarktika"
+      },
+      {
+        "locale": "ru",
+        "name": "Антарктида"
+      },
+      {
+        "locale": "uk",
+        "name": "Антарктика"
+      },
+      {
+        "locale": "pl",
+        "name": "Antarktyda"
+      }
+    ],
+    "subregions": [
+      {
+        "id": "antarctica",
+        "name": "Antarctica",
+        "wikiDataId": "Q51",
+        "translations": [
+          {
+            "locale": "ko",
+            "name": "남극 대륙"
+          },
+          {
+            "locale": "pt-BR",
+            "name": "Antártida"
+          },
+          {
+            "locale": "pt",
+            "name": "Antártida"
+          },
+          {
+            "locale": "nl",
+            "name": "Antarctica"
+          },
+          {
+            "locale": "hr",
+            "name": "Antarktika"
+          },
+          {
+            "locale": "fa",
+            "name": "جنوبگان"
+          },
+          {
+            "locale": "de",
+            "name": "Antarktis"
+          },
+          {
+            "locale": "es",
+            "name": "Antártida"
+          },
+          {
+            "locale": "fr",
+            "name": "Antarctique"
+          },
+          {
+            "locale": "ja",
+            "name": "南極"
+          },
+          {
+            "locale": "it",
+            "name": "Antartide"
+          },
+          {
+            "locale": "zh-CN",
+            "name": "南极洲"
+          },
+          {
+            "locale": "tr",
+            "name": "Antarktika"
+          },
+          {
+            "locale": "ru",
+            "name": "Антарктида"
+          },
+          {
+            "locale": "uk",
+            "name": "Антарктика"
+          },
+          {
+            "locale": "pl",
+            "name": "Antarktyda"
+          }
+        ]
+      }
+    ]
+  }
+]

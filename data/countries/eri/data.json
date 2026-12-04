@@ -1,0 +1,267 @@
+{
+  "id": "ER",
+  "name": "Eritrea",
+  "aliases": [
+    "State of Eritrea"
+  ],
+  "nativeName": "ኤርትራ",
+  "iso3": "ERI",
+  "numericCode": "232",
+  "phoneCode": "291",
+  "tld": ".er",
+  "latitude": 15,
+  "longitude": 39,
+  "flagId": "er",
+  "regionId": "africa",
+  "subregionId": "eastern-africa",
+  "currencyIds": [
+    "ERN"
+  ],
+  "timezoneIds": [
+    "Africa/Asmara"
+  ],
+  "officialLanguageIds": [
+    "ti",
+    "ar",
+    "en"
+  ],
+  "otherLanguageIds": [],
+  "translations": [
+    {
+      "locale": "ko",
+      "name": "에리트리아",
+      "aliases": [
+        "에리트레아"
+      ]
+    },
+    {
+      "locale": "pt-BR",
+      "name": "Eritreia",
+      "aliases": [
+        "Estado da Eritreia"
+      ]
+    },
+    {
+      "locale": "pt",
+      "name": "Eritreia",
+      "aliases": [
+        "Estado da Eritreia"
+      ]
+    },
+    {
+      "locale": "nl",
+      "name": "Eritrea",
+      "aliases": [
+        "Staat Eritrea"
+      ]
+    },
+    {
+      "locale": "hr",
+      "name": "Eritreja"
+    },
+    {
+      "locale": "fa",
+      "name": "اریتره"
+    },
+    {
+      "locale": "de",
+      "name": "Eritrea"
+    },
+    {
+      "locale": "es",
+      "name": "Eritrea",
+      "aliases": [
+        "Estado de Eritrea"
+      ]
+    },
+    {
+      "locale": "fr",
+      "name": "Érythrée",
+      "aliases": [
+        "État d'Érythrée"
+      ]
+    },
+    {
+      "locale": "ja",
+      "name": "エリトリア",
+      "aliases": [
+        "エリトリア国"
+      ]
+    },
+    {
+      "locale": "it",
+      "name": "Eritrea"
+    },
+    {
+      "locale": "zh-CN",
+      "name": "厄立特里亚"
+    },
+    {
+      "locale": "tr",
+      "name": "Eritre"
+    },
+    {
+      "locale": "ru",
+      "name": "Эритрея",
+      "aliases": [
+        "Государство Эритрея"
+      ]
+    },
+    {
+      "locale": "uk",
+      "name": "Еритрея",
+      "aliases": [
+        "Держава Еритрея"
+      ]
+    },
+    {
+      "locale": "pl",
+      "name": "Erytrea"
+    }
+  ],
+  "states": [
+    {
+      "id": "ER-SK",
+      "name": "Northern Red Sea",
+      "stateCode": "SK",
+      "latitude": 16.2583997,
+      "longitude": 38.8205454,
+      "type": "region",
+      "translations": [],
+      "cities": [
+        {
+          "id": 31889,
+          "name": "Massawa",
+          "latitude": 15.60811,
+          "longitude": 39.47455,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "ER-AN",
+      "name": "Anseba",
+      "stateCode": "AN",
+      "latitude": 16.4745531,
+      "longitude": 37.8087693,
+      "type": "region",
+      "translations": [],
+      "cities": [
+        {
+          "id": 31888,
+          "name": "Keren",
+          "latitude": 15.77792,
+          "longitude": 38.45107,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "ER-MA",
+      "name": "Maekel",
+      "stateCode": "MA",
+      "latitude": 15.3551409,
+      "longitude": 38.8623683,
+      "type": "region",
+      "translations": [],
+      "cities": [
+        {
+          "id": 31883,
+          "name": "Asmara",
+          "latitude": 15.33805,
+          "longitude": 38.93184,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "ER-DU",
+      "name": "Debub",
+      "stateCode": "DU",
+      "latitude": 14.9478692,
+      "longitude": 39.1543677,
+      "type": "region",
+      "translations": [],
+      "cities": [
+        {
+          "id": 31881,
+          "name": "Adi Keyh",
+          "latitude": 14.84444,
+          "longitude": 39.37722,
+          "translations": []
+        },
+        {
+          "id": 31886,
+          "name": "Dek’emhāre",
+          "latitude": 15.07,
+          "longitude": 39.0475,
+          "translations": []
+        },
+        {
+          "id": 31890,
+          "name": "Mendefera",
+          "latitude": 14.88722,
+          "longitude": 38.81528,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "ER-GB",
+      "name": "Gash-Barka",
+      "stateCode": "GB",
+      "latitude": 15.4068825,
+      "longitude": 37.6386622,
+      "type": "region",
+      "translations": [],
+      "cities": [
+        {
+          "id": 31882,
+          "name": "Ak’ordat",
+          "latitude": 15.54798,
+          "longitude": 37.88291,
+          "translations": []
+        },
+        {
+          "id": 31885,
+          "name": "Barentu",
+          "latitude": 15.10582,
+          "longitude": 37.59067,
+          "translations": []
+        },
+        {
+          "id": 31891,
+          "name": "Teseney",
+          "latitude": 15.11,
+          "longitude": 36.6575,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "ER-DK",
+      "name": "Southern Red Sea",
+      "stateCode": "DK",
+      "latitude": 13.5137103,
+      "longitude": 41.7606472,
+      "type": "region",
+      "translations": [],
+      "cities": [
+        {
+          "id": 31884,
+          "name": "Assab",
+          "latitude": 13.00917,
+          "longitude": 42.73944,
+          "translations": []
+        },
+        {
+          "id": 31887,
+          "name": "Edd",
+          "latitude": 13.93088,
+          "longitude": 41.6938,
+          "translations": []
+        }
+      ]
+    }
+  ]
+}

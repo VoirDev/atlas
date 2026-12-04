@@ -1,0 +1,37 @@
+public final class dev/voir/atlas/states/State {
+	public final fun getCode ()Ljava/lang/String;
+	public final fun getCoordinates ()Ldev/voir/atlas/Coordinates;
+	public final fun getCountryCode-_jbdEDs ()Ljava/lang/String;
+	public final fun getId-sEfGBik ()Ljava/lang/String;
+	public final fun getName ()Ldev/voir/atlas/LocalizedName;
+	public final fun getType ()Ljava/lang/String;
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/voir/atlas/states/StateCatalog {
+	public final fun byCountry (Ljava/lang/String;Ljava/lang/String;)Ljava/util/List;
+	public static synthetic fun byCountry$default (Ldev/voir/atlas/states/StateCatalog;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Ljava/util/List;
+	public final fun byCountry-WkRfUR8 (Ljava/lang/String;Ljava/lang/String;)Ljava/util/List;
+	public static synthetic fun byCountry-WkRfUR8$default (Ldev/voir/atlas/states/StateCatalog;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Ljava/util/List;
+	public final fun get (Ljava/lang/String;)Ldev/voir/atlas/states/State;
+	public final fun get-Nfr5Myw (Ljava/lang/String;)Ldev/voir/atlas/states/State;
+	public final fun getAll ()Ljava/util/List;
+	public final fun getCountryCodes ()Ljava/util/List;
+	public final fun search (Ljava/lang/String;Ljava/lang/Integer;)Ljava/util/List;
+	public static synthetic fun search$default (Ldev/voir/atlas/states/StateCatalog;Ljava/lang/String;Ljava/lang/Integer;ILjava/lang/Object;)Ljava/util/List;
+	public final fun sortedByName (Ljava/lang/String;)Ljava/util/List;
+	public static synthetic fun sortedByName$default (Ldev/voir/atlas/states/StateCatalog;Ljava/lang/String;ILjava/lang/Object;)Ljava/util/List;
+}
+
+public final class dev/voir/atlas/states/States : dev/voir/atlas/Dataset {
+	public static final field INSTANCE Ldev/voir/atlas/states/States;
+	public final fun forAllCountries ()Ldev/voir/atlas/DatasetInstallation;
+	public final fun forCountries (Ljava/lang/Iterable;)Ldev/voir/atlas/DatasetInstallation;
+	public final fun forCountries ([Ljava/lang/String;)Ldev/voir/atlas/DatasetInstallation;
+	public fun getName ()Ljava/lang/String;
+}
+
+public final class dev/voir/atlas/states/StatesKt {
+	public static final fun getStates (Ldev/voir/atlas/Atlas;)Ldev/voir/atlas/states/StateCatalog;
+}
+

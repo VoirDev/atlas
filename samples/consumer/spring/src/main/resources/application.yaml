@@ -1,0 +1,7 @@
+atlas:
+  datasets: [countries, currencies, flags]
+  states:
+    countries: [US]
+  locales: [de]
+  assets:
+    serve: true

@@ -1,0 +1,63 @@
+public final class dev/voir/atlas/regions/Region {
+	public final fun getId-4Ft62QA ()Ljava/lang/String;
+	public final fun getName ()Ldev/voir/atlas/LocalizedName;
+	public final fun getWikiDataId ()Ljava/lang/String;
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/voir/atlas/regions/RegionCatalog {
+	public final fun get (Ljava/lang/String;)Ldev/voir/atlas/regions/Region;
+	public final fun get-AjDhi6E (Ljava/lang/String;)Ldev/voir/atlas/regions/Region;
+	public final fun getAll ()Ljava/util/List;
+	public final fun search (Ljava/lang/String;Ljava/lang/Integer;)Ljava/util/List;
+	public static synthetic fun search$default (Ldev/voir/atlas/regions/RegionCatalog;Ljava/lang/String;Ljava/lang/Integer;ILjava/lang/Object;)Ljava/util/List;
+	public final fun sortedByName (Ljava/lang/String;)Ljava/util/List;
+	public static synthetic fun sortedByName$default (Ldev/voir/atlas/regions/RegionCatalog;Ljava/lang/String;ILjava/lang/Object;)Ljava/util/List;
+}
+
+public final class dev/voir/atlas/regions/Regions : dev/voir/atlas/Dataset, dev/voir/atlas/DatasetInstallation {
+	public static final field INSTANCE Ldev/voir/atlas/regions/Regions;
+	public fun getDataset ()Ldev/voir/atlas/Dataset;
+	public fun getName ()Ljava/lang/String;
+	public fun load (Ldev/voir/atlas/DatasetContext;)Ldev/voir/atlas/regions/RegionCatalog;
+	public synthetic fun load (Ldev/voir/atlas/DatasetContext;)Ljava/lang/Object;
+}
+
+public final class dev/voir/atlas/regions/RegionsKt {
+	public static final fun getRegions (Ldev/voir/atlas/Atlas;)Ldev/voir/atlas/regions/RegionCatalog;
+}
+
+public final class dev/voir/atlas/regions/Subregion {
+	public final fun getId-LvRXz_I ()Ljava/lang/String;
+	public final fun getName ()Ldev/voir/atlas/LocalizedName;
+	public final fun getRegionId-4Ft62QA ()Ljava/lang/String;
+	public final fun getWikiDataId ()Ljava/lang/String;
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/voir/atlas/regions/SubregionCatalog {
+	public final fun byRegion (Ljava/lang/String;Ljava/lang/String;)Ljava/util/List;
+	public static synthetic fun byRegion$default (Ldev/voir/atlas/regions/SubregionCatalog;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Ljava/util/List;
+	public final fun byRegion-jzNa56k (Ljava/lang/String;Ljava/lang/String;)Ljava/util/List;
+	public static synthetic fun byRegion-jzNa56k$default (Ldev/voir/atlas/regions/SubregionCatalog;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Ljava/util/List;
+	public final fun get (Ljava/lang/String;)Ldev/voir/atlas/regions/Subregion;
+	public final fun get-zYdYPKQ (Ljava/lang/String;)Ldev/voir/atlas/regions/Subregion;
+	public final fun getAll ()Ljava/util/List;
+	public final fun search (Ljava/lang/String;Ljava/lang/Integer;)Ljava/util/List;
+	public static synthetic fun search$default (Ldev/voir/atlas/regions/SubregionCatalog;Ljava/lang/String;Ljava/lang/Integer;ILjava/lang/Object;)Ljava/util/List;
+	public final fun sortedByName (Ljava/lang/String;)Ljava/util/List;
+	public static synthetic fun sortedByName$default (Ldev/voir/atlas/regions/SubregionCatalog;Ljava/lang/String;ILjava/lang/Object;)Ljava/util/List;
+}
+
+public final class dev/voir/atlas/regions/Subregions : dev/voir/atlas/Dataset, dev/voir/atlas/DatasetInstallation {
+	public static final field INSTANCE Ldev/voir/atlas/regions/Subregions;
+	public fun getDataset ()Ldev/voir/atlas/Dataset;
+	public fun getName ()Ljava/lang/String;
+	public fun load (Ldev/voir/atlas/DatasetContext;)Ldev/voir/atlas/regions/SubregionCatalog;
+	public synthetic fun load (Ldev/voir/atlas/DatasetContext;)Ljava/lang/Object;
+}
+
+public final class dev/voir/atlas/regions/SubregionsKt {
+	public static final fun getSubregions (Ldev/voir/atlas/Atlas;)Ldev/voir/atlas/regions/SubregionCatalog;
+}
+

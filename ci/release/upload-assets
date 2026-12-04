@@ -1,0 +1,40 @@
+#!/usr/bin/env bash
+# Uploads the published image files to the hosted copy, under <bucket>/<hash>/, where <hash> is the
+# hash of the files that atlas-core's default image URLs name. A release that changes no image has
+# the same hash as an earlier one, so every file is already there and nothing is uploaded. Files
+# missing after an interrupted upload are added; a file that differs fails the upload, since hosted
+# files never change.
+#
+# Environment:
+#   ATLAS_ASSETS_REMOTE  rclone remote and bucket, such as r2:atlas-assets. Publish Release
+#                        configures the remote through RCLONE_CONFIG_R2_* variables; locally it
+#                        comes from rclone.conf.
+set -euo pipefail
+cd "$(dirname "$0")/../.."
+source ci/release/common.sh
+
+: "${ATLAS_ASSETS_REMOTE:?ATLAS_ASSETS_REMOTE is required, such as r2:atlas-assets.}"
+[[ "$ATLAS_ASSETS_REMOTE" =~ ^[^:]+:[^/]+$ ]] ||
+  fail "ATLAS_ASSETS_REMOTE is '$ATLAS_ASSETS_REMOTE', not <remote>:<bucket>; is the bucket set?"
+command -v rclone >/dev/null || fail "rclone is required."
+
+echo "==> Image hash"
+./gradlew :atlas-assets:assetsHash --no-daemon -q
+hash="$(tr -d '[:space:]' < atlas-assets/build/assets-hash.txt)"
+[[ "$hash" =~ ^[0-9a-f]{12}$ ]] || fail "atlas-assets/build/assets-hash.txt holds '$hash', not a hash."
+target="$ATLAS_ASSETS_REMOTE/$hash"
+echo "$hash"
+
+echo "==> Image archive"
+version="$(read_version)"
+./gradlew :atlas-assets:assetsZip --no-daemon -q
+staging="$(mktemp -d)"
+trap 'rm -rf "$staging"' EXIT
+unzip -q "atlas-assets/build/distributions/atlas-assets-$version.zip" -d "$staging"
+
+echo "==> Upload to $target"
+# --immutable skips identical files, uploads missing ones, and fails on a file that differs.
+rclone copy "$staging" "$target" --immutable --checksum --transfers 32 --stats-one-line \
+  --header-upload "Cache-Control: public, max-age=31536000, immutable"
+
+echo "The images are at https://atlas-assets.voir.dev/$hash/."

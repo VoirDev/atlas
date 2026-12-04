@@ -1,0 +1,310 @@
+{
+  "id": "NR",
+  "name": "Nauru",
+  "aliases": [
+    "Republic of Nauru"
+  ],
+  "nativeName": "Nauru",
+  "iso3": "NRU",
+  "numericCode": "520",
+  "phoneCode": "674",
+  "tld": ".nr",
+  "latitude": -0.53333333,
+  "longitude": 166.91666666,
+  "flagId": "nr",
+  "regionId": "oceania",
+  "subregionId": "micronesia",
+  "currencyIds": [
+    "AUD"
+  ],
+  "timezoneIds": [
+    "Pacific/Nauru"
+  ],
+  "officialLanguageIds": [
+    "en",
+    "na"
+  ],
+  "otherLanguageIds": [],
+  "translations": [
+    {
+      "locale": "ko",
+      "name": "나우루"
+    },
+    {
+      "locale": "pt-BR",
+      "name": "Nauru"
+    },
+    {
+      "locale": "pt",
+      "name": "Nauru",
+      "aliases": [
+        "República de Nauru"
+      ]
+    },
+    {
+      "locale": "nl",
+      "name": "Nauru",
+      "aliases": [
+        "Republiek Nauru"
+      ]
+    },
+    {
+      "locale": "hr",
+      "name": "Nauru"
+    },
+    {
+      "locale": "fa",
+      "name": "نائورو"
+    },
+    {
+      "locale": "de",
+      "name": "Nauru"
+    },
+    {
+      "locale": "es",
+      "name": "Nauru",
+      "aliases": [
+        "República de Nauru"
+      ]
+    },
+    {
+      "locale": "fr",
+      "name": "Nauru"
+    },
+    {
+      "locale": "ja",
+      "name": "ナウル",
+      "aliases": [
+        "ナウル共和国"
+      ]
+    },
+    {
+      "locale": "it",
+      "name": "Nauru"
+    },
+    {
+      "locale": "zh-CN",
+      "name": "瑙鲁"
+    },
+    {
+      "locale": "tr",
+      "name": "Nauru"
+    },
+    {
+      "locale": "ru",
+      "name": "Науру",
+      "aliases": [
+        "Республика Науру"
+      ]
+    },
+    {
+      "locale": "uk",
+      "name": "Науру"
+    },
+    {
+      "locale": "pl",
+      "name": "Nauru",
+      "aliases": [
+        "Republika Nauru"
+      ]
+    }
+  ],
+  "states": [
+    {
+      "id": "NR-09",
+      "name": "Ewa",
+      "stateCode": "09",
+      "latitude": -0.5087241,
+      "longitude": 166.9369384,
+      "type": "district",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "NR-13",
+      "name": "Uaboe",
+      "stateCode": "13",
+      "latitude": -0.5202222,
+      "longitude": 166.9311761,
+      "type": "district",
+      "translations": [],
+      "cities": [
+        {
+          "id": 79766,
+          "name": "Uaboe",
+          "latitude": -0.51393,
+          "longitude": 166.92384,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "NR-01",
+      "name": "Aiwo",
+      "stateCode": "01",
+      "latitude": -0.5340012,
+      "longitude": 166.9138873,
+      "type": "district",
+      "translations": [],
+      "cities": [
+        {
+          "id": 79762,
+          "name": "Arijejen",
+          "latitude": -0.52545,
+          "longitude": 166.91247,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "NR-11",
+      "name": "Meneng",
+      "stateCode": "11",
+      "latitude": -0.546724,
+      "longitude": 166.938379,
+      "type": "district",
+      "translations": [],
+      "cities": [
+        {
+          "id": 79765,
+          "name": "Menen",
+          "latitude": -0.54539,
+          "longitude": 166.94871,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "NR-02",
+      "name": "Anabar",
+      "stateCode": "02",
+      "latitude": -0.5133517,
+      "longitude": 166.9484624,
+      "type": "district",
+      "translations": [],
+      "cities": [
+        {
+          "id": 79761,
+          "name": "Anabar",
+          "latitude": -0.50845,
+          "longitude": 166.95326,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "NR-12",
+      "name": "Nibok",
+      "stateCode": "12",
+      "latitude": -0.5196208,
+      "longitude": 166.9189301,
+      "type": "district",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "NR-05",
+      "name": "Baiti",
+      "stateCode": "05",
+      "latitude": -0.510431,
+      "longitude": 166.9275744,
+      "type": "district",
+      "translations": [],
+      "cities": [
+        {
+          "id": 79763,
+          "name": "Baiti",
+          "latitude": -0.50803,
+          "longitude": 166.92945,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "NR-10",
+      "name": "Ijuw",
+      "stateCode": "10",
+      "latitude": -0.5202767,
+      "longitude": 166.9571046,
+      "type": "district",
+      "translations": [],
+      "cities": [
+        {
+          "id": 79764,
+          "name": "Ijuw",
+          "latitude": -0.521,
+          "longitude": 166.95813,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "NR-07",
+      "name": "Buada",
+      "stateCode": "07",
+      "latitude": -0.5328777,
+      "longitude": 166.9268541,
+      "type": "district",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "NR-04",
+      "name": "Anibare",
+      "stateCode": "04",
+      "latitude": -0.5294758,
+      "longitude": 166.9513432,
+      "type": "district",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "NR-14",
+      "name": "Yaren",
+      "stateCode": "14",
+      "latitude": -0.5466857,
+      "longitude": 166.9210913,
+      "type": "district",
+      "translations": [],
+      "cities": [
+        {
+          "id": 79767,
+          "name": "Yaren",
+          "latitude": -0.55085,
+          "longitude": 166.9252,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "NR-06",
+      "name": "Boe",
+      "stateCode": "06",
+      "latitude": 39.0732776,
+      "longitude": -94.5710498,
+      "type": "district",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "NR-08",
+      "name": "Denigomodu",
+      "stateCode": "08",
+      "latitude": -0.5247964,
+      "longitude": 166.9167689,
+      "type": "district",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "NR-03",
+      "name": "Anetan",
+      "stateCode": "03",
+      "latitude": -0.5064343,
+      "longitude": 166.9427006,
+      "type": "district",
+      "translations": [],
+      "cities": []
+    }
+  ]
+}

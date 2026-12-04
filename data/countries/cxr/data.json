@@ -1,0 +1,119 @@
+{
+  "id": "CX",
+  "name": "Christmas Island",
+  "aliases": [
+    "Territory of Christmas Island"
+  ],
+  "nativeName": "Christmas Island",
+  "iso3": "CXR",
+  "numericCode": "162",
+  "phoneCode": "61",
+  "tld": ".cx",
+  "latitude": -10.5,
+  "longitude": 105.66666666,
+  "flagId": "cx",
+  "regionId": "oceania",
+  "subregionId": "australia-and-new-zealand",
+  "currencyIds": [
+    "AUD"
+  ],
+  "timezoneIds": [
+    "Indian/Christmas"
+  ],
+  "officialLanguageIds": [
+    "en"
+  ],
+  "otherLanguageIds": [],
+  "translations": [
+    {
+      "locale": "ko",
+      "name": "크리스마스 섬",
+      "aliases": [
+        "크리스마스섬"
+      ]
+    },
+    {
+      "locale": "pt-BR",
+      "name": "Ilha Christmas"
+    },
+    {
+      "locale": "pt",
+      "name": "Ilha do Natal",
+      "aliases": [
+        "Ilha Christmas",
+        "Ilha de Natal",
+        "Ilha Natal",
+        "Território da Ilha Christmas"
+      ]
+    },
+    {
+      "locale": "nl",
+      "name": "Christmaseiland",
+      "aliases": [
+        "Kersteiland",
+        "Territorium Christmaseiland",
+        "Territorium Kersteiland"
+      ]
+    },
+    {
+      "locale": "hr",
+      "name": "Božićni otok"
+    },
+    {
+      "locale": "fa",
+      "name": "جزیرهٔ کریسمس"
+    },
+    {
+      "locale": "de",
+      "name": "Weihnachtsinsel"
+    },
+    {
+      "locale": "es",
+      "name": "Isla de Navidad",
+      "aliases": [
+        "Isla Christmas"
+      ]
+    },
+    {
+      "locale": "fr",
+      "name": "Île Christmas"
+    },
+    {
+      "locale": "ja",
+      "name": "クリスマス島"
+    },
+    {
+      "locale": "it",
+      "name": "Isola di Natale",
+      "aliases": [
+        "Isola Christmas",
+        "Territorio dell'Isola di Natale"
+      ]
+    },
+    {
+      "locale": "zh-CN",
+      "name": "圣诞岛"
+    },
+    {
+      "locale": "tr",
+      "name": "Christmas Adası"
+    },
+    {
+      "locale": "ru",
+      "name": "Остров Рождества",
+      "aliases": [
+        "о-в Рождества",
+        "Рождества Остров"
+      ]
+    },
+    {
+      "locale": "uk",
+      "name": "Острів Різдва"
+    },
+    {
+      "locale": "pl",
+      "name": "Wyspa Bożego Narodzenia"
+    }
+  ],
+  "states": []
+}

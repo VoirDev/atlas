@@ -1,0 +1,126 @@
+{
+  "id": "SX",
+  "name": "Sint Maarten",
+  "aliases": [
+    "St. Maarten"
+  ],
+  "nativeName": "Sint Maarten",
+  "iso3": "SXM",
+  "numericCode": "534",
+  "phoneCode": "1721",
+  "tld": ".sx",
+  "latitude": 18.033333,
+  "longitude": -63.05,
+  "flagId": "sx",
+  "regionId": "americas",
+  "subregionId": "caribbean",
+  "currencyIds": [
+    "XCG"
+  ],
+  "timezoneIds": [
+    "America/Lower_Princes"
+  ],
+  "officialLanguageIds": [
+    "en",
+    "nl"
+  ],
+  "otherLanguageIds": [],
+  "translations": [
+    {
+      "locale": "ko",
+      "name": "신트마르턴",
+      "aliases": [
+        "신트마르텐"
+      ]
+    },
+    {
+      "locale": "pt-BR",
+      "name": "Sint Maarten"
+    },
+    {
+      "locale": "pt",
+      "name": "Sint Maarten",
+      "aliases": [
+        "São Martinho (Sint Maarten)",
+        "St. Maarten"
+      ]
+    },
+    {
+      "locale": "nl",
+      "name": "Sint Maarten"
+    },
+    {
+      "locale": "fa",
+      "name": "سنت مارتن",
+      "aliases": [
+        "سینت مارتن",
+        "سنت مارتین هلند"
+      ]
+    },
+    {
+      "locale": "de",
+      "name": "Sint Maarten",
+      "aliases": [
+        "St. Maarten"
+      ]
+    },
+    {
+      "locale": "fr",
+      "name": "Sint Maarten",
+      "aliases": [
+        "Saint-Martin (partie néerlandaise)",
+        "État de Sint Maarten",
+        "St Maarten"
+      ]
+    },
+    {
+      "locale": "it",
+      "name": "Sint Maarten",
+      "aliases": [
+        "St. Maarten"
+      ]
+    },
+    {
+      "locale": "zh-CN",
+      "name": "荷属圣马丁"
+    },
+    {
+      "locale": "tr",
+      "name": "Sint Maarten"
+    },
+    {
+      "locale": "ru",
+      "name": "Синт-Мартен",
+      "aliases": [
+        "Синт-Маартен"
+      ]
+    },
+    {
+      "locale": "uk",
+      "name": "Сінт-Мартен"
+    },
+    {
+      "locale": "pl",
+      "name": "Sint Maarten"
+    },
+    {
+      "locale": "hr",
+      "name": "Sint Maarten"
+    },
+    {
+      "locale": "es",
+      "name": "Sint Maarten",
+      "aliases": [
+        "St. Maarten"
+      ]
+    },
+    {
+      "locale": "ja",
+      "name": "シント・マールテン",
+      "aliases": [
+        "オランダ領シント・マールテン"
+      ]
+    }
+  ],
+  "states": []
+}

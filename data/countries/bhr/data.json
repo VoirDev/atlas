@@ -1,0 +1,250 @@
+{
+  "id": "BH",
+  "name": "Bahrain",
+  "aliases": [
+    "Kingdom of Bahrain"
+  ],
+  "nativeName": "‏البحرين",
+  "iso3": "BHR",
+  "numericCode": "048",
+  "phoneCode": "973",
+  "tld": ".bh",
+  "latitude": 26,
+  "longitude": 50.55,
+  "flagId": "bh",
+  "regionId": "asia",
+  "subregionId": "western-asia",
+  "currencyIds": [
+    "BHD"
+  ],
+  "timezoneIds": [
+    "Asia/Bahrain"
+  ],
+  "officialLanguageIds": [
+    "ar"
+  ],
+  "otherLanguageIds": [],
+  "translations": [
+    {
+      "locale": "ko",
+      "name": "바레인"
+    },
+    {
+      "locale": "pt-BR",
+      "name": "Bahrein",
+      "aliases": [
+        "Barein",
+        "Barém",
+        "Reino do Bahrein",
+        "Reino do Barém"
+      ]
+    },
+    {
+      "locale": "pt",
+      "name": "Barém",
+      "aliases": [
+        "Bahrein"
+      ]
+    },
+    {
+      "locale": "nl",
+      "name": "Bahrein",
+      "aliases": [
+        "Koninkrijk Bahrein"
+      ]
+    },
+    {
+      "locale": "hr",
+      "name": "Bahrein"
+    },
+    {
+      "locale": "fa",
+      "name": "بحرین",
+      "aliases": [
+        "پادشاهی بحرین"
+      ]
+    },
+    {
+      "locale": "de",
+      "name": "Bahrain",
+      "aliases": [
+        "Königreich Bahrain"
+      ]
+    },
+    {
+      "locale": "es",
+      "name": "Baréin",
+      "aliases": [
+        "Bahrain",
+        "Bahréin"
+      ]
+    },
+    {
+      "locale": "fr",
+      "name": "Bahreïn",
+      "aliases": [
+        "Royaume de Bahreïn"
+      ]
+    },
+    {
+      "locale": "ja",
+      "name": "バーレーン",
+      "aliases": [
+        "バーレーン王国"
+      ]
+    },
+    {
+      "locale": "it",
+      "name": "Bahrein",
+      "aliases": [
+        "Bahrain",
+        "Regno del Bahrain"
+      ]
+    },
+    {
+      "locale": "zh-CN",
+      "name": "巴林"
+    },
+    {
+      "locale": "tr",
+      "name": "Bahreyn",
+      "aliases": [
+        "Bahreyn Krallığı"
+      ]
+    },
+    {
+      "locale": "ru",
+      "name": "Бахрейн",
+      "aliases": [
+        "Королевство Бахрейн"
+      ]
+    },
+    {
+      "locale": "uk",
+      "name": "Бахрейн"
+    },
+    {
+      "locale": "pl",
+      "name": "Bahrajn"
+    }
+  ],
+  "states": [
+    {
+      "id": "BH-13",
+      "name": "Capital",
+      "stateCode": "13",
+      "latitude": null,
+      "longitude": null,
+      "type": "governorate",
+      "translations": [],
+      "cities": [
+        {
+          "id": 9757,
+          "name": "Jidd Ḩafş",
+          "latitude": 26.21861,
+          "longitude": 50.54778,
+          "translations": []
+        },
+        {
+          "id": 9760,
+          "name": "Manama",
+          "latitude": 26.22787,
+          "longitude": 50.58565,
+          "translations": []
+        },
+        {
+          "id": 9761,
+          "name": "Sitrah",
+          "latitude": 26.15472,
+          "longitude": 50.62056,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "BH-14",
+      "name": "Southern",
+      "stateCode": "14",
+      "latitude": 25.9381018,
+      "longitude": 50.5756887,
+      "type": "governorate",
+      "translations": [],
+      "cities": [
+        {
+          "id": 9755,
+          "name": "Ar Rifā‘",
+          "latitude": 26.13,
+          "longitude": 50.555,
+          "translations": []
+        },
+        {
+          "id": 9756,
+          "name": "Dār Kulayb",
+          "latitude": 26.06861,
+          "longitude": 50.50389,
+          "translations": []
+        },
+        {
+          "id": 9759,
+          "name": "Madīnat ‘Īsá",
+          "latitude": 26.17361,
+          "longitude": 50.54778,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "BH-17",
+      "name": "Northern",
+      "stateCode": "17",
+      "latitude": 26.1551914,
+      "longitude": 50.4825173,
+      "type": "governorate",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "BH-15",
+      "name": "Muharraq",
+      "stateCode": "15",
+      "latitude": 26.2685653,
+      "longitude": 50.6482517,
+      "type": "governorate",
+      "translations": [],
+      "cities": [
+        {
+          "id": 9753,
+          "name": "Al Muharraq",
+          "latitude": 26.25722,
+          "longitude": 50.61194,
+          "translations": []
+        },
+        {
+          "id": 9754,
+          "name": "Al Ḩadd",
+          "latitude": 26.24556,
+          "longitude": 50.65417,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "BH-16",
+      "name": "Central",
+      "stateCode": "16",
+      "latitude": 26.1426093,
+      "longitude": 50.5653294,
+      "type": "governorate",
+      "translations": [],
+      "cities": [
+        {
+          "id": 9758,
+          "name": "Madīnat Ḩamad",
+          "latitude": 26.11528,
+          "longitude": 50.50694,
+          "translations": []
+        }
+      ]
+    }
+  ]
+}

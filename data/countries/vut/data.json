@@ -1,0 +1,226 @@
+{
+  "id": "VU",
+  "name": "Vanuatu",
+  "aliases": [
+    "Republic of Vanuatu"
+  ],
+  "nativeName": "Vanuatu",
+  "iso3": "VUT",
+  "numericCode": "548",
+  "phoneCode": "678",
+  "tld": ".vu",
+  "latitude": -16,
+  "longitude": 167,
+  "flagId": "vu",
+  "regionId": "oceania",
+  "subregionId": "melanesia",
+  "currencyIds": [
+    "VUV"
+  ],
+  "timezoneIds": [
+    "Pacific/Efate"
+  ],
+  "officialLanguageIds": [
+    "bi",
+    "en",
+    "fr"
+  ],
+  "otherLanguageIds": [],
+  "translations": [
+    {
+      "locale": "ko",
+      "name": "바누아투"
+    },
+    {
+      "locale": "pt-BR",
+      "name": "Vanuatu"
+    },
+    {
+      "locale": "pt",
+      "name": "Vanuatu"
+    },
+    {
+      "locale": "nl",
+      "name": "Vanuatu",
+      "aliases": [
+        "Republiek Vanuatu"
+      ]
+    },
+    {
+      "locale": "hr",
+      "name": "Vanuatu"
+    },
+    {
+      "locale": "fa",
+      "name": "وانواتو"
+    },
+    {
+      "locale": "de",
+      "name": "Vanuatu"
+    },
+    {
+      "locale": "es",
+      "name": "Vanuatu",
+      "aliases": [
+        "República de Vanuatu"
+      ]
+    },
+    {
+      "locale": "fr",
+      "name": "Vanuatu",
+      "aliases": [
+        "République de Vanuatu"
+      ]
+    },
+    {
+      "locale": "ja",
+      "name": "バヌアツ",
+      "aliases": [
+        "バヌアツ共和国"
+      ]
+    },
+    {
+      "locale": "it",
+      "name": "Vanuatu"
+    },
+    {
+      "locale": "zh-CN",
+      "name": "瓦努阿图"
+    },
+    {
+      "locale": "tr",
+      "name": "Vanuatu"
+    },
+    {
+      "locale": "ru",
+      "name": "Вануату",
+      "aliases": [
+        "Республика Вануату"
+      ]
+    },
+    {
+      "locale": "uk",
+      "name": "Вануату"
+    },
+    {
+      "locale": "pl",
+      "name": "Vanuatu"
+    }
+  ],
+  "states": [
+    {
+      "id": "VU-TOB",
+      "name": "Torba",
+      "stateCode": "TOB",
+      "latitude": 37.07653,
+      "longitude": 27.456573,
+      "type": "province",
+      "translations": [],
+      "cities": [
+        {
+          "id": 130642,
+          "name": "Sola",
+          "latitude": -13.87611,
+          "longitude": 167.55167,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "VU-PAM",
+      "name": "Penama",
+      "stateCode": "PAM",
+      "latitude": -15.3795758,
+      "longitude": 167.9053182,
+      "type": "province",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "VU-SEE",
+      "name": "Shefa",
+      "stateCode": "SEE",
+      "latitude": 32.805765,
+      "longitude": 35.169971,
+      "type": "province",
+      "translations": [],
+      "cities": [
+        {
+          "id": 130641,
+          "name": "Port-Vila",
+          "latitude": -17.73648,
+          "longitude": 168.31366,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "VU-MAP",
+      "name": "Malampa",
+      "stateCode": "MAP",
+      "latitude": -16.4011405,
+      "longitude": 167.6077865,
+      "type": "province",
+      "translations": [],
+      "cities": [
+        {
+          "id": 130637,
+          "name": "Lakatoro",
+          "latitude": -16.09992,
+          "longitude": 167.41636,
+          "translations": []
+        },
+        {
+          "id": 130639,
+          "name": "Norsup",
+          "latitude": -16.06536,
+          "longitude": 167.39714,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "VU-SAM",
+      "name": "Sanma",
+      "stateCode": "SAM",
+      "latitude": -15.4840017,
+      "longitude": 166.9182097,
+      "type": "province",
+      "translations": [],
+      "cities": [
+        {
+          "id": 130638,
+          "name": "Luganville",
+          "latitude": -15.51989,
+          "longitude": 167.16235,
+          "translations": []
+        },
+        {
+          "id": 130640,
+          "name": "Port-Olry",
+          "latitude": -15.04175,
+          "longitude": 167.07265,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "VU-TAE",
+      "name": "Tafea",
+      "stateCode": "TAE",
+      "latitude": -18.7237827,
+      "longitude": 169.0645056,
+      "type": "province",
+      "translations": [],
+      "cities": [
+        {
+          "id": 130636,
+          "name": "Isangel",
+          "latitude": -19.54167,
+          "longitude": 169.28167,
+          "translations": []
+        }
+      ]
+    }
+  ]
+}

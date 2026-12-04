@@ -1,0 +1,245 @@
+{
+  "id": "SS",
+  "name": "South Sudan",
+  "aliases": [
+    "Southern Sudan",
+    "Republic of South Sudan"
+  ],
+  "nativeName": "South Sudan",
+  "iso3": "SSD",
+  "numericCode": "728",
+  "phoneCode": "211",
+  "tld": ".ss",
+  "latitude": 7,
+  "longitude": 30,
+  "flagId": "ss",
+  "regionId": "africa",
+  "subregionId": "middle-africa",
+  "currencyIds": [
+    "SSP"
+  ],
+  "timezoneIds": [
+    "Africa/Juba"
+  ],
+  "officialLanguageIds": [
+    "en"
+  ],
+  "otherLanguageIds": [],
+  "translations": [
+    {
+      "locale": "ko",
+      "name": "남수단"
+    },
+    {
+      "locale": "pt-BR",
+      "name": "Sudão do Sul",
+      "aliases": [
+        "República do Sudão do Sul"
+      ]
+    },
+    {
+      "locale": "pt",
+      "name": "Sudão do Sul",
+      "aliases": [
+        "República do Sudão do Sul"
+      ]
+    },
+    {
+      "locale": "nl",
+      "name": "Zuid-Soedan",
+      "aliases": [
+        "Republiek Zuid-Soedan",
+        "Republiek Zuid-Sudan",
+        "Zuid-Sudan"
+      ]
+    },
+    {
+      "locale": "hr",
+      "name": "Južni Sudan"
+    },
+    {
+      "locale": "fa",
+      "name": "سودان جنوبی"
+    },
+    {
+      "locale": "de",
+      "name": "Südsudan",
+      "aliases": [
+        "Republik Südsudan"
+      ]
+    },
+    {
+      "locale": "es",
+      "name": "Sudán del Sur",
+      "aliases": [
+        "República de Sudán del Sur"
+      ]
+    },
+    {
+      "locale": "fr",
+      "name": "Soudan du Sud",
+      "aliases": [
+        "République du Soudan du Sud",
+        "Sud Soudan"
+      ]
+    },
+    {
+      "locale": "ja",
+      "name": "南スーダン",
+      "aliases": [
+        "南スーダン共和国"
+      ]
+    },
+    {
+      "locale": "it",
+      "name": "Sud Sudan",
+      "aliases": [
+        "Sudan del Sud",
+        "Repubblica del Sud Sudan",
+        "Repubblica del Sudan del Sud"
+      ]
+    },
+    {
+      "locale": "zh-CN",
+      "name": "南苏丹",
+      "aliases": [
+        "南苏丹共和国"
+      ]
+    },
+    {
+      "locale": "tr",
+      "name": "Güney Sudan"
+    },
+    {
+      "locale": "ru",
+      "name": "Южный Судан",
+      "aliases": [
+        "Республика Южный Судан"
+      ]
+    },
+    {
+      "locale": "uk",
+      "name": "Південний Судан",
+      "aliases": [
+        "Республіка Південний Судан"
+      ]
+    },
+    {
+      "locale": "pl",
+      "name": "Sudan Południowy",
+      "aliases": [
+        "Republika Sudanu Południowego"
+      ]
+    }
+  ],
+  "states": [
+    {
+      "id": "SS-UY",
+      "name": "Unity",
+      "stateCode": "UY",
+      "latitude": 37.7871276,
+      "longitude": -122.4034079,
+      "type": "state",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "SS-NU",
+      "name": "Upper Nile",
+      "stateCode": "NU",
+      "latitude": 9.8894202,
+      "longitude": 32.7181375,
+      "type": "state",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "SS-WR",
+      "name": "Warrap",
+      "stateCode": "WR",
+      "latitude": 8.0886238,
+      "longitude": 28.6410641,
+      "type": "state",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "SS-BN",
+      "name": "Northern Bahr el Ghazal",
+      "stateCode": "BN",
+      "latitude": 8.5360449,
+      "longitude": 26.7967849,
+      "type": "state",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "SS-EW",
+      "name": "Western Equatoria",
+      "stateCode": "EW",
+      "latitude": 5.3471799,
+      "longitude": 28.299435,
+      "type": "state",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "SS-LK",
+      "name": "Lakes",
+      "stateCode": "LK",
+      "latitude": 37.1628255,
+      "longitude": -95.6911623,
+      "type": "state",
+      "translations": [],
+      "cities": [
+        {
+          "id": 104834,
+          "name": "Yirol",
+          "latitude": 6.5525,
+          "longitude": 30.49806,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "SS-BW",
+      "name": "Western Bahr el Ghazal",
+      "stateCode": "BW",
+      "latitude": 8.6452399,
+      "longitude": 25.2837585,
+      "type": "state",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "SS-EC",
+      "name": "Central Equatoria",
+      "stateCode": "EC",
+      "latitude": 4.6144063,
+      "longitude": 31.2626366,
+      "type": "state",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "SS-EE",
+      "name": "Eastern Equatoria",
+      "stateCode": "EE",
+      "latitude": 5.0692995,
+      "longitude": 33.438353,
+      "type": "state",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "SS-JG",
+      "name": "Jonglei State",
+      "stateCode": "JG",
+      "latitude": 7.1819619,
+      "longitude": 32.3560952,
+      "type": "state",
+      "translations": [],
+      "cities": []
+    }
+  ]
+}

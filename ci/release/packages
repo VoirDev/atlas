@@ -1,0 +1,17 @@
+# Maven artifacts a release publishes under dev.voir.atlas, one artifactId per line. Each Kotlin
+# Multiplatform module also publishes one artifact per target (atlas-core-jvm, atlas-core-js, ...),
+# which its root artifact's Gradle module metadata points at. ci/verify checks this list against
+# the staged publications; ci/release/publish-packages reads it.
+atlas-assets
+atlas-central-banks
+atlas-cities
+atlas-core
+atlas-countries
+atlas-cryptos
+atlas-currencies
+atlas-languages
+atlas-media
+atlas-regions
+atlas-spring-boot-starter
+atlas-states
+atlas-timezones

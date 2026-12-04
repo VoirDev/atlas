@@ -1,0 +1,14 @@
+.DS_Store
+.gradle/
+.idea/
+.kotlin/
+**/build/
+local.properties
+node_modules/
+
+# Kotlin/Native tooling
+.konan/
+
+# Xcode
+*.xcworkspace/
+DerivedData/

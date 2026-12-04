@@ -1,0 +1,142 @@
+{
+  "id": "MH",
+  "name": "Marshall Islands",
+  "aliases": [
+    "Republic of the Marshall Islands"
+  ],
+  "nativeName": "M̧ajeļ",
+  "iso3": "MHL",
+  "numericCode": "584",
+  "phoneCode": "692",
+  "tld": ".mh",
+  "latitude": 9,
+  "longitude": 168,
+  "flagId": "mh",
+  "regionId": "oceania",
+  "subregionId": "micronesia",
+  "currencyIds": [
+    "USD"
+  ],
+  "timezoneIds": [
+    "Pacific/Kwajalein",
+    "Pacific/Majuro"
+  ],
+  "officialLanguageIds": [
+    "en",
+    "mh"
+  ],
+  "otherLanguageIds": [],
+  "translations": [
+    {
+      "locale": "ko",
+      "name": "마셜 제도"
+    },
+    {
+      "locale": "pt-BR",
+      "name": "Ilhas Marshall"
+    },
+    {
+      "locale": "pt",
+      "name": "Ilhas Marshall"
+    },
+    {
+      "locale": "nl",
+      "name": "Marshalleilanden",
+      "aliases": [
+        "Republiek der Marshalleilanden"
+      ]
+    },
+    {
+      "locale": "hr",
+      "name": "Maršalovi Otoci"
+    },
+    {
+      "locale": "fa",
+      "name": "جزایر مارشال"
+    },
+    {
+      "locale": "de",
+      "name": "Marshallinseln",
+      "aliases": [
+        "Marshall-Inseln"
+      ]
+    },
+    {
+      "locale": "es",
+      "name": "Islas Marshall",
+      "aliases": [
+        "República de las Islas Marshall"
+      ]
+    },
+    {
+      "locale": "fr",
+      "name": "Îles Marshall",
+      "aliases": [
+        "Marshall"
+      ]
+    },
+    {
+      "locale": "ja",
+      "name": "マーシャル諸島",
+      "aliases": [
+        "マーシャル諸島共和国"
+      ]
+    },
+    {
+      "locale": "it",
+      "name": "Isole Marshall"
+    },
+    {
+      "locale": "zh-CN",
+      "name": "马绍尔群岛"
+    },
+    {
+      "locale": "tr",
+      "name": "Marshall Adaları",
+      "aliases": [
+        "Marşal Adaları"
+      ]
+    },
+    {
+      "locale": "ru",
+      "name": "Маршалловы острова",
+      "aliases": [
+        "Маршалловы о-ва",
+        "Республика Маршалловы Острова"
+      ]
+    },
+    {
+      "locale": "uk",
+      "name": "Маршаллові острови"
+    },
+    {
+      "locale": "pl",
+      "name": "Wyspy Marshalla",
+      "aliases": [
+        "Republika Wysp Marshalla"
+      ]
+    }
+  ],
+  "states": [
+    {
+      "id": "MH-T",
+      "name": "Ratak",
+      "stateCode": "T",
+      "latitude": 10.2763276,
+      "longitude": 170.5500937,
+      "type": "chain",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "MH-L",
+      "name": "Ralik",
+      "stateCode": "L",
+      "latitude": 8.136146,
+      "longitude": 164.8867956,
+      "type": "chain",
+      "translations": [],
+      "cities": []
+    }
+  ]
+}

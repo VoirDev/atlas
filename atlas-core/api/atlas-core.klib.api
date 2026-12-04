@@ -1,0 +1,268 @@
+// Klib ABI Dump
+// Targets: [iosArm64, iosSimulatorArm64, js, wasmJs]
+// Rendering settings:
+// - Signature version: 2
+// - Show manifest properties: true
+// - Show declarations: true
+
+// Library unique name: <dev.voir.atlas:atlas-core>
+open annotation class dev.voir.atlas/AtlasInternalApi : kotlin/Annotation { // dev.voir.atlas/AtlasInternalApi|null[0]
+    constructor <init>() // dev.voir.atlas/AtlasInternalApi.<init>|<init>(){}[0]
+}
+
+abstract interface <#A: out kotlin/Any> dev.voir.atlas/Dataset { // dev.voir.atlas/Dataset|null[0]
+    abstract val name // dev.voir.atlas/Dataset.name|{}name[0]
+        abstract fun <get-name>(): kotlin/String // dev.voir.atlas/Dataset.name.<get-name>|<get-name>(){}[0]
+}
+
+abstract interface <#A: out kotlin/Any> dev.voir.atlas/DatasetInstallation { // dev.voir.atlas/DatasetInstallation|null[0]
+    abstract val dataset // dev.voir.atlas/DatasetInstallation.dataset|{}dataset[0]
+        abstract fun <get-dataset>(): dev.voir.atlas/Dataset<#A> // dev.voir.atlas/DatasetInstallation.dataset.<get-dataset>|<get-dataset>(){}[0]
+
+    abstract fun load(dev.voir.atlas/DatasetContext): #A // dev.voir.atlas/DatasetInstallation.load|load(dev.voir.atlas.DatasetContext){}[0]
+}
+
+final class <#A: kotlin/Any> dev.voir.atlas.index/LocalizedIndex { // dev.voir.atlas.index/LocalizedIndex|null[0]
+    constructor <init>(kotlin.collections/List<#A>, dev.voir.atlas/TranslationLocales, kotlin/Function2<#A, kotlin/String?, kotlin/String>, kotlin/Function1<#A, kotlin/String>) // dev.voir.atlas.index/LocalizedIndex.<init>|<init>(kotlin.collections.List<1:0>;dev.voir.atlas.TranslationLocales;kotlin.Function2<1:0,kotlin.String?,kotlin.String>;kotlin.Function1<1:0,kotlin.String>){}[0]
+
+    final fun sortSubset(kotlin.collections/List<#A>, kotlin/String?): kotlin.collections/List<#A> // dev.voir.atlas.index/LocalizedIndex.sortSubset|sortSubset(kotlin.collections.List<1:0>;kotlin.String?){}[0]
+    final fun sorted(kotlin/String?): kotlin.collections/List<#A> // dev.voir.atlas.index/LocalizedIndex.sorted|sorted(kotlin.String?){}[0]
+}
+
+final class <#A: kotlin/Any?> dev.voir.atlas.index/IdIndex { // dev.voir.atlas.index/IdIndex|null[0]
+    final fun get(kotlin/String): #A? // dev.voir.atlas.index/IdIndex.get|get(kotlin.String){}[0]
+
+    final object Companion { // dev.voir.atlas.index/IdIndex.Companion|null[0]
+        final fun <#A2: kotlin/Any?> grouped(kotlin.collections/Iterable<#A2>, kotlin/Function1<#A2, kotlin/String>): dev.voir.atlas.index/IdIndex<kotlin.collections/List<#A2>> // dev.voir.atlas.index/IdIndex.Companion.grouped|grouped(kotlin.collections.Iterable<0:0>;kotlin.Function1<0:0,kotlin.String>){0§<kotlin.Any?>}[0]
+        final fun <#A2: kotlin/Any?> groupedByEach(kotlin.collections/Iterable<#A2>, kotlin/Function1<#A2, kotlin.collections/Iterable<kotlin/String>>): dev.voir.atlas.index/IdIndex<kotlin.collections/List<#A2>> // dev.voir.atlas.index/IdIndex.Companion.groupedByEach|groupedByEach(kotlin.collections.Iterable<0:0>;kotlin.Function1<0:0,kotlin.collections.Iterable<kotlin.String>>){0§<kotlin.Any?>}[0]
+        final fun <#A2: kotlin/Any?> of(kotlin.collections/Iterable<#A2>, kotlin/Function1<#A2, kotlin/String>): dev.voir.atlas.index/IdIndex<#A2> // dev.voir.atlas.index/IdIndex.Companion.of|of(kotlin.collections.Iterable<0:0>;kotlin.Function1<0:0,kotlin.String>){0§<kotlin.Any?>}[0]
+    }
+}
+
+final class dev.voir.atlas.index/SearchQuery { // dev.voir.atlas.index/SearchQuery|null[0]
+    final val raw // dev.voir.atlas.index/SearchQuery.raw|{}raw[0]
+        final fun <get-raw>(): kotlin/String // dev.voir.atlas.index/SearchQuery.raw.<get-raw>|<get-raw>(){}[0]
+
+    final fun score(kotlin/String?, kotlin/Int): kotlin/Int // dev.voir.atlas.index/SearchQuery.score|score(kotlin.String?;kotlin.Int){}[0]
+
+    final object Companion { // dev.voir.atlas.index/SearchQuery.Companion|null[0]
+        final fun of(kotlin/String): dev.voir.atlas.index/SearchQuery? // dev.voir.atlas.index/SearchQuery.Companion.of|of(kotlin.String){}[0]
+    }
+}
+
+final class dev.voir.atlas/Atlas { // dev.voir.atlas/Atlas|null[0]
+    final val dataVersion // dev.voir.atlas/Atlas.dataVersion|{}dataVersion[0]
+        final fun <get-dataVersion>(): dev.voir.atlas/DataVersion // dev.voir.atlas/Atlas.dataVersion.<get-dataVersion>|<get-dataVersion>(){}[0]
+    final val locales // dev.voir.atlas/Atlas.locales|{}locales[0]
+        final fun <get-locales>(): dev.voir.atlas/TranslationLocales // dev.voir.atlas/Atlas.locales.<get-locales>|<get-locales>(){}[0]
+
+    final fun <#A1: kotlin/Any> get(dev.voir.atlas/Dataset<#A1>): #A1 // dev.voir.atlas/Atlas.get|get(dev.voir.atlas.Dataset<0:0>){0§<kotlin.Any>}[0]
+    final fun isInstalled(dev.voir.atlas/Dataset<*>): kotlin/Boolean // dev.voir.atlas/Atlas.isInstalled|isInstalled(dev.voir.atlas.Dataset<*>){}[0]
+}
+
+final class dev.voir.atlas/AtlasBuilder { // dev.voir.atlas/AtlasBuilder|null[0]
+    final fun assetBaseUrl(kotlin/String) // dev.voir.atlas/AtlasBuilder.assetBaseUrl|assetBaseUrl(kotlin.String){}[0]
+    final fun install(dev.voir.atlas/DatasetInstallation<*>) // dev.voir.atlas/AtlasBuilder.install|install(dev.voir.atlas.DatasetInstallation<*>){}[0]
+    final fun locales(kotlin/Array<out kotlin/String>...) // dev.voir.atlas/AtlasBuilder.locales|locales(kotlin.Array<out|kotlin.String>...){}[0]
+}
+
+final class dev.voir.atlas/Coordinates { // dev.voir.atlas/Coordinates|null[0]
+    constructor <init>(kotlin/Double, kotlin/Double) // dev.voir.atlas/Coordinates.<init>|<init>(kotlin.Double;kotlin.Double){}[0]
+
+    final val latitude // dev.voir.atlas/Coordinates.latitude|{}latitude[0]
+        final fun <get-latitude>(): kotlin/Double // dev.voir.atlas/Coordinates.latitude.<get-latitude>|<get-latitude>(){}[0]
+    final val longitude // dev.voir.atlas/Coordinates.longitude|{}longitude[0]
+        final fun <get-longitude>(): kotlin/Double // dev.voir.atlas/Coordinates.longitude.<get-longitude>|<get-longitude>(){}[0]
+
+    final fun component1(): kotlin/Double // dev.voir.atlas/Coordinates.component1|component1(){}[0]
+    final fun component2(): kotlin/Double // dev.voir.atlas/Coordinates.component2|component2(){}[0]
+    final fun copy(kotlin/Double = ..., kotlin/Double = ...): dev.voir.atlas/Coordinates // dev.voir.atlas/Coordinates.copy|copy(kotlin.Double;kotlin.Double){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // dev.voir.atlas/Coordinates.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // dev.voir.atlas/Coordinates.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // dev.voir.atlas/Coordinates.toString|toString(){}[0]
+}
+
+final class dev.voir.atlas/CountrySelection { // dev.voir.atlas/CountrySelection|null[0]
+    final fun resolve(kotlin.collections/List<kotlin/String>): kotlin.collections/List<kotlin/String> // dev.voir.atlas/CountrySelection.resolve|resolve(kotlin.collections.List<kotlin.String>){}[0]
+
+    final object Companion { // dev.voir.atlas/CountrySelection.Companion|null[0]
+        final val ALL // dev.voir.atlas/CountrySelection.Companion.ALL|{}ALL[0]
+            final fun <get-ALL>(): dev.voir.atlas/CountrySelection // dev.voir.atlas/CountrySelection.Companion.ALL.<get-ALL>|<get-ALL>(){}[0]
+
+        final fun of(kotlin.collections/Iterable<kotlin/String>): dev.voir.atlas/CountrySelection // dev.voir.atlas/CountrySelection.Companion.of|of(kotlin.collections.Iterable<kotlin.String>){}[0]
+    }
+}
+
+final class dev.voir.atlas/DataVersion { // dev.voir.atlas/DataVersion|null[0]
+    final val date // dev.voir.atlas/DataVersion.date|{}date[0]
+        final fun <get-date>(): kotlin.time/Instant // dev.voir.atlas/DataVersion.date.<get-date>|<get-date>(){}[0]
+    final val number // dev.voir.atlas/DataVersion.number|{}number[0]
+        final fun <get-number>(): kotlin/Int // dev.voir.atlas/DataVersion.number.<get-number>|<get-number>(){}[0]
+
+    final fun toString(): kotlin/String // dev.voir.atlas/DataVersion.toString|toString(){}[0]
+}
+
+final class dev.voir.atlas/DatasetContext { // dev.voir.atlas/DatasetContext|null[0]
+    final val assetBaseUrl // dev.voir.atlas/DatasetContext.assetBaseUrl|{}assetBaseUrl[0]
+        final fun <get-assetBaseUrl>(): kotlin/String // dev.voir.atlas/DatasetContext.assetBaseUrl.<get-assetBaseUrl>|<get-assetBaseUrl>(){}[0]
+    final val locales // dev.voir.atlas/DatasetContext.locales|{}locales[0]
+        final fun <get-locales>(): dev.voir.atlas/TranslationLocales // dev.voir.atlas/DatasetContext.locales.<get-locales>|<get-locales>(){}[0]
+
+    final fun localizedName(kotlin/String, kotlin.collections/List<kotlin/Pair<kotlin/String, kotlin/String>>, kotlin.collections/List<kotlin/String> = ..., kotlin.collections/List<kotlin/Pair<kotlin/String, kotlin.collections/List<kotlin/String>>> = ...): dev.voir.atlas/LocalizedName // dev.voir.atlas/DatasetContext.localizedName|localizedName(kotlin.String;kotlin.collections.List<kotlin.Pair<kotlin.String,kotlin.String>>;kotlin.collections.List<kotlin.String>;kotlin.collections.List<kotlin.Pair<kotlin.String,kotlin.collections.List<kotlin.String>>>){}[0]
+}
+
+final class dev.voir.atlas/DatasetNotInstalledException : kotlin/IllegalStateException { // dev.voir.atlas/DatasetNotInstalledException|null[0]
+    constructor <init>(kotlin/String) // dev.voir.atlas/DatasetNotInstalledException.<init>|<init>(kotlin.String){}[0]
+
+    final val datasetName // dev.voir.atlas/DatasetNotInstalledException.datasetName|{}datasetName[0]
+        final fun <get-datasetName>(): kotlin/String // dev.voir.atlas/DatasetNotInstalledException.datasetName.<get-datasetName>|<get-datasetName>(){}[0]
+}
+
+final class dev.voir.atlas/LocalizedName { // dev.voir.atlas/LocalizedName|null[0]
+    final val base // dev.voir.atlas/LocalizedName.base|{}base[0]
+        final fun <get-base>(): kotlin/String // dev.voir.atlas/LocalizedName.base.<get-base>|<get-base>(){}[0]
+
+    final fun aliases(kotlin/String?): kotlin.collections/List<kotlin/String> // dev.voir.atlas/LocalizedName.aliases|aliases(kotlin.String?){}[0]
+    final fun get(kotlin/String?): kotlin/String // dev.voir.atlas/LocalizedName.get|get(kotlin.String?){}[0]
+    final fun matches(dev.voir.atlas.index/SearchQuery): kotlin/Boolean // dev.voir.atlas/LocalizedName.matches|matches(dev.voir.atlas.index.SearchQuery){}[0]
+    final fun score(dev.voir.atlas.index/SearchQuery, kotlin/Int): kotlin/Int // dev.voir.atlas/LocalizedName.score|score(dev.voir.atlas.index.SearchQuery;kotlin.Int){}[0]
+    final fun scoreAliases(dev.voir.atlas.index/SearchQuery, kotlin/Int): kotlin/Int // dev.voir.atlas/LocalizedName.scoreAliases|scoreAliases(dev.voir.atlas.index.SearchQuery;kotlin.Int){}[0]
+}
+
+final class dev.voir.atlas/TranslationLocale { // dev.voir.atlas/TranslationLocale|null[0]
+    final val id // dev.voir.atlas/TranslationLocale.id|{}id[0]
+        final fun <get-id>(): kotlin/String // dev.voir.atlas/TranslationLocale.id.<get-id>|<get-id>(){}[0]
+    final val languageCode // dev.voir.atlas/TranslationLocale.languageCode|{}languageCode[0]
+        final fun <get-languageCode>(): dev.voir.atlas/LanguageCode // dev.voir.atlas/TranslationLocale.languageCode.<get-languageCode>|<get-languageCode>(){}[0]
+    final val name // dev.voir.atlas/TranslationLocale.name|{}name[0]
+        final fun <get-name>(): dev.voir.atlas/LocalizedName // dev.voir.atlas/TranslationLocale.name.<get-name>|<get-name>(){}[0]
+    final val nativeName // dev.voir.atlas/TranslationLocale.nativeName|{}nativeName[0]
+        final fun <get-nativeName>(): kotlin/String // dev.voir.atlas/TranslationLocale.nativeName.<get-nativeName>|<get-nativeName>(){}[0]
+
+    final fun toString(): kotlin/String // dev.voir.atlas/TranslationLocale.toString|toString(){}[0]
+}
+
+final class dev.voir.atlas/TranslationLocales { // dev.voir.atlas/TranslationLocales|null[0]
+    final val all // dev.voir.atlas/TranslationLocales.all|{}all[0]
+        final fun <get-all>(): kotlin.collections/List<dev.voir.atlas/TranslationLocale> // dev.voir.atlas/TranslationLocales.all.<get-all>|<get-all>(){}[0]
+    final val available // dev.voir.atlas/TranslationLocales.available|{}available[0]
+        final fun <get-available>(): kotlin.collections/List<kotlin/String> // dev.voir.atlas/TranslationLocales.available.<get-available>|<get-available>(){}[0]
+
+    final fun fromAcceptLanguage(kotlin/String?): kotlin/String? // dev.voir.atlas/TranslationLocales.fromAcceptLanguage|fromAcceptLanguage(kotlin.String?){}[0]
+    final fun resolve(kotlin/String?): kotlin/String? // dev.voir.atlas/TranslationLocales.resolve|resolve(kotlin.String?){}[0]
+
+    final object Companion { // dev.voir.atlas/TranslationLocales.Companion|null[0]
+        final val SUPPORTED // dev.voir.atlas/TranslationLocales.Companion.SUPPORTED|{}SUPPORTED[0]
+            final fun <get-SUPPORTED>(): kotlin.collections/List<kotlin/String> // dev.voir.atlas/TranslationLocales.Companion.SUPPORTED.<get-SUPPORTED>|<get-SUPPORTED>(){}[0]
+    }
+}
+
+final value class dev.voir.atlas/CountryCode { // dev.voir.atlas/CountryCode|null[0]
+    constructor <init>(kotlin/String) // dev.voir.atlas/CountryCode.<init>|<init>(kotlin.String){}[0]
+
+    final val value // dev.voir.atlas/CountryCode.value|{}value[0]
+        final fun <get-value>(): kotlin/String // dev.voir.atlas/CountryCode.value.<get-value>|<get-value>(){}[0]
+
+    final fun equals(kotlin/Any?): kotlin/Boolean // dev.voir.atlas/CountryCode.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // dev.voir.atlas/CountryCode.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // dev.voir.atlas/CountryCode.toString|toString(){}[0]
+}
+
+final value class dev.voir.atlas/CurrencyCode { // dev.voir.atlas/CurrencyCode|null[0]
+    constructor <init>(kotlin/String) // dev.voir.atlas/CurrencyCode.<init>|<init>(kotlin.String){}[0]
+
+    final val value // dev.voir.atlas/CurrencyCode.value|{}value[0]
+        final fun <get-value>(): kotlin/String // dev.voir.atlas/CurrencyCode.value.<get-value>|<get-value>(){}[0]
+
+    final fun equals(kotlin/Any?): kotlin/Boolean // dev.voir.atlas/CurrencyCode.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // dev.voir.atlas/CurrencyCode.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // dev.voir.atlas/CurrencyCode.toString|toString(){}[0]
+}
+
+final value class dev.voir.atlas/FlagId { // dev.voir.atlas/FlagId|null[0]
+    constructor <init>(kotlin/String) // dev.voir.atlas/FlagId.<init>|<init>(kotlin.String){}[0]
+
+    final val value // dev.voir.atlas/FlagId.value|{}value[0]
+        final fun <get-value>(): kotlin/String // dev.voir.atlas/FlagId.value.<get-value>|<get-value>(){}[0]
+
+    final fun equals(kotlin/Any?): kotlin/Boolean // dev.voir.atlas/FlagId.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // dev.voir.atlas/FlagId.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // dev.voir.atlas/FlagId.toString|toString(){}[0]
+}
+
+final value class dev.voir.atlas/LanguageCode { // dev.voir.atlas/LanguageCode|null[0]
+    constructor <init>(kotlin/String) // dev.voir.atlas/LanguageCode.<init>|<init>(kotlin.String){}[0]
+
+    final val value // dev.voir.atlas/LanguageCode.value|{}value[0]
+        final fun <get-value>(): kotlin/String // dev.voir.atlas/LanguageCode.value.<get-value>|<get-value>(){}[0]
+
+    final fun equals(kotlin/Any?): kotlin/Boolean // dev.voir.atlas/LanguageCode.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // dev.voir.atlas/LanguageCode.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // dev.voir.atlas/LanguageCode.toString|toString(){}[0]
+}
+
+final value class dev.voir.atlas/MediaAssetId { // dev.voir.atlas/MediaAssetId|null[0]
+    constructor <init>(kotlin/String) // dev.voir.atlas/MediaAssetId.<init>|<init>(kotlin.String){}[0]
+
+    final val value // dev.voir.atlas/MediaAssetId.value|{}value[0]
+        final fun <get-value>(): kotlin/String // dev.voir.atlas/MediaAssetId.value.<get-value>|<get-value>(){}[0]
+
+    final fun equals(kotlin/Any?): kotlin/Boolean // dev.voir.atlas/MediaAssetId.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // dev.voir.atlas/MediaAssetId.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // dev.voir.atlas/MediaAssetId.toString|toString(){}[0]
+}
+
+final value class dev.voir.atlas/RegionId { // dev.voir.atlas/RegionId|null[0]
+    constructor <init>(kotlin/String) // dev.voir.atlas/RegionId.<init>|<init>(kotlin.String){}[0]
+
+    final val value // dev.voir.atlas/RegionId.value|{}value[0]
+        final fun <get-value>(): kotlin/String // dev.voir.atlas/RegionId.value.<get-value>|<get-value>(){}[0]
+
+    final fun equals(kotlin/Any?): kotlin/Boolean // dev.voir.atlas/RegionId.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // dev.voir.atlas/RegionId.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // dev.voir.atlas/RegionId.toString|toString(){}[0]
+}
+
+final value class dev.voir.atlas/StateId { // dev.voir.atlas/StateId|null[0]
+    constructor <init>(kotlin/String) // dev.voir.atlas/StateId.<init>|<init>(kotlin.String){}[0]
+
+    final val value // dev.voir.atlas/StateId.value|{}value[0]
+        final fun <get-value>(): kotlin/String // dev.voir.atlas/StateId.value.<get-value>|<get-value>(){}[0]
+
+    final fun equals(kotlin/Any?): kotlin/Boolean // dev.voir.atlas/StateId.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // dev.voir.atlas/StateId.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // dev.voir.atlas/StateId.toString|toString(){}[0]
+}
+
+final value class dev.voir.atlas/SubregionId { // dev.voir.atlas/SubregionId|null[0]
+    constructor <init>(kotlin/String) // dev.voir.atlas/SubregionId.<init>|<init>(kotlin.String){}[0]
+
+    final val value // dev.voir.atlas/SubregionId.value|{}value[0]
+        final fun <get-value>(): kotlin/String // dev.voir.atlas/SubregionId.value.<get-value>|<get-value>(){}[0]
+
+    final fun equals(kotlin/Any?): kotlin/Boolean // dev.voir.atlas/SubregionId.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // dev.voir.atlas/SubregionId.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // dev.voir.atlas/SubregionId.toString|toString(){}[0]
+}
+
+final value class dev.voir.atlas/TimezoneId { // dev.voir.atlas/TimezoneId|null[0]
+    constructor <init>(kotlin/String) // dev.voir.atlas/TimezoneId.<init>|<init>(kotlin.String){}[0]
+
+    final val value // dev.voir.atlas/TimezoneId.value|{}value[0]
+        final fun <get-value>(): kotlin/String // dev.voir.atlas/TimezoneId.value.<get-value>|<get-value>(){}[0]
+
+    final fun equals(kotlin/Any?): kotlin/Boolean // dev.voir.atlas/TimezoneId.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // dev.voir.atlas/TimezoneId.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // dev.voir.atlas/TimezoneId.toString|toString(){}[0]
+}
+
+final object dev.voir.atlas.index/EncodedData { // dev.voir.atlas.index/EncodedData|null[0]
+    final fun decode(kotlin/Array<kotlin/String>): kotlin/ByteArray // dev.voir.atlas.index/EncodedData.decode|decode(kotlin.Array<kotlin.String>){}[0]
+}
+
+final object dev.voir.atlas.index/Ranking { // dev.voir.atlas.index/Ranking|null[0]
+    final fun <#A1: kotlin/Any?> rank(kotlin.collections/List<#A1>, dev.voir.atlas.index/SearchQuery, kotlin/Function2<#A1, dev.voir.atlas.index/SearchQuery, kotlin/Int>, kotlin/Function1<#A1, kotlin/Comparable<*>>): kotlin.collections/List<#A1> // dev.voir.atlas.index/Ranking.rank|rank(kotlin.collections.List<0:0>;dev.voir.atlas.index.SearchQuery;kotlin.Function2<0:0,dev.voir.atlas.index.SearchQuery,kotlin.Int>;kotlin.Function1<0:0,kotlin.Comparable<*>>){0§<kotlin.Any?>}[0]
+    final fun <#A1: kotlin/Any?> search(kotlin.collections/List<#A1>, kotlin/String, kotlin/Int?, kotlin/Function2<#A1, dev.voir.atlas.index/SearchQuery, kotlin/Int>, kotlin/Function1<#A1, kotlin/Comparable<*>>): kotlin.collections/List<#A1> // dev.voir.atlas.index/Ranking.search|search(kotlin.collections.List<0:0>;kotlin.String;kotlin.Int?;kotlin.Function2<0:0,dev.voir.atlas.index.SearchQuery,kotlin.Int>;kotlin.Function1<0:0,kotlin.Comparable<*>>){0§<kotlin.Any?>}[0]
+}
+
+final fun dev.voir.atlas/Atlas(kotlin/Function1<dev.voir.atlas/AtlasBuilder, kotlin/Unit>): dev.voir.atlas/Atlas // dev.voir.atlas/Atlas|Atlas(kotlin.Function1<dev.voir.atlas.AtlasBuilder,kotlin.Unit>){}[0]

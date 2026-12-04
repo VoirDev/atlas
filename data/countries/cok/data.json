@@ -1,0 +1,106 @@
+{
+  "id": "CK",
+  "name": "Cook Islands",
+  "aliases": [],
+  "nativeName": "Cook Islands",
+  "iso3": "COK",
+  "numericCode": "184",
+  "phoneCode": "682",
+  "tld": ".ck",
+  "latitude": -21.23333333,
+  "longitude": -159.76666666,
+  "flagId": "ck",
+  "regionId": "oceania",
+  "subregionId": "polynesia",
+  "currencyIds": [
+    "NZD"
+  ],
+  "timezoneIds": [
+    "Pacific/Rarotonga"
+  ],
+  "officialLanguageIds": [
+    "en"
+  ],
+  "otherLanguageIds": [],
+  "translations": [
+    {
+      "locale": "ko",
+      "name": "쿡 제도",
+      "aliases": [
+        "쿡제도",
+        "쿡아일랜드"
+      ]
+    },
+    {
+      "locale": "pt-BR",
+      "name": "Ilhas Cook"
+    },
+    {
+      "locale": "pt",
+      "name": "Ilhas Cook"
+    },
+    {
+      "locale": "nl",
+      "name": "Cookeilanden"
+    },
+    {
+      "locale": "hr",
+      "name": "Cookovo Otočje",
+      "aliases": [
+        "Cookovi Otoci"
+      ]
+    },
+    {
+      "locale": "fa",
+      "name": "جزایر کوک"
+    },
+    {
+      "locale": "de",
+      "name": "Cookinseln"
+    },
+    {
+      "locale": "es",
+      "name": "Islas Cook"
+    },
+    {
+      "locale": "fr",
+      "name": "Îles Cook",
+      "aliases": [
+        "Cook",
+        "Archipel Cook"
+      ]
+    },
+    {
+      "locale": "ja",
+      "name": "クック諸島"
+    },
+    {
+      "locale": "it",
+      "name": "Isole Cook"
+    },
+    {
+      "locale": "zh-CN",
+      "name": "库克群岛"
+    },
+    {
+      "locale": "tr",
+      "name": "Cook Adaları"
+    },
+    {
+      "locale": "ru",
+      "name": "Острова Кука",
+      "aliases": [
+        "о-ва Кука"
+      ]
+    },
+    {
+      "locale": "uk",
+      "name": "Острови Кука"
+    },
+    {
+      "locale": "pl",
+      "name": "Wyspy Cooka"
+    }
+  ],
+  "states": []
+}

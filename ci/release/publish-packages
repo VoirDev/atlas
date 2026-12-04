@@ -1,0 +1,43 @@
+#!/usr/bin/env bash
+# Publishes every Maven artifact of the release to GitHub Packages. GitHub Packages never replaces
+# a version, so this skips the upload when every artifact of ci/release/packages already exists at
+# this version, and fails when only some do.
+#
+# Environment:
+#   GITHUB_ACTOR       User the upload authenticates as.
+#   GITHUB_TOKEN       Token with packages: write for this repository.
+#   GITHUB_REPOSITORY  owner/name of this repository.
+set -euo pipefail
+cd "$(dirname "$0")/../.."
+source ci/release/common.sh
+
+: "${GITHUB_ACTOR:?GITHUB_ACTOR is required.}"
+: "${GITHUB_TOKEN:?GITHUB_TOKEN is required.}"
+: "${GITHUB_REPOSITORY:?GITHUB_REPOSITORY is required.}"
+
+version="$(read_version)"
+registry="https://maven.pkg.github.com/$GITHUB_REPOSITORY/dev/voir/atlas"
+
+echo "==> Published artifacts of $version"
+present=()
+missing=()
+while read -r artifact; do
+  status="$(curl --silent --output /dev/null --write-out '%{http_code}' \
+    --user "$GITHUB_ACTOR:$GITHUB_TOKEN" "$registry/$artifact/$version/$artifact-$version.pom")"
+  case "$status" in
+    200) present+=("$artifact") ;;
+    404) missing+=("$artifact") ;;
+    *) fail "GitHub Packages answered $status for $artifact $version." ;;
+  esac
+done < <(read_packages)
+
+if [ "${#missing[@]}" -eq 0 ]; then
+  echo "Every artifact of $version is already published."
+  exit 0
+fi
+if [ "${#present[@]}" -gt 0 ]; then
+  fail "Only some artifacts of $version are published (${present[*]}); see docs/releasing.md."
+fi
+
+echo "==> Publish"
+./gradlew publishAllPublicationsToGitHubPackagesRepository --no-daemon

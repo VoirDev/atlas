@@ -1,0 +1,340 @@
+{
+  "id": "GY",
+  "name": "Guyana",
+  "aliases": [
+    "Co-operative Republic of Guyana",
+    "Republic of Guyana"
+  ],
+  "nativeName": "Guyana",
+  "iso3": "GUY",
+  "numericCode": "328",
+  "phoneCode": "592",
+  "tld": ".gy",
+  "latitude": 5,
+  "longitude": -59,
+  "flagId": "gy",
+  "regionId": "americas",
+  "subregionId": "south-america",
+  "currencyIds": [
+    "GYD"
+  ],
+  "timezoneIds": [
+    "America/Guyana"
+  ],
+  "officialLanguageIds": [
+    "en"
+  ],
+  "otherLanguageIds": [],
+  "translations": [
+    {
+      "locale": "ko",
+      "name": "가이아나"
+    },
+    {
+      "locale": "pt-BR",
+      "name": "Guiana",
+      "aliases": [
+        "República Cooperativa da Guiana"
+      ]
+    },
+    {
+      "locale": "pt",
+      "name": "Guiana",
+      "aliases": [
+        "República Cooperativa da Guiana",
+        "República da Guiana"
+      ]
+    },
+    {
+      "locale": "nl",
+      "name": "Guyana",
+      "aliases": [
+        "Coöperatieve Republiek Guyana"
+      ]
+    },
+    {
+      "locale": "hr",
+      "name": "Gvajana"
+    },
+    {
+      "locale": "fa",
+      "name": "گویان"
+    },
+    {
+      "locale": "de",
+      "name": "Guyana",
+      "aliases": [
+        "Kooperative Republik Guyana"
+      ]
+    },
+    {
+      "locale": "es",
+      "name": "Guyana",
+      "aliases": [
+        "República Cooperativa de Guyana"
+      ]
+    },
+    {
+      "locale": "fr",
+      "name": "Guyana",
+      "aliases": [
+        "République coopérative du Guyana"
+      ]
+    },
+    {
+      "locale": "ja",
+      "name": "ガイアナ",
+      "aliases": [
+        "ガイアナ共和国",
+        "ガイアナ協同共和国"
+      ]
+    },
+    {
+      "locale": "it",
+      "name": "Guyana",
+      "aliases": [
+        "Repubblica Cooperativa di Guyana"
+      ]
+    },
+    {
+      "locale": "zh-CN",
+      "name": "圭亚那",
+      "aliases": [
+        "圭亚那合作共和国"
+      ]
+    },
+    {
+      "locale": "tr",
+      "name": "Guyana"
+    },
+    {
+      "locale": "ru",
+      "name": "Гайана",
+      "aliases": [
+        "Кооперативная Республика Гайана"
+      ]
+    },
+    {
+      "locale": "uk",
+      "name": "Гаяна",
+      "aliases": [
+        "Гайана",
+        "Кооперативна Республіка Гайана"
+      ]
+    },
+    {
+      "locale": "pl",
+      "name": "Gujana"
+    }
+  ],
+  "states": [
+    {
+      "id": "GY-CU",
+      "name": "Cuyuni-Mazaruni",
+      "stateCode": "CU",
+      "latitude": 6.4642141,
+      "longitude": -60.2110752,
+      "type": "region",
+      "translations": [],
+      "cities": [
+        {
+          "id": 53822,
+          "name": "Bartica",
+          "latitude": 6.40799,
+          "longitude": -58.62192,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "GY-PT",
+      "name": "Potaro-Siparuni",
+      "stateCode": "PT",
+      "latitude": 4.7855853,
+      "longitude": -59.2879977,
+      "type": "region",
+      "translations": [],
+      "cities": [
+        {
+          "id": 53829,
+          "name": "Mahdia",
+          "latitude": 5.26667,
+          "longitude": -59.15,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "GY-MA",
+      "name": "Mahaica-Berbice",
+      "stateCode": "MA",
+      "latitude": 6.238496,
+      "longitude": -57.9162555,
+      "type": "region",
+      "translations": [],
+      "cities": [
+        {
+          "id": 53828,
+          "name": "Mahaicony Village",
+          "latitude": 6.57633,
+          "longitude": -57.80486,
+          "translations": []
+        },
+        {
+          "id": 53832,
+          "name": "Rosignol",
+          "latitude": 6.27095,
+          "longitude": -57.53697,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "GY-UD",
+      "name": "Upper Demerara-Berbice",
+      "stateCode": "UD",
+      "latitude": 5.3064879,
+      "longitude": -58.1892921,
+      "type": "region",
+      "translations": [],
+      "cities": [
+        {
+          "id": 53825,
+          "name": "Linden",
+          "latitude": 6.00809,
+          "longitude": -58.30714,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "GY-BA",
+      "name": "Barima-Waini",
+      "stateCode": "BA",
+      "latitude": 7.4882419,
+      "longitude": -59.6564494,
+      "type": "region",
+      "translations": [],
+      "cities": [
+        {
+          "id": 53826,
+          "name": "Mabaruma",
+          "latitude": 8.2,
+          "longitude": -59.78333,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "GY-PM",
+      "name": "Pomeroon-Supenaam",
+      "stateCode": "PM",
+      "latitude": 7.1294166,
+      "longitude": -58.9206295,
+      "type": "region",
+      "translations": [],
+      "cities": [
+        {
+          "id": 53821,
+          "name": "Anna Regina",
+          "latitude": 7.26439,
+          "longitude": -58.50769,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "GY-EB",
+      "name": "East Berbice-Corentyne",
+      "stateCode": "EB",
+      "latitude": 2.7477922,
+      "longitude": -57.4627259,
+      "type": "region",
+      "translations": [],
+      "cities": [
+        {
+          "id": 53830,
+          "name": "New Amsterdam",
+          "latitude": 6.24793,
+          "longitude": -57.5171,
+          "translations": []
+        },
+        {
+          "id": 53833,
+          "name": "Skeldon",
+          "latitude": 5.88333,
+          "longitude": -57.13333,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "GY-DE",
+      "name": "Demerara-Mahaica",
+      "stateCode": "DE",
+      "latitude": 6.546426,
+      "longitude": -58.0982046,
+      "type": "region",
+      "translations": [],
+      "cities": [
+        {
+          "id": 53823,
+          "name": "Georgetown",
+          "latitude": 6.80448,
+          "longitude": -58.15527,
+          "translations": []
+        },
+        {
+          "id": 53827,
+          "name": "Mahaica Village",
+          "latitude": 6.68405,
+          "longitude": -57.92181,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "GY-ES",
+      "name": "Essequibo Islands-West Demerara",
+      "stateCode": "ES",
+      "latitude": 6.5720132,
+      "longitude": -58.4629997,
+      "type": "region",
+      "translations": [],
+      "cities": [
+        {
+          "id": 53831,
+          "name": "Parika",
+          "latitude": 6.83712,
+          "longitude": -58.42941,
+          "translations": []
+        },
+        {
+          "id": 53834,
+          "name": "Vreed-en-Hoop",
+          "latitude": 6.80927,
+          "longitude": -58.19798,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "GY-UT",
+      "name": "Upper Takutu-Upper Essequibo",
+      "stateCode": "UT",
+      "latitude": 2.9239595,
+      "longitude": -58.7373634,
+      "type": "region",
+      "translations": [],
+      "cities": [
+        {
+          "id": 53824,
+          "name": "Lethem",
+          "latitude": 3.38333,
+          "longitude": -59.8,
+          "translations": []
+        }
+      ]
+    }
+  ]
+}

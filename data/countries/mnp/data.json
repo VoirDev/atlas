@@ -1,0 +1,119 @@
+{
+  "id": "MP",
+  "name": "Northern Mariana Islands",
+  "aliases": [
+    "Commonwealth of the Northern Mariana Islands",
+    "NMI",
+    "CNMI",
+    "Northern Marianas"
+  ],
+  "nativeName": "Northern Mariana Islands",
+  "iso3": "MNP",
+  "numericCode": "580",
+  "phoneCode": "1",
+  "tld": ".mp",
+  "latitude": 15.2,
+  "longitude": 145.75,
+  "flagId": "mp",
+  "regionId": "oceania",
+  "subregionId": "micronesia",
+  "currencyIds": [
+    "USD"
+  ],
+  "timezoneIds": [
+    "Pacific/Saipan"
+  ],
+  "officialLanguageIds": [
+    "en"
+  ],
+  "otherLanguageIds": [],
+  "translations": [
+    {
+      "locale": "ko",
+      "name": "북마리아나 제도",
+      "aliases": [
+        "북마리아나제도"
+      ]
+    },
+    {
+      "locale": "pt-BR",
+      "name": "Ilhas Marianas do Norte"
+    },
+    {
+      "locale": "pt",
+      "name": "Ilhas Marianas do Norte",
+      "aliases": [
+        "Marianas Setentrionais",
+        "Comunidade das Ilhas Marianas do Norte",
+        "Comunidade das Ilhas Marianas Setentrionais"
+      ]
+    },
+    {
+      "locale": "nl",
+      "name": "Noordelijke Marianeneilanden",
+      "aliases": [
+        "Noordelijke Marianen",
+        "Gemenebest der Noordelijke Marianen"
+      ]
+    },
+    {
+      "locale": "hr",
+      "name": "Sjevernomarijanski otoci"
+    },
+    {
+      "locale": "fa",
+      "name": "جزایر ماریانای شمالی"
+    },
+    {
+      "locale": "de",
+      "name": "Nördliche Marianen"
+    },
+    {
+      "locale": "es",
+      "name": "Islas Marianas del Norte",
+      "aliases": [
+        "Islas Marianas Septentrionales"
+      ]
+    },
+    {
+      "locale": "fr",
+      "name": "Îles Mariannes du Nord",
+      "aliases": [
+        "Mariannes du Nord"
+      ]
+    },
+    {
+      "locale": "ja",
+      "name": "北マリアナ諸島"
+    },
+    {
+      "locale": "it",
+      "name": "Isole Marianne Settentrionali"
+    },
+    {
+      "locale": "zh-CN",
+      "name": "北马里亚纳群岛"
+    },
+    {
+      "locale": "tr",
+      "name": "Kuzey Mariana Adaları"
+    },
+    {
+      "locale": "ru",
+      "name": "Северные Марианские острова",
+      "aliases": [
+        "Северные Марианские о-ва",
+        "Содружество Северных Марианских островов"
+      ]
+    },
+    {
+      "locale": "uk",
+      "name": "Північні Маріанські острови"
+    },
+    {
+      "locale": "pl",
+      "name": "Mariany Północne"
+    }
+  ],
+  "states": []
+}

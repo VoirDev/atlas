@@ -1,0 +1,444 @@
+{
+  "id": "SZ",
+  "name": "Eswatini",
+  "aliases": [
+    "Swaziland",
+    "Kingdom of Eswatini",
+    "Kingdom of Swaziland"
+  ],
+  "nativeName": "Swaziland",
+  "iso3": "SWZ",
+  "numericCode": "748",
+  "phoneCode": "268",
+  "tld": ".sz",
+  "latitude": -26.5,
+  "longitude": 31.5,
+  "flagId": "sz",
+  "regionId": "africa",
+  "subregionId": "southern-africa",
+  "currencyIds": [
+    "SZL"
+  ],
+  "timezoneIds": [
+    "Africa/Mbabane"
+  ],
+  "officialLanguageIds": [
+    "en",
+    "ss"
+  ],
+  "otherLanguageIds": [],
+  "translations": [
+    {
+      "locale": "ko",
+      "name": "에스와티니",
+      "aliases": [
+        "스와질란드",
+        "에스와티니 왕국"
+      ]
+    },
+    {
+      "locale": "pt-BR",
+      "name": "Essuatíni",
+      "aliases": [
+        "Suazilândia"
+      ]
+    },
+    {
+      "locale": "pt",
+      "name": "Essuatíni",
+      "aliases": [
+        "Suazilândia",
+        "Reino da Suazilândia",
+        "Reino de Essuatíni"
+      ]
+    },
+    {
+      "locale": "nl",
+      "name": "Eswatini",
+      "aliases": [
+        "Swaziland",
+        "Koninkrijk Swaziland",
+        "Koninkrijk Eswatini"
+      ]
+    },
+    {
+      "locale": "hr",
+      "name": "Esvatini",
+      "aliases": [
+        "Svazi"
+      ]
+    },
+    {
+      "locale": "fa",
+      "name": "اسواتینی",
+      "aliases": [
+        "سوازیلند"
+      ]
+    },
+    {
+      "locale": "de",
+      "name": "Eswatini",
+      "aliases": [
+        "Swasiland"
+      ]
+    },
+    {
+      "locale": "es",
+      "name": "Esuatini",
+      "aliases": [
+        "Suazilandia",
+        "Reino de Esuatini",
+        "Reino de Suazilandia"
+      ]
+    },
+    {
+      "locale": "fr",
+      "name": "Eswatini",
+      "aliases": [
+        "Swaziland",
+        "Royaume d'Eswatini",
+        "Royaume du Swaziland"
+      ]
+    },
+    {
+      "locale": "ja",
+      "name": "エスワティニ",
+      "aliases": [
+        "スワジランド",
+        "エスワティニ王国",
+        "スワジランド王国"
+      ]
+    },
+    {
+      "locale": "it",
+      "name": "Eswatini",
+      "aliases": [
+        "Regno di Eswatini",
+        "Regno dello Swaziland",
+        "Swaziland"
+      ]
+    },
+    {
+      "locale": "zh-CN",
+      "name": "斯威士兰",
+      "aliases": [
+        "埃斯瓦蒂尼"
+      ]
+    },
+    {
+      "locale": "tr",
+      "name": "Esvatini",
+      "aliases": [
+        "Svaziland"
+      ]
+    },
+    {
+      "locale": "ru",
+      "name": "Эсватини",
+      "aliases": [
+        "Свазиленд",
+        "Королевство Свазиленд",
+        "Королевство Эсватини"
+      ]
+    },
+    {
+      "locale": "uk",
+      "name": "Есватіні",
+      "aliases": [
+        "Свазіленд",
+        "Королівство Есватіні"
+      ]
+    },
+    {
+      "locale": "pl",
+      "name": "Eswatini",
+      "aliases": [
+        "Suazi"
+      ]
+    }
+  ],
+  "states": [
+    {
+      "id": "SZ-MA",
+      "name": "Manzini",
+      "stateCode": "MA",
+      "latitude": -26.5081999,
+      "longitude": 31.3713164,
+      "type": "region",
+      "translations": [],
+      "cities": [
+        {
+          "id": 105082,
+          "name": "Bhunya",
+          "latitude": -26.55,
+          "longitude": 31.01667,
+          "translations": []
+        },
+        {
+          "id": 105086,
+          "name": "Ekukhanyeni",
+          "latitude": -26.3875,
+          "longitude": 31.52806,
+          "translations": []
+        },
+        {
+          "id": 105091,
+          "name": "Kwaluseni",
+          "latitude": -26.48333,
+          "longitude": 31.33333,
+          "translations": []
+        },
+        {
+          "id": 105095,
+          "name": "Malkerns",
+          "latitude": -26.56667,
+          "longitude": 31.18333,
+          "translations": []
+        },
+        {
+          "id": 105096,
+          "name": "Manzini",
+          "latitude": -26.49884,
+          "longitude": 31.38004,
+          "translations": []
+        },
+        {
+          "id": 105097,
+          "name": "Manzini South",
+          "latitude": -26.48333,
+          "longitude": 31.36667,
+          "translations": []
+        },
+        {
+          "id": 105100,
+          "name": "Mhlambanyatsi",
+          "latitude": -26.45,
+          "longitude": 31.01667,
+          "translations": []
+        },
+        {
+          "id": 105103,
+          "name": "Ngwempisi",
+          "latitude": -26.6999,
+          "longitude": 31.28876,
+          "translations": []
+        },
+        {
+          "id": 105108,
+          "name": "Ntondozi",
+          "latitude": -26.635,
+          "longitude": 31.22556,
+          "translations": []
+        },
+        {
+          "id": 105110,
+          "name": "Sidvokodvo",
+          "latitude": -26.6282,
+          "longitude": 31.42021,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "SZ-HH",
+      "name": "Hhohho",
+      "stateCode": "HH",
+      "latitude": -26.1365662,
+      "longitude": 31.3541631,
+      "type": "region",
+      "translations": [],
+      "cities": [
+        {
+          "id": 105084,
+          "name": "Bulembu",
+          "latitude": -25.96667,
+          "longitude": 31.13333,
+          "translations": []
+        },
+        {
+          "id": 105087,
+          "name": "Hhukwini",
+          "latitude": -26.31972,
+          "longitude": 31.22222,
+          "translations": []
+        },
+        {
+          "id": 105093,
+          "name": "Lobamba",
+          "latitude": -26.46667,
+          "longitude": 31.2,
+          "translations": []
+        },
+        {
+          "id": 105099,
+          "name": "Mbabane",
+          "latitude": -26.31667,
+          "longitude": 31.13333,
+          "translations": []
+        },
+        {
+          "id": 105105,
+          "name": "Nkhaba",
+          "latitude": -26.15728,
+          "longitude": 31.16391,
+          "translations": []
+        },
+        {
+          "id": 105109,
+          "name": "Piggs Peak",
+          "latitude": -25.96082,
+          "longitude": 31.24666,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "SZ-LU",
+      "name": "Lubombo",
+      "stateCode": "LU",
+      "latitude": -26.7851773,
+      "longitude": 31.8107079,
+      "type": "region",
+      "translations": [],
+      "cities": [
+        {
+          "id": 105083,
+          "name": "Big Bend",
+          "latitude": -26.81667,
+          "longitude": 31.93333,
+          "translations": []
+        },
+        {
+          "id": 105085,
+          "name": "Dvokodvweni Inkhundla",
+          "latitude": -26.45398,
+          "longitude": 31.76456,
+          "translations": []
+        },
+        {
+          "id": 105094,
+          "name": "Lomashasha",
+          "latitude": -26.06644,
+          "longitude": 32.00768,
+          "translations": []
+        },
+        {
+          "id": 105101,
+          "name": "Mhlume",
+          "latitude": -26.03333,
+          "longitude": 31.85,
+          "translations": []
+        },
+        {
+          "id": 105107,
+          "name": "Nsoko",
+          "latitude": -27.03333,
+          "longitude": 31.95,
+          "translations": []
+        },
+        {
+          "id": 105112,
+          "name": "Siteki",
+          "latitude": -26.4525,
+          "longitude": 31.94722,
+          "translations": []
+        },
+        {
+          "id": 105113,
+          "name": "Tshaneni",
+          "latitude": -25.98333,
+          "longitude": 31.71667,
+          "translations": []
+        },
+        {
+          "id": 105114,
+          "name": "Vuvulane",
+          "latitude": -26.07427,
+          "longitude": 31.87672,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "SZ-SH",
+      "name": "Shiselweni",
+      "stateCode": "SH",
+      "latitude": -26.9827577,
+      "longitude": 31.3541631,
+      "type": "region",
+      "translations": [],
+      "cities": [
+        {
+          "id": 105088,
+          "name": "Hlatikulu",
+          "latitude": -26.97917,
+          "longitude": 31.32444,
+          "translations": []
+        },
+        {
+          "id": 105089,
+          "name": "Hluti",
+          "latitude": -27.21667,
+          "longitude": 31.61667,
+          "translations": []
+        },
+        {
+          "id": 105090,
+          "name": "Kubuta",
+          "latitude": -26.88333,
+          "longitude": 31.48333,
+          "translations": []
+        },
+        {
+          "id": 105092,
+          "name": "Lavumisa",
+          "latitude": -27.31005,
+          "longitude": 31.89198,
+          "translations": []
+        },
+        {
+          "id": 105098,
+          "name": "Matsanjeni",
+          "latitude": -27.21585,
+          "longitude": 31.72309,
+          "translations": []
+        },
+        {
+          "id": 105102,
+          "name": "Ngudzeni",
+          "latitude": -27.03583,
+          "longitude": 31.55111,
+          "translations": []
+        },
+        {
+          "id": 105104,
+          "name": "Nhlangano",
+          "latitude": -27.11222,
+          "longitude": 31.19833,
+          "translations": []
+        },
+        {
+          "id": 105106,
+          "name": "Nkwene",
+          "latitude": -26.89778,
+          "longitude": 31.24972,
+          "translations": []
+        },
+        {
+          "id": 105111,
+          "name": "Sigwe Inkhundla",
+          "latitude": -27.05821,
+          "longitude": 31.64543,
+          "translations": []
+        },
+        {
+          "id": 105115,
+          "name": "Zombodze Ikhundla",
+          "latitude": -27.22746,
+          "longitude": 31.33799,
+          "translations": []
+        }
+      ]
+    }
+  ]
+}

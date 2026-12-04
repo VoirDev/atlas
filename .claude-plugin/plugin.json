@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "atlas",
+  "displayName": "Atlas",
+  "version": "0.1.3",
+  "description": "Agent Skills for adding Atlas world reference data to Kotlin applications on JVM, Android, iOS, JS, Wasm and Spring Boot",
+  "author": {
+    "name": "Voir",
+    "url": "https://github.com/VoirDev"
+  },
+  "homepage": "https://github.com/VoirDev/atlas#readme",
+  "repository": "https://github.com/VoirDev/atlas",
+  "license": "Apache-2.0",
+  "keywords": [
+    "kotlin",
+    "kotlin-multiplatform",
+    "spring-boot",
+    "countries",
+    "currencies",
+    "reference-data",
+    "agent-skills"
+  ]
+}

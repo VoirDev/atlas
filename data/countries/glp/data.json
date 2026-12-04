@@ -1,0 +1,104 @@
+{
+  "id": "GP",
+  "name": "Guadeloupe",
+  "aliases": [],
+  "nativeName": "Guadeloupe",
+  "iso3": "GLP",
+  "numericCode": "312",
+  "phoneCode": "590",
+  "tld": ".gp",
+  "latitude": 16.25,
+  "longitude": -61.583333,
+  "flagId": "gp",
+  "regionId": "americas",
+  "subregionId": "caribbean",
+  "currencyIds": [
+    "EUR"
+  ],
+  "timezoneIds": [
+    "America/Guadeloupe"
+  ],
+  "officialLanguageIds": [
+    "fr"
+  ],
+  "otherLanguageIds": [],
+  "translations": [
+    {
+      "locale": "ko",
+      "name": "과들루프"
+    },
+    {
+      "locale": "pt-BR",
+      "name": "Guadalupe"
+    },
+    {
+      "locale": "pt",
+      "name": "Guadalupe",
+      "aliases": [
+        "Guadeloupe"
+      ]
+    },
+    {
+      "locale": "nl",
+      "name": "Guadeloupe"
+    },
+    {
+      "locale": "hr",
+      "name": "Gvadalupa",
+      "aliases": [
+        "Guadalupe"
+      ]
+    },
+    {
+      "locale": "fa",
+      "name": "گوادلوپ",
+      "aliases": [
+        "جزیره گوادلوپ"
+      ]
+    },
+    {
+      "locale": "de",
+      "name": "Guadeloupe"
+    },
+    {
+      "locale": "es",
+      "name": "Guadalupe"
+    },
+    {
+      "locale": "fr",
+      "name": "Guadeloupe"
+    },
+    {
+      "locale": "ja",
+      "name": "グアドループ"
+    },
+    {
+      "locale": "it",
+      "name": "Guadalupa"
+    },
+    {
+      "locale": "zh-CN",
+      "name": "瓜德罗普岛",
+      "aliases": [
+        "瓜德罗普"
+      ]
+    },
+    {
+      "locale": "tr",
+      "name": "Guadeloupe"
+    },
+    {
+      "locale": "ru",
+      "name": "Гваделупа"
+    },
+    {
+      "locale": "uk",
+      "name": "Гваделупа"
+    },
+    {
+      "locale": "pl",
+      "name": "Gwadelupa"
+    }
+  ],
+  "states": []
+}

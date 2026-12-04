@@ -1,0 +1,147 @@
+{
+  "id": "VA",
+  "name": "Vatican City",
+  "aliases": [
+    "Vatican",
+    "Holy See",
+    "State of Vatican City",
+    "Vatican City State"
+  ],
+  "nativeName": "Vaticano",
+  "iso3": "VAT",
+  "numericCode": "336",
+  "phoneCode": "379",
+  "tld": ".va",
+  "latitude": 41.9,
+  "longitude": 12.45,
+  "flagId": "va",
+  "regionId": "europe",
+  "subregionId": "southern-europe",
+  "currencyIds": [
+    "EUR"
+  ],
+  "timezoneIds": [
+    "Europe/Vatican"
+  ],
+  "officialLanguageIds": [
+    "it",
+    "la"
+  ],
+  "otherLanguageIds": [],
+  "translations": [
+    {
+      "locale": "ko",
+      "name": "바티칸 시국",
+      "aliases": [
+        "바티칸",
+        "바티칸 시티"
+      ]
+    },
+    {
+      "locale": "pt-BR",
+      "name": "Vaticano",
+      "aliases": [
+        "Cidade do Vaticano",
+        "Estado da Cidade do Vaticano"
+      ]
+    },
+    {
+      "locale": "pt",
+      "name": "Vaticano",
+      "aliases": [
+        "Cidade do Vaticano",
+        "Estado da Cidade do Vaticano",
+        "Estado do Vaticano"
+      ]
+    },
+    {
+      "locale": "nl",
+      "name": "Vaticaanstad",
+      "aliases": [
+        "Vaticaan",
+        "Staat Vaticaanstad"
+      ]
+    },
+    {
+      "locale": "hr",
+      "name": "Vatikan"
+    },
+    {
+      "locale": "fa",
+      "name": "واتیکان"
+    },
+    {
+      "locale": "de",
+      "name": "Vatikanstadt",
+      "aliases": [
+        "Staat der Vatikanstadt",
+        "Staat Vatikanstadt",
+        "Vatikan"
+      ]
+    },
+    {
+      "locale": "es",
+      "name": "Ciudad del Vaticano",
+      "aliases": [
+        "Vaticano",
+        "Santa Sede",
+        "Estado de la Ciudad del Vaticano"
+      ]
+    },
+    {
+      "locale": "fr",
+      "name": "Vatican",
+      "aliases": [
+        "État de la Cité du Vatican",
+        "Cité du Vatican"
+      ]
+    },
+    {
+      "locale": "ja",
+      "name": "バチカン市国",
+      "aliases": [
+        "バチカン",
+        "ヴァチカン"
+      ]
+    },
+    {
+      "locale": "it",
+      "name": "Città del Vaticano",
+      "aliases": [
+        "Vaticano",
+        "Stato della Città del Vaticano"
+      ]
+    },
+    {
+      "locale": "zh-CN",
+      "name": "梵蒂冈",
+      "aliases": [
+        "梵蒂冈城",
+        "梵蒂冈城国"
+      ]
+    },
+    {
+      "locale": "tr",
+      "name": "Vatikan"
+    },
+    {
+      "locale": "ru",
+      "name": "Ватикан",
+      "aliases": [
+        "Государство-город Ватикан"
+      ]
+    },
+    {
+      "locale": "uk",
+      "name": "Ватикан"
+    },
+    {
+      "locale": "pl",
+      "name": "Watykan",
+      "aliases": [
+        "Państwo Watykańskie"
+      ]
+    }
+  ],
+  "states": []
+}

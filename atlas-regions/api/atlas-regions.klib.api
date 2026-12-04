@@ -1,0 +1,76 @@
+// Klib ABI Dump
+// Targets: [iosArm64, iosSimulatorArm64, js, wasmJs]
+// Rendering settings:
+// - Signature version: 2
+// - Show manifest properties: true
+// - Show declarations: true
+
+// Library unique name: <dev.voir.atlas:atlas-regions>
+final class dev.voir.atlas.regions/Region { // dev.voir.atlas.regions/Region|null[0]
+    final val id // dev.voir.atlas.regions/Region.id|{}id[0]
+        final fun <get-id>(): dev.voir.atlas/RegionId // dev.voir.atlas.regions/Region.id.<get-id>|<get-id>(){}[0]
+    final val name // dev.voir.atlas.regions/Region.name|{}name[0]
+        final fun <get-name>(): dev.voir.atlas/LocalizedName // dev.voir.atlas.regions/Region.name.<get-name>|<get-name>(){}[0]
+    final val wikiDataId // dev.voir.atlas.regions/Region.wikiDataId|{}wikiDataId[0]
+        final fun <get-wikiDataId>(): kotlin/String // dev.voir.atlas.regions/Region.wikiDataId.<get-wikiDataId>|<get-wikiDataId>(){}[0]
+
+    final fun toString(): kotlin/String // dev.voir.atlas.regions/Region.toString|toString(){}[0]
+}
+
+final class dev.voir.atlas.regions/RegionCatalog { // dev.voir.atlas.regions/RegionCatalog|null[0]
+    final val all // dev.voir.atlas.regions/RegionCatalog.all|{}all[0]
+        final fun <get-all>(): kotlin.collections/List<dev.voir.atlas.regions/Region> // dev.voir.atlas.regions/RegionCatalog.all.<get-all>|<get-all>(){}[0]
+
+    final fun get(dev.voir.atlas/RegionId): dev.voir.atlas.regions/Region? // dev.voir.atlas.regions/RegionCatalog.get|get(dev.voir.atlas.RegionId){}[0]
+    final fun get(kotlin/String): dev.voir.atlas.regions/Region? // dev.voir.atlas.regions/RegionCatalog.get|get(kotlin.String){}[0]
+    final fun search(kotlin/String, kotlin/Int? = ...): kotlin.collections/List<dev.voir.atlas.regions/Region> // dev.voir.atlas.regions/RegionCatalog.search|search(kotlin.String;kotlin.Int?){}[0]
+    final fun sortedByName(kotlin/String? = ...): kotlin.collections/List<dev.voir.atlas.regions/Region> // dev.voir.atlas.regions/RegionCatalog.sortedByName|sortedByName(kotlin.String?){}[0]
+}
+
+final class dev.voir.atlas.regions/Subregion { // dev.voir.atlas.regions/Subregion|null[0]
+    final val id // dev.voir.atlas.regions/Subregion.id|{}id[0]
+        final fun <get-id>(): dev.voir.atlas/SubregionId // dev.voir.atlas.regions/Subregion.id.<get-id>|<get-id>(){}[0]
+    final val name // dev.voir.atlas.regions/Subregion.name|{}name[0]
+        final fun <get-name>(): dev.voir.atlas/LocalizedName // dev.voir.atlas.regions/Subregion.name.<get-name>|<get-name>(){}[0]
+    final val regionId // dev.voir.atlas.regions/Subregion.regionId|{}regionId[0]
+        final fun <get-regionId>(): dev.voir.atlas/RegionId // dev.voir.atlas.regions/Subregion.regionId.<get-regionId>|<get-regionId>(){}[0]
+    final val wikiDataId // dev.voir.atlas.regions/Subregion.wikiDataId|{}wikiDataId[0]
+        final fun <get-wikiDataId>(): kotlin/String // dev.voir.atlas.regions/Subregion.wikiDataId.<get-wikiDataId>|<get-wikiDataId>(){}[0]
+
+    final fun toString(): kotlin/String // dev.voir.atlas.regions/Subregion.toString|toString(){}[0]
+}
+
+final class dev.voir.atlas.regions/SubregionCatalog { // dev.voir.atlas.regions/SubregionCatalog|null[0]
+    final val all // dev.voir.atlas.regions/SubregionCatalog.all|{}all[0]
+        final fun <get-all>(): kotlin.collections/List<dev.voir.atlas.regions/Subregion> // dev.voir.atlas.regions/SubregionCatalog.all.<get-all>|<get-all>(){}[0]
+
+    final fun byRegion(dev.voir.atlas/RegionId, kotlin/String? = ...): kotlin.collections/List<dev.voir.atlas.regions/Subregion> // dev.voir.atlas.regions/SubregionCatalog.byRegion|byRegion(dev.voir.atlas.RegionId;kotlin.String?){}[0]
+    final fun byRegion(kotlin/String, kotlin/String? = ...): kotlin.collections/List<dev.voir.atlas.regions/Subregion> // dev.voir.atlas.regions/SubregionCatalog.byRegion|byRegion(kotlin.String;kotlin.String?){}[0]
+    final fun get(dev.voir.atlas/SubregionId): dev.voir.atlas.regions/Subregion? // dev.voir.atlas.regions/SubregionCatalog.get|get(dev.voir.atlas.SubregionId){}[0]
+    final fun get(kotlin/String): dev.voir.atlas.regions/Subregion? // dev.voir.atlas.regions/SubregionCatalog.get|get(kotlin.String){}[0]
+    final fun search(kotlin/String, kotlin/Int? = ...): kotlin.collections/List<dev.voir.atlas.regions/Subregion> // dev.voir.atlas.regions/SubregionCatalog.search|search(kotlin.String;kotlin.Int?){}[0]
+    final fun sortedByName(kotlin/String? = ...): kotlin.collections/List<dev.voir.atlas.regions/Subregion> // dev.voir.atlas.regions/SubregionCatalog.sortedByName|sortedByName(kotlin.String?){}[0]
+}
+
+final object dev.voir.atlas.regions/Regions : dev.voir.atlas/Dataset<dev.voir.atlas.regions/RegionCatalog>, dev.voir.atlas/DatasetInstallation<dev.voir.atlas.regions/RegionCatalog> { // dev.voir.atlas.regions/Regions|null[0]
+    final val dataset // dev.voir.atlas.regions/Regions.dataset|{}dataset[0]
+        final fun <get-dataset>(): dev.voir.atlas/Dataset<dev.voir.atlas.regions/RegionCatalog> // dev.voir.atlas.regions/Regions.dataset.<get-dataset>|<get-dataset>(){}[0]
+    final val name // dev.voir.atlas.regions/Regions.name|{}name[0]
+        final fun <get-name>(): kotlin/String // dev.voir.atlas.regions/Regions.name.<get-name>|<get-name>(){}[0]
+
+    final fun load(dev.voir.atlas/DatasetContext): dev.voir.atlas.regions/RegionCatalog // dev.voir.atlas.regions/Regions.load|load(dev.voir.atlas.DatasetContext){}[0]
+}
+
+final object dev.voir.atlas.regions/Subregions : dev.voir.atlas/Dataset<dev.voir.atlas.regions/SubregionCatalog>, dev.voir.atlas/DatasetInstallation<dev.voir.atlas.regions/SubregionCatalog> { // dev.voir.atlas.regions/Subregions|null[0]
+    final val dataset // dev.voir.atlas.regions/Subregions.dataset|{}dataset[0]
+        final fun <get-dataset>(): dev.voir.atlas/Dataset<dev.voir.atlas.regions/SubregionCatalog> // dev.voir.atlas.regions/Subregions.dataset.<get-dataset>|<get-dataset>(){}[0]
+    final val name // dev.voir.atlas.regions/Subregions.name|{}name[0]
+        final fun <get-name>(): kotlin/String // dev.voir.atlas.regions/Subregions.name.<get-name>|<get-name>(){}[0]
+
+    final fun load(dev.voir.atlas/DatasetContext): dev.voir.atlas.regions/SubregionCatalog // dev.voir.atlas.regions/Subregions.load|load(dev.voir.atlas.DatasetContext){}[0]
+}
+
+final val dev.voir.atlas.regions/regions // dev.voir.atlas.regions/regions|@dev.voir.atlas.Atlas{}regions[0]
+    final fun (dev.voir.atlas/Atlas).<get-regions>(): dev.voir.atlas.regions/RegionCatalog // dev.voir.atlas.regions/regions.<get-regions>|<get-regions>@dev.voir.atlas.Atlas(){}[0]
+final val dev.voir.atlas.regions/subregions // dev.voir.atlas.regions/subregions|@dev.voir.atlas.Atlas{}subregions[0]
+    final fun (dev.voir.atlas/Atlas).<get-subregions>(): dev.voir.atlas.regions/SubregionCatalog // dev.voir.atlas.regions/subregions.<get-subregions>|<get-subregions>@dev.voir.atlas.Atlas(){}[0]

@@ -1,0 +1,25 @@
+#!/usr/bin/env bash
+# Decides whether a pushed tag may be released: it must be v<VERSION>, point at a commit on main,
+# and CHANGELOG.md must hold a section for that version.
+#
+# Environment:
+#   RELEASE_TAG  The pushed tag, such as v0.1.0.
+set -euo pipefail
+cd "$(dirname "$0")/../.."
+source ci/release/common.sh
+
+: "${RELEASE_TAG:?RELEASE_TAG is required.}"
+
+echo "==> Tag and version"
+version="$(read_version)"
+[ "$RELEASE_TAG" = "v$version" ] || fail "Tag $RELEASE_TAG does not match VERSION $version; tag v$version."
+
+echo "==> Tagged commit is on main"
+git fetch --no-tags origin main
+git merge-base --is-ancestor HEAD FETCH_HEAD || fail "$RELEASE_TAG points at a commit that is not on main."
+
+echo "==> Changelog"
+[ -n "$(changelog_section "$version" | tr -d '[:space:]')" ] ||
+  fail "CHANGELOG.md has no '## [$version]' section."
+
+echo "Releasing $version."

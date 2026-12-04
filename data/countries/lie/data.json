@@ -1,0 +1,326 @@
+{
+  "id": "LI",
+  "name": "Liechtenstein",
+  "aliases": [
+    "Principality of Liechtenstein"
+  ],
+  "nativeName": "Liechtenstein",
+  "iso3": "LIE",
+  "numericCode": "438",
+  "phoneCode": "423",
+  "tld": ".li",
+  "latitude": 47.26666666,
+  "longitude": 9.53333333,
+  "flagId": "li",
+  "regionId": "europe",
+  "subregionId": "western-europe",
+  "currencyIds": [
+    "CHF"
+  ],
+  "timezoneIds": [
+    "Europe/Vaduz"
+  ],
+  "officialLanguageIds": [
+    "de"
+  ],
+  "otherLanguageIds": [],
+  "translations": [
+    {
+      "locale": "ko",
+      "name": "리히텐슈타인",
+      "aliases": [
+        "리히텐슈타인 공국"
+      ]
+    },
+    {
+      "locale": "pt-BR",
+      "name": "Liechtenstein",
+      "aliases": [
+        "Listenstaine",
+        "Principado de Liechtenstein"
+      ]
+    },
+    {
+      "locale": "pt",
+      "name": "Listenstaine",
+      "aliases": [
+        "Liechtenstein",
+        "Principado de Liechtenstein"
+      ]
+    },
+    {
+      "locale": "nl",
+      "name": "Liechtenstein",
+      "aliases": [
+        "Vorstendom Liechtenstein"
+      ]
+    },
+    {
+      "locale": "hr",
+      "name": "Lihtenštajn"
+    },
+    {
+      "locale": "fa",
+      "name": "لیختن‌اشتاین"
+    },
+    {
+      "locale": "de",
+      "name": "Liechtenstein",
+      "aliases": [
+        "Fürstentum Liechtenstein"
+      ]
+    },
+    {
+      "locale": "es",
+      "name": "Liechtenstein",
+      "aliases": [
+        "Principado de Liechtenstein"
+      ]
+    },
+    {
+      "locale": "fr",
+      "name": "Liechtenstein"
+    },
+    {
+      "locale": "ja",
+      "name": "リヒテンシュタイン",
+      "aliases": [
+        "リヒテンシュタイン公国"
+      ]
+    },
+    {
+      "locale": "it",
+      "name": "Liechtenstein"
+    },
+    {
+      "locale": "zh-CN",
+      "name": "列支敦士登"
+    },
+    {
+      "locale": "tr",
+      "name": "Lihtenştayn",
+      "aliases": [
+        "Liechtenstein",
+        "Lihtenştayn Prensliği"
+      ]
+    },
+    {
+      "locale": "ru",
+      "name": "Лихтенштейн",
+      "aliases": [
+        "Княжество Лихтенштейн"
+      ]
+    },
+    {
+      "locale": "uk",
+      "name": "Ліхтенштейн"
+    },
+    {
+      "locale": "pl",
+      "name": "Liechtenstein",
+      "aliases": [
+        "Księstwo Liechtensteinu"
+      ]
+    }
+  ],
+  "states": [
+    {
+      "id": "LI-08",
+      "name": "Schellenberg",
+      "stateCode": "08",
+      "latitude": 47.230966,
+      "longitude": 9.5467843,
+      "type": "commune",
+      "translations": [],
+      "cities": [
+        {
+          "id": 66444,
+          "name": "Schellenberg",
+          "latitude": 47.23123,
+          "longitude": 9.54678,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "LI-07",
+      "name": "Schaan",
+      "stateCode": "07",
+      "latitude": 47.120434,
+      "longitude": 9.5941602,
+      "type": "commune",
+      "translations": [],
+      "cities": [
+        {
+          "id": 66443,
+          "name": "Schaan",
+          "latitude": 47.16498,
+          "longitude": 9.50867,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "LI-02",
+      "name": "Eschen",
+      "stateCode": "02",
+      "latitude": 40.7669574,
+      "longitude": -73.9522821,
+      "type": "commune",
+      "translations": [],
+      "cities": [
+        {
+          "id": 66438,
+          "name": "Eschen",
+          "latitude": 47.21071,
+          "longitude": 9.52223,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "LI-11",
+      "name": "Vaduz",
+      "stateCode": "11",
+      "latitude": 47.1410303,
+      "longitude": 9.5209277,
+      "type": "commune",
+      "translations": [],
+      "cities": [
+        {
+          "id": 66447,
+          "name": "Vaduz",
+          "latitude": 47.14151,
+          "longitude": 9.52154,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "LI-06",
+      "name": "Ruggell",
+      "stateCode": "06",
+      "latitude": 47.2529222,
+      "longitude": 9.5402127,
+      "type": "commune",
+      "translations": [],
+      "cities": [
+        {
+          "id": 66442,
+          "name": "Ruggell",
+          "latitude": 47.23799,
+          "longitude": 9.5254,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "LI-05",
+      "name": "Planken",
+      "stateCode": "05",
+      "latitude": 40.6650576,
+      "longitude": -73.504798,
+      "type": "commune",
+      "translations": [],
+      "cities": [
+        {
+          "id": 66441,
+          "name": "Planken",
+          "latitude": 47.18516,
+          "longitude": 9.54437,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "LI-04",
+      "name": "Mauren",
+      "stateCode": "04",
+      "latitude": 47.2189285,
+      "longitude": 9.541735,
+      "type": "commune",
+      "translations": [],
+      "cities": [
+        {
+          "id": 66440,
+          "name": "Mauren",
+          "latitude": 47.21805,
+          "longitude": 9.5442,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "LI-10",
+      "name": "Triesenberg",
+      "stateCode": "10",
+      "latitude": 47.1224511,
+      "longitude": 9.5701985,
+      "type": "commune",
+      "translations": [],
+      "cities": [
+        {
+          "id": 66446,
+          "name": "Triesenberg",
+          "latitude": 47.11815,
+          "longitude": 9.54197,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "LI-03",
+      "name": "Gamprin",
+      "stateCode": "03",
+      "latitude": 47.213249,
+      "longitude": 9.5025195,
+      "type": "commune",
+      "translations": [],
+      "cities": [
+        {
+          "id": 66439,
+          "name": "Gamprin",
+          "latitude": 47.22038,
+          "longitude": 9.50935,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "LI-01",
+      "name": "Balzers",
+      "stateCode": "01",
+      "latitude": 42.0528357,
+      "longitude": -88.0366848,
+      "type": "commune",
+      "translations": [],
+      "cities": [
+        {
+          "id": 66437,
+          "name": "Balzers",
+          "latitude": 47.06665,
+          "longitude": 9.50251,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "LI-09",
+      "name": "Triesen",
+      "stateCode": "09",
+      "latitude": 47.1097988,
+      "longitude": 9.5248296,
+      "type": "commune",
+      "translations": [],
+      "cities": [
+        {
+          "id": 66445,
+          "name": "Triesen",
+          "latitude": 47.10752,
+          "longitude": 9.52815,
+          "translations": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,294 @@
+{
+  "id": "GU",
+  "name": "Guam",
+  "aliases": [
+    "Territory of Guam"
+  ],
+  "nativeName": "Guam",
+  "iso3": "GUM",
+  "numericCode": "316",
+  "phoneCode": "1",
+  "tld": ".gu",
+  "latitude": 13.46666666,
+  "longitude": 144.78333333,
+  "flagId": "gu",
+  "regionId": "oceania",
+  "subregionId": "micronesia",
+  "currencyIds": [
+    "USD"
+  ],
+  "timezoneIds": [
+    "Pacific/Guam"
+  ],
+  "officialLanguageIds": [
+    "en"
+  ],
+  "otherLanguageIds": [],
+  "translations": [
+    {
+      "locale": "ko",
+      "name": "괌"
+    },
+    {
+      "locale": "pt-BR",
+      "name": "Guam"
+    },
+    {
+      "locale": "pt",
+      "name": "Guame",
+      "aliases": [
+        "Guam"
+      ]
+    },
+    {
+      "locale": "nl",
+      "name": "Guam"
+    },
+    {
+      "locale": "hr",
+      "name": "Guam"
+    },
+    {
+      "locale": "fa",
+      "name": "گوام"
+    },
+    {
+      "locale": "de",
+      "name": "Guam"
+    },
+    {
+      "locale": "es",
+      "name": "Guam",
+      "aliases": [
+        "Territorio de Guam"
+      ]
+    },
+    {
+      "locale": "fr",
+      "name": "Guam"
+    },
+    {
+      "locale": "ja",
+      "name": "グアム"
+    },
+    {
+      "locale": "it",
+      "name": "Guam"
+    },
+    {
+      "locale": "zh-CN",
+      "name": "关岛"
+    },
+    {
+      "locale": "tr",
+      "name": "Guam"
+    },
+    {
+      "locale": "ru",
+      "name": "Гуам",
+      "aliases": [
+        "Территория Гуам"
+      ]
+    },
+    {
+      "locale": "uk",
+      "name": "Гуам"
+    },
+    {
+      "locale": "pl",
+      "name": "Guam"
+    }
+  ],
+  "states": [
+    {
+      "id": "GU-AGANA-HEIGHTS",
+      "name": "Agana Heights",
+      "stateCode": null,
+      "latitude": 13.4657592,
+      "longitude": 144.7319533,
+      "type": "village",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "GU-ASAN-MAINA",
+      "name": "Asan-Maina",
+      "stateCode": null,
+      "latitude": 13.4729124,
+      "longitude": 144.7118041,
+      "type": "village",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "GU-BARRIGADA",
+      "name": "Barrigada",
+      "stateCode": null,
+      "latitude": 13.4641827,
+      "longitude": 144.7882247,
+      "type": "village",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "GU-CHALAN-PAGO-ORDOT",
+      "name": "Chalan Pago-Ordot",
+      "stateCode": null,
+      "latitude": 13.436998,
+      "longitude": 144.7486708,
+      "type": "village",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "GU-DEDEDO",
+      "name": "Dededo",
+      "stateCode": null,
+      "latitude": 13.522899,
+      "longitude": 144.7989287,
+      "type": "village",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "GU-HAGAT",
+      "name": "Hågat",
+      "stateCode": null,
+      "latitude": 13.3852224,
+      "longitude": 144.6399698,
+      "type": "village",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "GU-UMATAC",
+      "name": "Umatac (Humåtak)",
+      "stateCode": null,
+      "latitude": 13.2945777,
+      "longitude": 144.6538283,
+      "type": "village",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "GU-INARAJAN",
+      "name": "Inarajan (Inalåhan)",
+      "stateCode": null,
+      "latitude": 13.2762049,
+      "longitude": 144.7203863,
+      "type": "village",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "GU-MERIZO",
+      "name": "Merizo (Malesso)",
+      "stateCode": null,
+      "latitude": 13.2686085,
+      "longitude": 144.6579749,
+      "type": "village",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "GU-MANGILAO",
+      "name": "Mangilao",
+      "stateCode": null,
+      "latitude": 13.4498509,
+      "longitude": 144.7830268,
+      "type": "village",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "GU-MONGMONG-TOTO-MAITE",
+      "name": "Mongmong-Toto-Maite",
+      "stateCode": null,
+      "latitude": 13.4692201,
+      "longitude": 144.7533808,
+      "type": "village",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "GU-HAGATNA",
+      "name": "Hagåtña",
+      "stateCode": null,
+      "latitude": 13.4729829,
+      "longitude": 144.7274038,
+      "type": "village",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "GU-PITI",
+      "name": "Piti",
+      "stateCode": null,
+      "latitude": 13.4647446,
+      "longitude": 144.6876982,
+      "type": "village",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "GU-SANTA-RITA",
+      "name": "Santa Rita (Sånta Rita-Sumai)",
+      "stateCode": null,
+      "latitude": 13.3867874,
+      "longitude": 144.6664227,
+      "type": "village",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "GU-SINAJANA",
+      "name": "Sinajana",
+      "stateCode": null,
+      "latitude": 13.4609486,
+      "longitude": 144.7461208,
+      "type": "village",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "GU-TALOFOFO",
+      "name": "Talofofo (Talo'fo'fo)",
+      "stateCode": null,
+      "latitude": 13.3547144,
+      "longitude": 144.7345973,
+      "type": "village",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "GU-TAMUNING",
+      "name": "Tamuning",
+      "stateCode": null,
+      "latitude": 13.4944762,
+      "longitude": 144.7804582,
+      "type": "village",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "GU-YIGO",
+      "name": "Yigo",
+      "stateCode": null,
+      "latitude": 13.5729377,
+      "longitude": 144.8231522,
+      "type": "village",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "GU-YONA",
+      "name": "Yona",
+      "stateCode": null,
+      "latitude": 13.410206,
+      "longitude": 144.7555747,
+      "type": "village",
+      "translations": [],
+      "cities": []
+    }
+  ]
+}

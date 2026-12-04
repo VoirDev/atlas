@@ -1,0 +1,27 @@
+#!/usr/bin/env bash
+# Runs the checks only a macOS host can run: the iOS simulator tests, the iOS device compilation,
+# and the consumer's iOS framework link against staged iOS publications. Verify runs it on macOS
+# beside ci/verify on Linux; on a Mac, ci/verify already covers it.
+#
+# Environment: none.
+set -euo pipefail
+cd "$(dirname "$0")/.."
+
+[ "$(uname -s)" = "Darwin" ] || { echo "ci/verify-apple needs macOS." >&2; exit 1; }
+
+echo "==> iOS tests and device compilation"
+./gradlew iosSimulatorArm64Test compileKotlinIosArm64 --no-daemon
+
+echo "==> Stage iOS publications"
+rm -rf build/local-maven
+./gradlew \
+  publishKotlinMultiplatformPublicationToLocalReleaseRepository \
+  publishIosArm64PublicationToLocalReleaseRepository \
+  publishIosSimulatorArm64PublicationToLocalReleaseRepository \
+  --no-daemon
+
+echo "==> Consumer iOS build"
+./gradlew -p samples/consumer \
+  :multiplatform:compileKotlinIosArm64 \
+  :multiplatform:linkDebugFrameworkIosSimulatorArm64 \
+  --no-daemon

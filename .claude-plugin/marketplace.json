@@ -1,0 +1,14 @@
+{
+  "name": "atlas",
+  "description": "Claude Code plugins for the Atlas world reference data library",
+  "owner": {
+    "name": "Voir"
+  },
+  "plugins": [
+    {
+      "name": "atlas",
+      "source": "./",
+      "description": "Agent Skills for adding Atlas world reference data to Kotlin applications on JVM, Android, iOS, JS, Wasm and Spring Boot"
+    }
+  ]
+}

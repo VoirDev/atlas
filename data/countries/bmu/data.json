@@ -1,0 +1,309 @@
+{
+  "id": "BM",
+  "name": "Bermuda",
+  "aliases": [
+    "Bermuda Islands"
+  ],
+  "nativeName": "Bermuda",
+  "iso3": "BMU",
+  "numericCode": "060",
+  "phoneCode": "1",
+  "tld": ".bm",
+  "latitude": 32.33333333,
+  "longitude": -64.75,
+  "flagId": "bm",
+  "regionId": "americas",
+  "subregionId": "northern-america",
+  "currencyIds": [
+    "BMD"
+  ],
+  "timezoneIds": [
+    "Atlantic/Bermuda"
+  ],
+  "officialLanguageIds": [
+    "en"
+  ],
+  "otherLanguageIds": [],
+  "translations": [
+    {
+      "locale": "ko",
+      "name": "버뮤다",
+      "aliases": [
+        "버뮤다 제도"
+      ]
+    },
+    {
+      "locale": "pt-BR",
+      "name": "Bermudas",
+      "aliases": [
+        "Ilha das Bermudas"
+      ]
+    },
+    {
+      "locale": "pt",
+      "name": "Bermudas",
+      "aliases": [
+        "Ilha das Bermudas",
+        "Ilhas Bermuda",
+        "Ilhas Bermudas"
+      ]
+    },
+    {
+      "locale": "nl",
+      "name": "Bermuda",
+      "aliases": [
+        "Bermuda-eilanden",
+        "Bermudas"
+      ]
+    },
+    {
+      "locale": "hr",
+      "name": "Bermudi",
+      "aliases": [
+        "Bermuda",
+        "Bermudski otoci"
+      ]
+    },
+    {
+      "locale": "fa",
+      "name": "برمودا",
+      "aliases": [
+        "جزایر برمودا"
+      ]
+    },
+    {
+      "locale": "de",
+      "name": "Bermuda",
+      "aliases": [
+        "Bermudainseln"
+      ]
+    },
+    {
+      "locale": "es",
+      "name": "Bermudas",
+      "aliases": [
+        "Islas Bermudas",
+        "Bermuda"
+      ]
+    },
+    {
+      "locale": "fr",
+      "name": "Bermudes",
+      "aliases": [
+        "Les Bermudes"
+      ]
+    },
+    {
+      "locale": "ja",
+      "name": "バミューダ",
+      "aliases": [
+        "バミューダ島",
+        "バミューダ諸島"
+      ]
+    },
+    {
+      "locale": "it",
+      "name": "Bermuda",
+      "aliases": [
+        "Bermude",
+        "Isole Bermude"
+      ]
+    },
+    {
+      "locale": "zh-CN",
+      "name": "百慕大",
+      "aliases": [
+        "百慕大群岛"
+      ]
+    },
+    {
+      "locale": "tr",
+      "name": "Bermuda",
+      "aliases": [
+        "Bermuda Adaları"
+      ]
+    },
+    {
+      "locale": "ru",
+      "name": "Бермуды",
+      "aliases": [
+        "Бермудские о-ва",
+        "Бермудские Острова"
+      ]
+    },
+    {
+      "locale": "uk",
+      "name": "Бермудські острови",
+      "aliases": [
+        "Бермуди"
+      ]
+    },
+    {
+      "locale": "pl",
+      "name": "Bermudy"
+    }
+  ],
+  "states": [
+    {
+      "id": "BM-DEV",
+      "name": "Devonshire",
+      "stateCode": "DEV",
+      "latitude": 32.3038062,
+      "longitude": -64.7606954,
+      "type": "municipality",
+      "translations": [],
+      "cities": [
+        {
+          "id": 153518,
+          "name": "Devonshire",
+          "latitude": 32.293,
+          "longitude": -64.8,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "BM-HA",
+      "name": "Hamilton",
+      "stateCode": "HA",
+      "latitude": 32.3449432,
+      "longitude": -64.72365,
+      "type": "municipality",
+      "translations": [],
+      "cities": [
+        {
+          "id": 153515,
+          "name": "Hamilton",
+          "latitude": 32.294,
+          "longitude": -64.783,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "BM-PAG",
+      "name": "Paget",
+      "stateCode": "PAG",
+      "latitude": 32.281074,
+      "longitude": -64.7784787,
+      "type": "municipality",
+      "translations": [],
+      "cities": [
+        {
+          "id": 153516,
+          "name": "Paget",
+          "latitude": 32.278,
+          "longitude": -64.769,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "BM-PEM",
+      "name": "Pembroke",
+      "stateCode": "PEM",
+      "latitude": 32.3007672,
+      "longitude": -64.796263,
+      "type": "municipality",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "BM-SGE",
+      "name": "Saint George's",
+      "stateCode": "SGE",
+      "latitude": 17.1257759,
+      "longitude": -62.5619811,
+      "type": "municipality",
+      "translations": [],
+      "cities": [
+        {
+          "id": 153514,
+          "name": "St. George's",
+          "latitude": 32.381,
+          "longitude": -64.674,
+          "translations": []
+        },
+        {
+          "id": 153517,
+          "name": "Tucker’s Town",
+          "latitude": 32.3328,
+          "longitude": 64.6881,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "BM-SAN",
+      "name": "Sandys",
+      "stateCode": "SAN",
+      "latitude": 32.2999528,
+      "longitude": -64.8674103,
+      "type": "municipality",
+      "translations": [],
+      "cities": [
+        {
+          "id": 153513,
+          "name": "Somerset",
+          "latitude": 32.282,
+          "longitude": -64.844,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "BM-SMI",
+      "name": "Smith's",
+      "stateCode": "SMI",
+      "latitude": 32.3133966,
+      "longitude": -64.7310588,
+      "type": "municipality",
+      "translations": [],
+      "cities": [
+        {
+          "id": 153512,
+          "name": "Flatts",
+          "latitude": 32.328,
+          "longitude": -64.736,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "BM-SOU",
+      "name": "Southampton",
+      "stateCode": "SOU",
+      "latitude": 32.2540095,
+      "longitude": -64.8259058,
+      "type": "municipality",
+      "translations": [],
+      "cities": [
+        {
+          "id": 153511,
+          "name": "Southampton",
+          "latitude": 32.249,
+          "longitude": -64.861,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "BM-WAR",
+      "name": "Warwick",
+      "stateCode": "WAR",
+      "latitude": 32.2661534,
+      "longitude": -64.8081198,
+      "type": "municipality",
+      "translations": [],
+      "cities": [
+        {
+          "id": 153510,
+          "name": "Warwick",
+          "latitude": 32.267,
+          "longitude": -64.806,
+          "translations": []
+        }
+      ]
+    }
+  ]
+}

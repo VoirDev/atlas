@@ -1,0 +1,260 @@
+{
+  "id": "SB",
+  "name": "Solomon Islands",
+  "aliases": [],
+  "nativeName": "Solomon Islands",
+  "iso3": "SLB",
+  "numericCode": "090",
+  "phoneCode": "677",
+  "tld": ".sb",
+  "latitude": -8,
+  "longitude": 159,
+  "flagId": "sb",
+  "regionId": "oceania",
+  "subregionId": "melanesia",
+  "currencyIds": [
+    "SBD"
+  ],
+  "timezoneIds": [
+    "Pacific/Guadalcanal"
+  ],
+  "officialLanguageIds": [
+    "en"
+  ],
+  "otherLanguageIds": [],
+  "translations": [
+    {
+      "locale": "ko",
+      "name": "솔로몬 제도"
+    },
+    {
+      "locale": "pt-BR",
+      "name": "Ilhas Salomão"
+    },
+    {
+      "locale": "pt",
+      "name": "Ilhas Salomão"
+    },
+    {
+      "locale": "nl",
+      "name": "Salomonseilanden"
+    },
+    {
+      "locale": "hr",
+      "name": "Solomonski Otoci",
+      "aliases": [
+        "Salomonovi Otoci",
+        "Salomonski Otoci"
+      ]
+    },
+    {
+      "locale": "fa",
+      "name": "جزایر سلیمان"
+    },
+    {
+      "locale": "de",
+      "name": "Salomonen"
+    },
+    {
+      "locale": "es",
+      "name": "Islas Salomón"
+    },
+    {
+      "locale": "fr",
+      "name": "Îles Salomon",
+      "aliases": [
+        "Salomon"
+      ]
+    },
+    {
+      "locale": "ja",
+      "name": "ソロモン諸島"
+    },
+    {
+      "locale": "it",
+      "name": "Isole Salomone"
+    },
+    {
+      "locale": "zh-CN",
+      "name": "所罗门群岛"
+    },
+    {
+      "locale": "tr",
+      "name": "Solomon Adaları"
+    },
+    {
+      "locale": "ru",
+      "name": "Соломоновы острова",
+      "aliases": [
+        "Соломоновы о-ва",
+        "Соломоны"
+      ]
+    },
+    {
+      "locale": "uk",
+      "name": "Соломонові острови"
+    },
+    {
+      "locale": "pl",
+      "name": "Wyspy Salomona"
+    }
+  ],
+  "states": [
+    {
+      "id": "SB-CT",
+      "name": "Honiara",
+      "stateCode": "CT",
+      "latitude": -9.4456381,
+      "longitude": 159.9728999,
+      "type": "capital territory",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "SB-TE",
+      "name": "Temotu",
+      "stateCode": "TE",
+      "latitude": -10.686929,
+      "longitude": 166.0623979,
+      "type": "province",
+      "translations": [],
+      "cities": [
+        {
+          "id": 102904,
+          "name": "Lata",
+          "latitude": -10.725,
+          "longitude": 165.79722,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "SB-IS",
+      "name": "Isabel",
+      "stateCode": "IS",
+      "latitude": -8.0592353,
+      "longitude": 159.1447081,
+      "type": "province",
+      "translations": [],
+      "cities": [
+        {
+          "id": 102900,
+          "name": "Buala",
+          "latitude": -8.14497,
+          "longitude": 159.59212,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "SB-CH",
+      "name": "Choiseul",
+      "stateCode": "CH",
+      "latitude": -7.0501494,
+      "longitude": 156.9511459,
+      "type": "province",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "SB-MK",
+      "name": "Makira-Ulawa",
+      "stateCode": "MK",
+      "latitude": -10.5737447,
+      "longitude": 161.8096941,
+      "type": "province",
+      "translations": [],
+      "cities": [
+        {
+          "id": 102903,
+          "name": "Kirakira",
+          "latitude": -10.45442,
+          "longitude": 161.92045,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "SB-ML",
+      "name": "Malaita",
+      "stateCode": "ML",
+      "latitude": -8.9446168,
+      "longitude": 160.9071236,
+      "type": "province",
+      "translations": [],
+      "cities": [
+        {
+          "id": 102899,
+          "name": "Auki",
+          "latitude": -8.76778,
+          "longitude": 160.69778,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "SB-CE",
+      "name": "Central",
+      "stateCode": "CE",
+      "latitude": null,
+      "longitude": null,
+      "type": "province",
+      "translations": [],
+      "cities": [
+        {
+          "id": 102905,
+          "name": "Tulagi",
+          "latitude": -9.10306,
+          "longitude": 160.15056,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "SB-GU",
+      "name": "Guadalcanal",
+      "stateCode": "GU",
+      "latitude": -9.5773284,
+      "longitude": 160.1455805,
+      "type": "province",
+      "translations": [],
+      "cities": [
+        {
+          "id": 102902,
+          "name": "Honiara",
+          "latitude": -9.43333,
+          "longitude": 159.95,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "SB-WE",
+      "name": "Western",
+      "stateCode": "WE",
+      "latitude": null,
+      "longitude": null,
+      "type": "province",
+      "translations": [],
+      "cities": [
+        {
+          "id": 102901,
+          "name": "Gizo",
+          "latitude": -8.10303,
+          "longitude": 156.84186,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "SB-RB",
+      "name": "Rennell and Bellona",
+      "stateCode": "RB",
+      "latitude": -11.6131435,
+      "longitude": 160.1693949,
+      "type": "province",
+      "translations": [],
+      "cities": []
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+// Klib ABI Dump
+// Targets: [iosArm64, iosSimulatorArm64, js, wasmJs]
+// Rendering settings:
+// - Signature version: 2
+// - Show manifest properties: true
+// - Show declarations: true
+
+// Library unique name: <dev.voir.atlas:atlas-cities>
+final class dev.voir.atlas.cities/City { // dev.voir.atlas.cities/City|null[0]
+    final val coordinates // dev.voir.atlas.cities/City.coordinates|{}coordinates[0]
+        final fun <get-coordinates>(): dev.voir.atlas/Coordinates // dev.voir.atlas.cities/City.coordinates.<get-coordinates>|<get-coordinates>(){}[0]
+    final val countryCode // dev.voir.atlas.cities/City.countryCode|{}countryCode[0]
+        final fun <get-countryCode>(): dev.voir.atlas/CountryCode // dev.voir.atlas.cities/City.countryCode.<get-countryCode>|<get-countryCode>(){}[0]
+    final val id // dev.voir.atlas.cities/City.id|{}id[0]
+        final fun <get-id>(): dev.voir.atlas.cities/CityId // dev.voir.atlas.cities/City.id.<get-id>|<get-id>(){}[0]
+    final val name // dev.voir.atlas.cities/City.name|{}name[0]
+        final fun <get-name>(): dev.voir.atlas/LocalizedName // dev.voir.atlas.cities/City.name.<get-name>|<get-name>(){}[0]
+    final val stateId // dev.voir.atlas.cities/City.stateId|{}stateId[0]
+        final fun <get-stateId>(): dev.voir.atlas/StateId // dev.voir.atlas.cities/City.stateId.<get-stateId>|<get-stateId>(){}[0]
+
+    final fun toString(): kotlin/String // dev.voir.atlas.cities/City.toString|toString(){}[0]
+}
+
+final class dev.voir.atlas.cities/CityCatalog { // dev.voir.atlas.cities/CityCatalog|null[0]
+    final val all // dev.voir.atlas.cities/CityCatalog.all|{}all[0]
+        final fun <get-all>(): kotlin.collections/List<dev.voir.atlas.cities/City> // dev.voir.atlas.cities/CityCatalog.all.<get-all>|<get-all>(){}[0]
+    final val countryCodes // dev.voir.atlas.cities/CityCatalog.countryCodes|{}countryCodes[0]
+        final fun <get-countryCodes>(): kotlin.collections/List<dev.voir.atlas/CountryCode> // dev.voir.atlas.cities/CityCatalog.countryCodes.<get-countryCodes>|<get-countryCodes>(){}[0]
+
+    final fun byCountry(dev.voir.atlas/CountryCode, kotlin/String? = ...): kotlin.collections/List<dev.voir.atlas.cities/City> // dev.voir.atlas.cities/CityCatalog.byCountry|byCountry(dev.voir.atlas.CountryCode;kotlin.String?){}[0]
+    final fun byCountry(kotlin/String, kotlin/String? = ...): kotlin.collections/List<dev.voir.atlas.cities/City> // dev.voir.atlas.cities/CityCatalog.byCountry|byCountry(kotlin.String;kotlin.String?){}[0]
+    final fun byState(dev.voir.atlas/StateId, kotlin/String? = ...): kotlin.collections/List<dev.voir.atlas.cities/City> // dev.voir.atlas.cities/CityCatalog.byState|byState(dev.voir.atlas.StateId;kotlin.String?){}[0]
+    final fun byState(kotlin/String, kotlin/String? = ...): kotlin.collections/List<dev.voir.atlas.cities/City> // dev.voir.atlas.cities/CityCatalog.byState|byState(kotlin.String;kotlin.String?){}[0]
+    final fun get(dev.voir.atlas.cities/CityId): dev.voir.atlas.cities/City? // dev.voir.atlas.cities/CityCatalog.get|get(dev.voir.atlas.cities.CityId){}[0]
+    final fun get(kotlin/Int): dev.voir.atlas.cities/City? // dev.voir.atlas.cities/CityCatalog.get|get(kotlin.Int){}[0]
+    final fun search(kotlin/String, kotlin/Int? = ...): kotlin.collections/List<dev.voir.atlas.cities/City> // dev.voir.atlas.cities/CityCatalog.search|search(kotlin.String;kotlin.Int?){}[0]
+    final fun sortedByName(kotlin/String? = ...): kotlin.collections/List<dev.voir.atlas.cities/City> // dev.voir.atlas.cities/CityCatalog.sortedByName|sortedByName(kotlin.String?){}[0]
+}
+
+final value class dev.voir.atlas.cities/CityId { // dev.voir.atlas.cities/CityId|null[0]
+    constructor <init>(kotlin/Int) // dev.voir.atlas.cities/CityId.<init>|<init>(kotlin.Int){}[0]
+
+    final val value // dev.voir.atlas.cities/CityId.value|{}value[0]
+        final fun <get-value>(): kotlin/Int // dev.voir.atlas.cities/CityId.value.<get-value>|<get-value>(){}[0]
+
+    final fun equals(kotlin/Any?): kotlin/Boolean // dev.voir.atlas.cities/CityId.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // dev.voir.atlas.cities/CityId.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // dev.voir.atlas.cities/CityId.toString|toString(){}[0]
+}
+
+final object dev.voir.atlas.cities/Cities : dev.voir.atlas/Dataset<dev.voir.atlas.cities/CityCatalog> { // dev.voir.atlas.cities/Cities|null[0]
+    final val name // dev.voir.atlas.cities/Cities.name|{}name[0]
+        final fun <get-name>(): kotlin/String // dev.voir.atlas.cities/Cities.name.<get-name>|<get-name>(){}[0]
+
+    final fun forAllCountries(): dev.voir.atlas/DatasetInstallation<dev.voir.atlas.cities/CityCatalog> // dev.voir.atlas.cities/Cities.forAllCountries|forAllCountries(){}[0]
+    final fun forCountries(kotlin.collections/Iterable<kotlin/String>): dev.voir.atlas/DatasetInstallation<dev.voir.atlas.cities/CityCatalog> // dev.voir.atlas.cities/Cities.forCountries|forCountries(kotlin.collections.Iterable<kotlin.String>){}[0]
+    final fun forCountries(kotlin/Array<out kotlin/String>...): dev.voir.atlas/DatasetInstallation<dev.voir.atlas.cities/CityCatalog> // dev.voir.atlas.cities/Cities.forCountries|forCountries(kotlin.Array<out|kotlin.String>...){}[0]
+}
+
+final val dev.voir.atlas.cities/cities // dev.voir.atlas.cities/cities|@dev.voir.atlas.Atlas{}cities[0]
+    final fun (dev.voir.atlas/Atlas).<get-cities>(): dev.voir.atlas.cities/CityCatalog // dev.voir.atlas.cities/cities.<get-cities>|<get-cities>@dev.voir.atlas.Atlas(){}[0]

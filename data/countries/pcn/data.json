@@ -1,0 +1,133 @@
+{
+  "id": "PN",
+  "name": "Pitcairn Islands",
+  "aliases": [
+    "Pitcairn",
+    "Pitcairn, Henderson, Ducie and Oeno Islands"
+  ],
+  "nativeName": "Pitcairn Islands",
+  "iso3": "PCN",
+  "numericCode": "612",
+  "phoneCode": "870",
+  "tld": ".pn",
+  "latitude": -25.06666666,
+  "longitude": -130.1,
+  "flagId": "pn",
+  "regionId": "oceania",
+  "subregionId": "polynesia",
+  "currencyIds": [
+    "NZD"
+  ],
+  "timezoneIds": [
+    "Pacific/Pitcairn"
+  ],
+  "officialLanguageIds": [
+    "en"
+  ],
+  "otherLanguageIds": [],
+  "translations": [
+    {
+      "locale": "ko",
+      "name": "핏케언 제도",
+      "aliases": [
+        "핏케언제도"
+      ]
+    },
+    {
+      "locale": "pt-BR",
+      "name": "Ilhas Pitcairn"
+    },
+    {
+      "locale": "pt",
+      "name": "Ilhas Picárnia",
+      "aliases": [
+        "Ilhas Pitcairn"
+      ]
+    },
+    {
+      "locale": "nl",
+      "name": "Pitcairneilanden"
+    },
+    {
+      "locale": "hr",
+      "name": "Pitcairnovo otočje",
+      "aliases": [
+        "Pitcairnovi Otoci"
+      ]
+    },
+    {
+      "locale": "fa",
+      "name": "جزایر پیت‌کرن",
+      "aliases": [
+        "جزایر پیت کرن"
+      ]
+    },
+    {
+      "locale": "de",
+      "name": "Pitcairninseln",
+      "aliases": [
+        "Pitcairn-Inseln"
+      ]
+    },
+    {
+      "locale": "es",
+      "name": "Islas Pitcairn"
+    },
+    {
+      "locale": "fr",
+      "name": "Îles Pitcairn"
+    },
+    {
+      "locale": "ja",
+      "name": "ピトケアン諸島",
+      "aliases": [
+        "ピトケアン島",
+        "ピトケアン"
+      ]
+    },
+    {
+      "locale": "it",
+      "name": "Isole Pitcairn"
+    },
+    {
+      "locale": "zh-CN",
+      "name": "皮特凯恩群岛",
+      "aliases": [
+        "皮特凯恩"
+      ]
+    },
+    {
+      "locale": "tr",
+      "name": "Pitcairn Adaları",
+      "aliases": [
+        "Pitcairn Adası"
+      ]
+    },
+    {
+      "locale": "ru",
+      "name": "Острова Питкэрн",
+      "aliases": [
+        "о-ва Питкэрн",
+        "Остров Питкэрн",
+        "Питкэрн"
+      ]
+    },
+    {
+      "locale": "uk",
+      "name": "Острови Піткерн",
+      "aliases": [
+        "Піткерн",
+        "Піткернські острови"
+      ]
+    },
+    {
+      "locale": "pl",
+      "name": "Wyspa Pitcairn",
+      "aliases": [
+        "Pitcairn",
+        "Wyspy Pitcairn"
+      ]
+    }
+  ],
+  "states": []
+}

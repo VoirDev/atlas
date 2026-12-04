@@ -1,0 +1,49 @@
+public final class dev/voir/atlas/centralbanks/CentralBank {
+	public final fun getCountryCodes ()Ljava/util/List;
+	public final fun getCurrencyCodes ()Ljava/util/List;
+	public final fun getEstablishmentYear ()Ljava/lang/Integer;
+	public final fun getId-wduGfWc ()Ljava/lang/String;
+	public final fun getName ()Ljava/lang/String;
+	public final fun getNativeName ()Ljava/lang/String;
+	public final fun getWebsiteUrl ()Ljava/lang/String;
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/voir/atlas/centralbanks/CentralBankCatalog {
+	public final fun byCountry (Ljava/lang/String;)Ljava/util/List;
+	public final fun byCountry-vcHlDVw (Ljava/lang/String;)Ljava/util/List;
+	public final fun byCurrency (Ljava/lang/String;)Ljava/util/List;
+	public final fun byCurrency-9w5EwWw (Ljava/lang/String;)Ljava/util/List;
+	public final fun get (Ljava/lang/String;)Ldev/voir/atlas/centralbanks/CentralBank;
+	public final fun get-a_sjMJk (Ljava/lang/String;)Ldev/voir/atlas/centralbanks/CentralBank;
+	public final fun getAll ()Ljava/util/List;
+	public final fun search (Ljava/lang/String;Ljava/lang/Integer;)Ljava/util/List;
+	public static synthetic fun search$default (Ldev/voir/atlas/centralbanks/CentralBankCatalog;Ljava/lang/String;Ljava/lang/Integer;ILjava/lang/Object;)Ljava/util/List;
+}
+
+public final class dev/voir/atlas/centralbanks/CentralBankId {
+	public static final synthetic fun box-impl (Ljava/lang/String;)Ldev/voir/atlas/centralbanks/CentralBankId;
+	public static fun constructor-impl (Ljava/lang/String;)Ljava/lang/String;
+	public fun equals (Ljava/lang/Object;)Z
+	public static fun equals-impl (Ljava/lang/String;Ljava/lang/Object;)Z
+	public static final fun equals-impl0 (Ljava/lang/String;Ljava/lang/String;)Z
+	public final fun getValue ()Ljava/lang/String;
+	public fun hashCode ()I
+	public static fun hashCode-impl (Ljava/lang/String;)I
+	public fun toString ()Ljava/lang/String;
+	public static fun toString-impl (Ljava/lang/String;)Ljava/lang/String;
+	public final synthetic fun unbox-impl ()Ljava/lang/String;
+}
+
+public final class dev/voir/atlas/centralbanks/CentralBanks : dev/voir/atlas/Dataset, dev/voir/atlas/DatasetInstallation {
+	public static final field INSTANCE Ldev/voir/atlas/centralbanks/CentralBanks;
+	public fun getDataset ()Ldev/voir/atlas/Dataset;
+	public fun getName ()Ljava/lang/String;
+	public fun load (Ldev/voir/atlas/DatasetContext;)Ldev/voir/atlas/centralbanks/CentralBankCatalog;
+	public synthetic fun load (Ldev/voir/atlas/DatasetContext;)Ljava/lang/Object;
+}
+
+public final class dev/voir/atlas/centralbanks/CentralBanksKt {
+	public static final fun getCentralBanks (Ldev/voir/atlas/Atlas;)Ldev/voir/atlas/centralbanks/CentralBankCatalog;
+}
+

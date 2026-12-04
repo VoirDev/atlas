@@ -1,0 +1,111 @@
+{
+  "id": "AS",
+  "name": "American Samoa",
+  "aliases": [
+    "Territory of American Samoa",
+    "U.S. Samoa"
+  ],
+  "nativeName": "American Samoa",
+  "iso3": "ASM",
+  "numericCode": "016",
+  "phoneCode": "1",
+  "tld": ".as",
+  "latitude": -14.33333333,
+  "longitude": -170,
+  "flagId": "as",
+  "regionId": "oceania",
+  "subregionId": "polynesia",
+  "currencyIds": [
+    "USD"
+  ],
+  "timezoneIds": [
+    "Pacific/Pago_Pago"
+  ],
+  "officialLanguageIds": [
+    "en"
+  ],
+  "otherLanguageIds": [],
+  "translations": [
+    {
+      "locale": "ko",
+      "name": "아메리칸사모아",
+      "aliases": [
+        "아메리칸 사모아"
+      ]
+    },
+    {
+      "locale": "pt-BR",
+      "name": "Samoa Americana"
+    },
+    {
+      "locale": "pt",
+      "name": "Samoa Americana"
+    },
+    {
+      "locale": "nl",
+      "name": "Amerikaans-Samoa"
+    },
+    {
+      "locale": "hr",
+      "name": "Američka Samoa"
+    },
+    {
+      "locale": "fa",
+      "name": "ساموآی امریکا"
+    },
+    {
+      "locale": "de",
+      "name": "Amerikanisch-Samoa"
+    },
+    {
+      "locale": "es",
+      "name": "Samoa Americana",
+      "aliases": [
+        "Samoa de los Estados Unidos",
+        "Samoa Estadounidense",
+        "Territorio de Samoa Americana"
+      ]
+    },
+    {
+      "locale": "fr",
+      "name": "Samoa américaines",
+      "aliases": [
+        "Territoire des Samoa américaines"
+      ]
+    },
+    {
+      "locale": "ja",
+      "name": "アメリカ領サモア",
+      "aliases": [
+        "米領サモア",
+        "アメリカ合衆国領サモア",
+        "米国領サモア"
+      ]
+    },
+    {
+      "locale": "it",
+      "name": "Samoa Americane"
+    },
+    {
+      "locale": "zh-CN",
+      "name": "美属萨摩亚"
+    },
+    {
+      "locale": "tr",
+      "name": "Amerikan Samoası"
+    },
+    {
+      "locale": "ru",
+      "name": "Американское Самоа"
+    },
+    {
+      "locale": "uk",
+      "name": "Американське Самоа"
+    },
+    {
+      "locale": "pl",
+      "name": "Samoa Amerykańskie"
+    }
+  ],
+  "states": []
+}

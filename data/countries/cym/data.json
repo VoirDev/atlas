@@ -1,0 +1,200 @@
+{
+  "id": "KY",
+  "name": "Cayman Islands",
+  "aliases": [
+    "Caymans"
+  ],
+  "nativeName": "Cayman Islands",
+  "iso3": "CYM",
+  "numericCode": "136",
+  "phoneCode": "1",
+  "tld": ".ky",
+  "latitude": 19.5,
+  "longitude": -80.5,
+  "flagId": "ky",
+  "regionId": "americas",
+  "subregionId": "caribbean",
+  "currencyIds": [
+    "KYD"
+  ],
+  "timezoneIds": [
+    "America/Cayman"
+  ],
+  "officialLanguageIds": [
+    "en"
+  ],
+  "otherLanguageIds": [],
+  "translations": [
+    {
+      "locale": "ko",
+      "name": "케이맨 제도",
+      "aliases": [
+        "케이맨"
+      ]
+    },
+    {
+      "locale": "pt-BR",
+      "name": "Ilhas Cayman",
+      "aliases": [
+        "Ilhas Caimã"
+      ]
+    },
+    {
+      "locale": "pt",
+      "name": "Ilhas Caimão",
+      "aliases": [
+        "Ilhas Cayman",
+        "Ilhas Caimã"
+      ]
+    },
+    {
+      "locale": "nl",
+      "name": "Kaaimaneilanden",
+      "aliases": [
+        "Caymaneilanden",
+        "Kaaiman-Eilanden"
+      ]
+    },
+    {
+      "locale": "hr",
+      "name": "Kajmanski otoci"
+    },
+    {
+      "locale": "fa",
+      "name": "جزایر کِیمن"
+    },
+    {
+      "locale": "de",
+      "name": "Kaimaninseln",
+      "aliases": [
+        "Cayman Islands",
+        "Kaiman-Inseln"
+      ]
+    },
+    {
+      "locale": "es",
+      "name": "Islas Caimán"
+    },
+    {
+      "locale": "fr",
+      "name": "Îles Caïmans"
+    },
+    {
+      "locale": "ja",
+      "name": "ケイマン諸島"
+    },
+    {
+      "locale": "it",
+      "name": "Isole Cayman"
+    },
+    {
+      "locale": "zh-CN",
+      "name": "开曼群岛"
+    },
+    {
+      "locale": "tr",
+      "name": "Cayman Adaları"
+    },
+    {
+      "locale": "ru",
+      "name": "Каймановы острова",
+      "aliases": [
+        "о-ва Кайман",
+        "Кайманы",
+        "Острова Кайман"
+      ]
+    },
+    {
+      "locale": "uk",
+      "name": "Кайманові острови"
+    },
+    {
+      "locale": "pl",
+      "name": "Kajmany"
+    }
+  ],
+  "states": [
+    {
+      "id": "KY-GRAND-CAYMAN",
+      "name": "Grand Cayman",
+      "stateCode": null,
+      "latitude": 19.3301271,
+      "longitude": -81.4172451,
+      "type": null,
+      "translations": [],
+      "cities": [
+        {
+          "id": 153938,
+          "name": "Bodden Town",
+          "latitude": 19.2796693,
+          "longitude": -81.2777999,
+          "translations": []
+        },
+        {
+          "id": 153939,
+          "name": "East End",
+          "latitude": 19.2995898,
+          "longitude": -81.1196138,
+          "translations": []
+        },
+        {
+          "id": 153940,
+          "name": "George Town",
+          "latitude": 19.2902326,
+          "longitude": -81.4433372,
+          "translations": []
+        },
+        {
+          "id": 153941,
+          "name": "North Side",
+          "latitude": 19.3362047,
+          "longitude": -81.5139813,
+          "translations": []
+        },
+        {
+          "id": 153942,
+          "name": "West Bay",
+          "latitude": 19.3665153,
+          "longitude": -81.4317026,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "KY-CAYMAN-BRAC",
+      "name": "Cayman Brac",
+      "stateCode": null,
+      "latitude": 19.719997,
+      "longitude": -79.8907266,
+      "type": null,
+      "translations": [],
+      "cities": [
+        {
+          "id": 153943,
+          "name": "Cayman Brac",
+          "latitude": 19.719997,
+          "longitude": -79.8907266,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "KY-LITTLE-CAYMAN",
+      "name": "Little Cayman",
+      "stateCode": null,
+      "latitude": 19.6856739,
+      "longitude": -80.1183019,
+      "type": null,
+      "translations": [],
+      "cities": [
+        {
+          "id": 153944,
+          "name": "Little Cayman",
+          "latitude": 19.6856739,
+          "longitude": -80.1183019,
+          "translations": []
+        }
+      ]
+    }
+  ]
+}

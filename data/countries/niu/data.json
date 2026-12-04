@@ -1,0 +1,110 @@
+{
+  "id": "NU",
+  "name": "Niue",
+  "aliases": [],
+  "nativeName": "Niuē",
+  "iso3": "NIU",
+  "numericCode": "570",
+  "phoneCode": "683",
+  "tld": ".nu",
+  "latitude": -19.03333333,
+  "longitude": -169.86666666,
+  "flagId": "nu",
+  "regionId": "oceania",
+  "subregionId": "polynesia",
+  "currencyIds": [
+    "NZD"
+  ],
+  "timezoneIds": [
+    "Pacific/Niue"
+  ],
+  "officialLanguageIds": [
+    "en"
+  ],
+  "otherLanguageIds": [],
+  "translations": [
+    {
+      "locale": "ko",
+      "name": "니우에",
+      "aliases": [
+        "니우에 섬"
+      ]
+    },
+    {
+      "locale": "pt-BR",
+      "name": "Niue"
+    },
+    {
+      "locale": "pt",
+      "name": "Niue",
+      "aliases": [
+        "Ilha Niue"
+      ]
+    },
+    {
+      "locale": "nl",
+      "name": "Niue"
+    },
+    {
+      "locale": "hr",
+      "name": "Niue"
+    },
+    {
+      "locale": "fa",
+      "name": "نیوئه",
+      "aliases": [
+        "نیووی"
+      ]
+    },
+    {
+      "locale": "de",
+      "name": "Niue"
+    },
+    {
+      "locale": "es",
+      "name": "Niue",
+      "aliases": [
+        "Isla Niue"
+      ]
+    },
+    {
+      "locale": "fr",
+      "name": "Niue",
+      "aliases": [
+        "Nioué"
+      ]
+    },
+    {
+      "locale": "ja",
+      "name": "ニウエ"
+    },
+    {
+      "locale": "it",
+      "name": "Niue"
+    },
+    {
+      "locale": "zh-CN",
+      "name": "纽埃",
+      "aliases": [
+        "纽埃岛"
+      ]
+    },
+    {
+      "locale": "tr",
+      "name": "Niue"
+    },
+    {
+      "locale": "ru",
+      "name": "Ниуэ"
+    },
+    {
+      "locale": "uk",
+      "name": "Ніуе"
+    },
+    {
+      "locale": "pl",
+      "name": "Niue"
+    }
+  ],
+  "states": []
+}

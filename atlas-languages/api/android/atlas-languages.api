@@ -1,0 +1,30 @@
+public final class dev/voir/atlas/languages/Language {
+	public final fun getCode-zHK-tAE ()Ljava/lang/String;
+	public final fun getFlagId-uzzYU9I ()Ljava/lang/String;
+	public final fun getName ()Ldev/voir/atlas/LocalizedName;
+	public final fun getNativeName ()Ljava/lang/String;
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/voir/atlas/languages/LanguageCatalog {
+	public final fun get (Ljava/lang/String;)Ldev/voir/atlas/languages/Language;
+	public final fun get-vBrbUys (Ljava/lang/String;)Ldev/voir/atlas/languages/Language;
+	public final fun getAll ()Ljava/util/List;
+	public final fun search (Ljava/lang/String;Ljava/lang/Integer;)Ljava/util/List;
+	public static synthetic fun search$default (Ldev/voir/atlas/languages/LanguageCatalog;Ljava/lang/String;Ljava/lang/Integer;ILjava/lang/Object;)Ljava/util/List;
+	public final fun sortedByName (Ljava/lang/String;)Ljava/util/List;
+	public static synthetic fun sortedByName$default (Ldev/voir/atlas/languages/LanguageCatalog;Ljava/lang/String;ILjava/lang/Object;)Ljava/util/List;
+}
+
+public final class dev/voir/atlas/languages/Languages : dev/voir/atlas/Dataset, dev/voir/atlas/DatasetInstallation {
+	public static final field INSTANCE Ldev/voir/atlas/languages/Languages;
+	public fun getDataset ()Ldev/voir/atlas/Dataset;
+	public fun getName ()Ljava/lang/String;
+	public fun load (Ldev/voir/atlas/DatasetContext;)Ldev/voir/atlas/languages/LanguageCatalog;
+	public synthetic fun load (Ldev/voir/atlas/DatasetContext;)Ljava/lang/Object;
+}
+
+public final class dev/voir/atlas/languages/LanguagesKt {
+	public static final fun getLanguages (Ldev/voir/atlas/Atlas;)Ldev/voir/atlas/languages/LanguageCatalog;
+}
+

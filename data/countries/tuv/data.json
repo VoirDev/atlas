@@ -1,0 +1,245 @@
+{
+  "id": "TV",
+  "name": "Tuvalu",
+  "aliases": [],
+  "nativeName": "Tuvalu",
+  "iso3": "TUV",
+  "numericCode": "798",
+  "phoneCode": "688",
+  "tld": ".tv",
+  "latitude": -8,
+  "longitude": 178,
+  "flagId": "tv",
+  "regionId": "oceania",
+  "subregionId": "polynesia",
+  "currencyIds": [
+    "AUD"
+  ],
+  "timezoneIds": [
+    "Pacific/Funafuti"
+  ],
+  "officialLanguageIds": [
+    "en"
+  ],
+  "otherLanguageIds": [],
+  "translations": [
+    {
+      "locale": "ko",
+      "name": "투발루"
+    },
+    {
+      "locale": "pt-BR",
+      "name": "Tuvalu"
+    },
+    {
+      "locale": "pt",
+      "name": "Tuvalu"
+    },
+    {
+      "locale": "nl",
+      "name": "Tuvalu"
+    },
+    {
+      "locale": "hr",
+      "name": "Tuvalu"
+    },
+    {
+      "locale": "fa",
+      "name": "تووالو"
+    },
+    {
+      "locale": "de",
+      "name": "Tuvalu"
+    },
+    {
+      "locale": "es",
+      "name": "Tuvalu"
+    },
+    {
+      "locale": "fr",
+      "name": "Tuvalu",
+      "aliases": [
+        "État des Tuvalu"
+      ]
+    },
+    {
+      "locale": "ja",
+      "name": "ツバル"
+    },
+    {
+      "locale": "it",
+      "name": "Tuvalu"
+    },
+    {
+      "locale": "zh-CN",
+      "name": "图瓦卢"
+    },
+    {
+      "locale": "tr",
+      "name": "Tuvalu"
+    },
+    {
+      "locale": "ru",
+      "name": "Тувалу"
+    },
+    {
+      "locale": "uk",
+      "name": "Тувалу"
+    },
+    {
+      "locale": "pl",
+      "name": "Tuvalu"
+    }
+  ],
+  "states": [
+    {
+      "id": "TV-NIT",
+      "name": "Niutao Island Council",
+      "stateCode": "NIT",
+      "latitude": -6.1064258,
+      "longitude": 177.3438429,
+      "type": "island council",
+      "translations": [],
+      "cities": [
+        {
+          "id": 108997,
+          "name": "Kulia Village",
+          "latitude": -6.10819,
+          "longitude": 177.33393,
+          "translations": []
+        },
+        {
+          "id": 108998,
+          "name": "Niulakita",
+          "latitude": -10.788,
+          "longitude": 179.466,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "TV-NMG",
+      "name": "Nanumanga",
+      "stateCode": "NMG",
+      "latitude": -6.2858019,
+      "longitude": 176.319928,
+      "type": "island council",
+      "translations": [],
+      "cities": [
+        {
+          "id": 109001,
+          "name": "Toga Village",
+          "latitude": -6.28764,
+          "longitude": 176.31472,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "TV-NUI",
+      "name": "Nui",
+      "stateCode": "NUI",
+      "latitude": -7.2388768,
+      "longitude": 177.1485232,
+      "type": "island council",
+      "translations": [],
+      "cities": [
+        {
+          "id": 109000,
+          "name": "Tanrake Village",
+          "latitude": -7.24562,
+          "longitude": 177.14511,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "TV-NMA",
+      "name": "Nanumea",
+      "stateCode": "NMA",
+      "latitude": -5.6881617,
+      "longitude": 176.1370148,
+      "type": "island council",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "TV-VAI",
+      "name": "Vaitupu",
+      "stateCode": "VAI",
+      "latitude": -7.4767327,
+      "longitude": 178.6747675,
+      "type": "island council",
+      "translations": [],
+      "cities": [
+        {
+          "id": 108994,
+          "name": "Asau Village",
+          "latitude": -7.49026,
+          "longitude": 178.68016,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "TV-FUN",
+      "name": "Funafuti",
+      "stateCode": "FUN",
+      "latitude": -8.5211471,
+      "longitude": 179.1961926,
+      "type": "town council",
+      "translations": [],
+      "cities": [
+        {
+          "id": 108993,
+          "name": "Alapi Village",
+          "latitude": -8.52074,
+          "longitude": 179.1968,
+          "translations": []
+        },
+        {
+          "id": 108995,
+          "name": "Fakaifou Village",
+          "latitude": -8.51758,
+          "longitude": 179.20094,
+          "translations": []
+        },
+        {
+          "id": 108996,
+          "name": "Funafuti",
+          "latitude": -8.52425,
+          "longitude": 179.19417,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "TV-NKF",
+      "name": "Nukufetau",
+      "stateCode": "NKF",
+      "latitude": -8,
+      "longitude": 178.5,
+      "type": "island council",
+      "translations": [],
+      "cities": [
+        {
+          "id": 108999,
+          "name": "Savave Village",
+          "latitude": -8.02731,
+          "longitude": 178.31351,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "TV-NKL",
+      "name": "Nukulaelae",
+      "stateCode": "NKL",
+      "latitude": -9.381111,
+      "longitude": 179.852222,
+      "type": "island council",
+      "translations": [],
+      "cities": []
+    }
+  ]
+}

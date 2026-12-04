@@ -1,0 +1,224 @@
+{
+  "id": "GD",
+  "name": "Grenada",
+  "aliases": [],
+  "nativeName": "Grenada",
+  "iso3": "GRD",
+  "numericCode": "308",
+  "phoneCode": "1",
+  "tld": ".gd",
+  "latitude": 12.11666666,
+  "longitude": -61.66666666,
+  "flagId": "gd",
+  "regionId": "americas",
+  "subregionId": "caribbean",
+  "currencyIds": [
+    "XCD"
+  ],
+  "timezoneIds": [
+    "America/Grenada"
+  ],
+  "officialLanguageIds": [
+    "en"
+  ],
+  "otherLanguageIds": [
+    "fr"
+  ],
+  "translations": [
+    {
+      "locale": "ko",
+      "name": "그레나다"
+    },
+    {
+      "locale": "pt-BR",
+      "name": "Granada"
+    },
+    {
+      "locale": "pt",
+      "name": "Granada"
+    },
+    {
+      "locale": "nl",
+      "name": "Grenada"
+    },
+    {
+      "locale": "hr",
+      "name": "Grenada"
+    },
+    {
+      "locale": "fa",
+      "name": "گرنادا"
+    },
+    {
+      "locale": "de",
+      "name": "Grenada"
+    },
+    {
+      "locale": "es",
+      "name": "Granada",
+      "aliases": [
+        "Isla de Granada"
+      ]
+    },
+    {
+      "locale": "fr",
+      "name": "Grenade"
+    },
+    {
+      "locale": "ja",
+      "name": "グレナダ"
+    },
+    {
+      "locale": "it",
+      "name": "Grenada"
+    },
+    {
+      "locale": "zh-CN",
+      "name": "格林纳达"
+    },
+    {
+      "locale": "tr",
+      "name": "Grenada"
+    },
+    {
+      "locale": "ru",
+      "name": "Гренада"
+    },
+    {
+      "locale": "uk",
+      "name": "Гренада"
+    },
+    {
+      "locale": "pl",
+      "name": "Grenada"
+    }
+  ],
+  "states": [
+    {
+      "id": "GD-06",
+      "name": "Saint Patrick",
+      "stateCode": "06",
+      "latitude": null,
+      "longitude": null,
+      "type": "parish",
+      "translations": [],
+      "cities": [
+        {
+          "id": 52033,
+          "name": "Sauteurs",
+          "latitude": 12.21833,
+          "longitude": -61.63917,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "GD-03",
+      "name": "Saint George",
+      "stateCode": "03",
+      "latitude": null,
+      "longitude": null,
+      "type": "parish",
+      "translations": [],
+      "cities": [
+        {
+          "id": 52032,
+          "name": "Saint George's",
+          "latitude": 12.05288,
+          "longitude": -61.75226,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "GD-01",
+      "name": "Saint Andrew",
+      "stateCode": "01",
+      "latitude": null,
+      "longitude": null,
+      "type": "parish",
+      "translations": [],
+      "cities": [
+        {
+          "id": 52029,
+          "name": "Grenville",
+          "latitude": 12.12278,
+          "longitude": -61.62498,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "GD-05",
+      "name": "Saint Mark",
+      "stateCode": "05",
+      "latitude": 40.5881863,
+      "longitude": -73.9495701,
+      "type": "parish",
+      "translations": [],
+      "cities": [
+        {
+          "id": 52034,
+          "name": "Victoria",
+          "latitude": 12.19021,
+          "longitude": -61.70677,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "GD-10",
+      "name": "Carriacou",
+      "stateCode": "10",
+      "latitude": 12.4785888,
+      "longitude": -61.4493842,
+      "type": "dependency",
+      "translations": [],
+      "cities": [
+        {
+          "id": 52030,
+          "name": "Hillsborough",
+          "latitude": 12.48292,
+          "longitude": -61.45597,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "GD-04",
+      "name": "Saint John",
+      "stateCode": "04",
+      "latitude": 30.1118331,
+      "longitude": -90.4879916,
+      "type": "parish",
+      "translations": [],
+      "cities": [
+        {
+          "id": 52028,
+          "name": "Gouyave",
+          "latitude": 12.16462,
+          "longitude": -61.72965,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "GD-02",
+      "name": "Saint David",
+      "stateCode": "02",
+      "latitude": null,
+      "longitude": null,
+      "type": "parish",
+      "translations": [],
+      "cities": [
+        {
+          "id": 52031,
+          "name": "Saint David’s",
+          "latitude": 12.04903,
+          "longitude": -61.66875,
+          "translations": []
+        }
+      ]
+    }
+  ]
+}

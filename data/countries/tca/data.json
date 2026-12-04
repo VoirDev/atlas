@@ -1,0 +1,178 @@
+{
+  "id": "TC",
+  "name": "Turks and Caicos Islands",
+  "aliases": [
+    "Turks & Caicos Islands",
+    "TCI",
+    "Turks & Caicos",
+    "Turks and Caicos"
+  ],
+  "nativeName": "Turks and Caicos Islands",
+  "iso3": "TCA",
+  "numericCode": "796",
+  "phoneCode": "1",
+  "tld": ".tc",
+  "latitude": 21.75,
+  "longitude": -71.58333333,
+  "flagId": "tc",
+  "regionId": "americas",
+  "subregionId": "caribbean",
+  "currencyIds": [
+    "USD"
+  ],
+  "timezoneIds": [
+    "America/Grand_Turk"
+  ],
+  "officialLanguageIds": [
+    "en"
+  ],
+  "otherLanguageIds": [],
+  "translations": [
+    {
+      "locale": "ko",
+      "name": "터크스 케이커스 제도"
+    },
+    {
+      "locale": "pt-BR",
+      "name": "Ilhas Turcas e Caicos",
+      "aliases": [
+        "Turks e Caicos"
+      ]
+    },
+    {
+      "locale": "pt",
+      "name": "Ilhas Turcas e Caicos",
+      "aliases": [
+        "Ilhas Turks e Caicos",
+        "Turcas e Caicos",
+        "Turks e Caicos"
+      ]
+    },
+    {
+      "locale": "nl",
+      "name": "Turks- en Caicoseilanden"
+    },
+    {
+      "locale": "hr",
+      "name": "Otoci Turks i Caicos"
+    },
+    {
+      "locale": "fa",
+      "name": "جزایر تورکس و کایکوس"
+    },
+    {
+      "locale": "de",
+      "name": "Turks- und Caicosinseln"
+    },
+    {
+      "locale": "es",
+      "name": "Islas Turcas y Caicos"
+    },
+    {
+      "locale": "fr",
+      "name": "Îles Turques-et-Caïques",
+      "aliases": [
+        "Îles Turks-et-Caïcos"
+      ]
+    },
+    {
+      "locale": "ja",
+      "name": "タークス・カイコス諸島"
+    },
+    {
+      "locale": "it",
+      "name": "Isole Turks e Caicos",
+      "aliases": [
+        "Turks e Caicos"
+      ]
+    },
+    {
+      "locale": "zh-CN",
+      "name": "特克斯和凯科斯群岛"
+    },
+    {
+      "locale": "tr",
+      "name": "Turks ve Caicos Adaları"
+    },
+    {
+      "locale": "ru",
+      "name": "Острова Теркс и Кайкос",
+      "aliases": [
+        "Тёркс и Кайкос"
+      ]
+    },
+    {
+      "locale": "uk",
+      "name": "Острови Теркс і Кайкос"
+    },
+    {
+      "locale": "pl",
+      "name": "Wyspy Turks i Caicos",
+      "aliases": [
+        "Turks i Caicos"
+      ]
+    }
+  ],
+  "states": [
+    {
+      "id": "TC-01",
+      "name": "Providenciales",
+      "stateCode": "01",
+      "latitude": 21.8015618,
+      "longitude": -72.4083292,
+      "type": "district",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "TC-02",
+      "name": "North Caicos",
+      "stateCode": "02",
+      "latitude": 21.8759162,
+      "longitude": -72.0382028,
+      "type": "district",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "TC-03",
+      "name": "Middle Caicos",
+      "stateCode": "03",
+      "latitude": 21.7785056,
+      "longitude": -71.937977,
+      "type": "district",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "TC-04",
+      "name": "South Caicos",
+      "stateCode": "04",
+      "latitude": 21.5302487,
+      "longitude": -71.5604486,
+      "type": "district",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "TC-05",
+      "name": "Grand Turk",
+      "stateCode": "05",
+      "latitude": 21.4680866,
+      "longitude": -71.1810258,
+      "type": "district",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "TC-06",
+      "name": "Salt Cay",
+      "stateCode": "06",
+      "latitude": 21.3242536,
+      "longitude": -71.2207606,
+      "type": "district",
+      "translations": [],
+      "cities": []
+    }
+  ]
+}

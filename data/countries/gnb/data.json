@@ -1,0 +1,339 @@
+{
+  "id": "GW",
+  "name": "Guinea-Bissau",
+  "aliases": [
+    "Republic of Guinea-Bissau"
+  ],
+  "nativeName": "Guiné-Bissau",
+  "iso3": "GNB",
+  "numericCode": "624",
+  "phoneCode": "245",
+  "tld": ".gw",
+  "latitude": 12,
+  "longitude": -15,
+  "flagId": "gw",
+  "regionId": "africa",
+  "subregionId": "western-africa",
+  "currencyIds": [
+    "XOF"
+  ],
+  "timezoneIds": [
+    "Africa/Bissau"
+  ],
+  "officialLanguageIds": [
+    "pt"
+  ],
+  "otherLanguageIds": [],
+  "translations": [
+    {
+      "locale": "ko",
+      "name": "기니비사우"
+    },
+    {
+      "locale": "pt-BR",
+      "name": "Guiné-Bissau"
+    },
+    {
+      "locale": "pt",
+      "name": "Guiné-Bissau",
+      "aliases": [
+        "República da Guiné-Bissau"
+      ]
+    },
+    {
+      "locale": "nl",
+      "name": "Guinee-Bissau",
+      "aliases": [
+        "Republiek Guinee-Bissau"
+      ]
+    },
+    {
+      "locale": "hr",
+      "name": "Gvineja Bisau"
+    },
+    {
+      "locale": "fa",
+      "name": "گینهٔ بیسائو"
+    },
+    {
+      "locale": "de",
+      "name": "Guinea-Bissau",
+      "aliases": [
+        "Republik Guinea-Bissau"
+      ]
+    },
+    {
+      "locale": "es",
+      "name": "Guinea-Bisáu",
+      "aliases": [
+        "Guinea-Bissau",
+        "República de Guinea-Bisáu"
+      ]
+    },
+    {
+      "locale": "fr",
+      "name": "Guinée-Bissau",
+      "aliases": [
+        "République de Guinée-Bissau"
+      ]
+    },
+    {
+      "locale": "ja",
+      "name": "ギニアビサウ",
+      "aliases": [
+        "ギニアビサウ共和国"
+      ]
+    },
+    {
+      "locale": "it",
+      "name": "Guinea-Bissau"
+    },
+    {
+      "locale": "zh-CN",
+      "name": "几内亚比绍",
+      "aliases": [
+        "几内亚比绍共和国"
+      ]
+    },
+    {
+      "locale": "tr",
+      "name": "Gine-Bissau"
+    },
+    {
+      "locale": "ru",
+      "name": "Гвинея-Бисау",
+      "aliases": [
+        "Республика Гвинея-Бисау"
+      ]
+    },
+    {
+      "locale": "uk",
+      "name": "Гвінея-Бісау",
+      "aliases": [
+        "Республіка Гвінея-Бісау"
+      ]
+    },
+    {
+      "locale": "pl",
+      "name": "Gwinea Bissau"
+    }
+  ],
+  "states": [
+    {
+      "id": "GW-TO",
+      "name": "Tombali",
+      "stateCode": "TO",
+      "latitude": 11.3632696,
+      "longitude": -14.9856176,
+      "type": "region",
+      "translations": [],
+      "cities": [
+        {
+          "id": 53814,
+          "name": "Catió",
+          "latitude": 11.2825,
+          "longitude": -15.25472,
+          "translations": []
+        },
+        {
+          "id": 53819,
+          "name": "Quebo",
+          "latitude": 11.33333,
+          "longitude": -14.93333,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "GW-CA",
+      "name": "Cacheu",
+      "stateCode": "CA",
+      "latitude": 12.0551416,
+      "longitude": -16.0640179,
+      "type": "region",
+      "translations": [],
+      "cities": [
+        {
+          "id": 53812,
+          "name": "Cacheu",
+          "latitude": 12.27444,
+          "longitude": -16.16528,
+          "translations": []
+        },
+        {
+          "id": 53813,
+          "name": "Canchungo",
+          "latitude": 12.06722,
+          "longitude": -16.03333,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "GW-BM",
+      "name": "Biombo",
+      "stateCode": "BM",
+      "latitude": 11.8529061,
+      "longitude": -15.7351171,
+      "type": "region",
+      "translations": [],
+      "cities": [
+        {
+          "id": 53820,
+          "name": "Quinhámel",
+          "latitude": 11.88694,
+          "longitude": -15.85556,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "GW-QU",
+      "name": "Quinara",
+      "stateCode": "QU",
+      "latitude": 11.795562,
+      "longitude": -15.1726816,
+      "type": "region",
+      "translations": [],
+      "cities": [
+        {
+          "id": 53810,
+          "name": "Buba",
+          "latitude": 11.58889,
+          "longitude": -14.99583,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "GW-S",
+      "name": "Sul",
+      "stateCode": "S",
+      "latitude": -10.2866578,
+      "longitude": 20.7122465,
+      "type": "province",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "GW-N",
+      "name": "Norte",
+      "stateCode": "N",
+      "latitude": 7.8721811,
+      "longitude": 123.8857747,
+      "type": "province",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "GW-OI",
+      "name": "Oio",
+      "stateCode": "OI",
+      "latitude": 12.2760709,
+      "longitude": -15.3131185,
+      "type": "region",
+      "translations": [],
+      "cities": [
+        {
+          "id": 53808,
+          "name": "Bissorã",
+          "latitude": 12.22306,
+          "longitude": -15.4475,
+          "translations": []
+        },
+        {
+          "id": 53816,
+          "name": "Farim",
+          "latitude": 12.48389,
+          "longitude": -15.22167,
+          "translations": []
+        },
+        {
+          "id": 53818,
+          "name": "Mansôa",
+          "latitude": 12.07333,
+          "longitude": -15.31889,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "GW-GA",
+      "name": "Gabú",
+      "stateCode": "GA",
+      "latitude": 11.8962488,
+      "longitude": -14.1001326,
+      "type": "region",
+      "translations": [],
+      "cities": [
+        {
+          "id": 53817,
+          "name": "Gabú",
+          "latitude": 12.28,
+          "longitude": -14.22222,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "GW-BA",
+      "name": "Bafatá",
+      "stateCode": "BA",
+      "latitude": 12.1735243,
+      "longitude": -14.652952,
+      "type": "region",
+      "translations": [],
+      "cities": [
+        {
+          "id": 53807,
+          "name": "Bafatá",
+          "latitude": 12.16583,
+          "longitude": -14.66167,
+          "translations": []
+        },
+        {
+          "id": 53815,
+          "name": "Contuboel Sector",
+          "latitude": 12.555,
+          "longitude": -14.641,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "GW-L",
+      "name": "Leste",
+      "stateCode": "L",
+      "latitude": null,
+      "longitude": null,
+      "type": "province",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "GW-BL",
+      "name": "Bolama",
+      "stateCode": "BL",
+      "latitude": 11.1480591,
+      "longitude": -16.1345705,
+      "type": "region",
+      "translations": [],
+      "cities": [
+        {
+          "id": 53809,
+          "name": "Bolama",
+          "latitude": 11.57694,
+          "longitude": -15.47611,
+          "translations": []
+        },
+        {
+          "id": 53811,
+          "name": "Bubaque",
+          "latitude": 11.28333,
+          "longitude": -15.83333,
+          "translations": []
+        }
+      ]
+    }
+  ]
+}

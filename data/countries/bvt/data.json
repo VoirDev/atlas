@@ -1,0 +1,102 @@
+{
+  "id": "BV",
+  "name": "Bouvet Island",
+  "aliases": [],
+  "nativeName": "Bouvetøya",
+  "iso3": "BVT",
+  "numericCode": "074",
+  "phoneCode": "47",
+  "tld": ".bv",
+  "latitude": -54.43,
+  "longitude": 3.41,
+  "flagId": "bv",
+  "regionId": "antarctica",
+  "subregionId": "antarctica",
+  "currencyIds": [
+    "NOK"
+  ],
+  "timezoneIds": [],
+  "officialLanguageIds": [
+    "no"
+  ],
+  "otherLanguageIds": [],
+  "translations": [
+    {
+      "locale": "ko",
+      "name": "부베섬"
+    },
+    {
+      "locale": "pt",
+      "name": "Ilha Bouvet"
+    },
+    {
+      "locale": "pt-BR",
+      "name": "Ilha Bouvet"
+    },
+    {
+      "locale": "nl",
+      "name": "Bouveteiland",
+      "aliases": [
+        "Bouvet"
+      ]
+    },
+    {
+      "locale": "hr",
+      "name": "Otok Bouvet"
+    },
+    {
+      "locale": "fa",
+      "name": "جزیرهٔ بووه"
+    },
+    {
+      "locale": "de",
+      "name": "Bouvetinsel"
+    },
+    {
+      "locale": "es",
+      "name": "Isla Bouvet"
+    },
+    {
+      "locale": "fr",
+      "name": "Île Bouvet"
+    },
+    {
+      "locale": "ja",
+      "name": "ブーベ島",
+      "aliases": [
+        "ブーヴェ島"
+      ]
+    },
+    {
+      "locale": "it",
+      "name": "Isola Bouvet"
+    },
+    {
+      "locale": "zh-CN",
+      "name": "布韦岛"
+    },
+    {
+      "locale": "tr",
+      "name": "Bouvet Adası"
+    },
+    {
+      "locale": "ru",
+      "name": "о-в Буве",
+      "aliases": [
+        "Остров Буве"
+      ]
+    },
+    {
+      "locale": "uk",
+      "name": "Острів Буве",
+      "aliases": [
+        "Буве"
+      ]
+    },
+    {
+      "locale": "pl",
+      "name": "Wyspa Bouveta"
+    }
+  ],
+  "states": []
+}

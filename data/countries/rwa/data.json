@@ -1,0 +1,262 @@
+{
+  "id": "RW",
+  "name": "Rwanda",
+  "aliases": [
+    "Republic of Rwanda"
+  ],
+  "nativeName": "Rwanda",
+  "iso3": "RWA",
+  "numericCode": "646",
+  "phoneCode": "250",
+  "tld": ".rw",
+  "latitude": -2,
+  "longitude": 30,
+  "flagId": "rw",
+  "regionId": "africa",
+  "subregionId": "eastern-africa",
+  "currencyIds": [
+    "RWF"
+  ],
+  "timezoneIds": [
+    "Africa/Kigali"
+  ],
+  "officialLanguageIds": [
+    "rw",
+    "en",
+    "fr",
+    "sw"
+  ],
+  "otherLanguageIds": [],
+  "translations": [
+    {
+      "locale": "ko",
+      "name": "르완다",
+      "aliases": [
+        "르완다 공화국"
+      ]
+    },
+    {
+      "locale": "pt-BR",
+      "name": "Ruanda"
+    },
+    {
+      "locale": "pt",
+      "name": "Ruanda"
+    },
+    {
+      "locale": "nl",
+      "name": "Rwanda",
+      "aliases": [
+        "Republiek Rwanda"
+      ]
+    },
+    {
+      "locale": "hr",
+      "name": "Ruanda"
+    },
+    {
+      "locale": "fa",
+      "name": "رواندا"
+    },
+    {
+      "locale": "de",
+      "name": "Ruanda",
+      "aliases": [
+        "Rwanda"
+      ]
+    },
+    {
+      "locale": "es",
+      "name": "Ruanda",
+      "aliases": [
+        "República Ruandesa",
+        "Rwanda"
+      ]
+    },
+    {
+      "locale": "fr",
+      "name": "Rwanda",
+      "aliases": [
+        "République Rwandaise"
+      ]
+    },
+    {
+      "locale": "ja",
+      "name": "ルワンダ",
+      "aliases": [
+        "ルワンダ共和国"
+      ]
+    },
+    {
+      "locale": "it",
+      "name": "Ruanda"
+    },
+    {
+      "locale": "zh-CN",
+      "name": "卢旺达"
+    },
+    {
+      "locale": "tr",
+      "name": "Ruanda"
+    },
+    {
+      "locale": "ru",
+      "name": "Руанда",
+      "aliases": [
+        "Республика Руанда"
+      ]
+    },
+    {
+      "locale": "uk",
+      "name": "Руанда",
+      "aliases": [
+        "Республіка Руанда"
+      ]
+    },
+    {
+      "locale": "pl",
+      "name": "Rwanda"
+    }
+  ],
+  "states": [
+    {
+      "id": "RW-05",
+      "name": "Southern",
+      "stateCode": "05",
+      "latitude": null,
+      "longitude": null,
+      "type": "province",
+      "translations": [],
+      "cities": [
+        {
+          "id": 102792,
+          "name": "Butare",
+          "latitude": -2.59667,
+          "longitude": 29.73944,
+          "translations": []
+        },
+        {
+          "id": 102795,
+          "name": "Eglise Catholique Centrale GIKO",
+          "latitude": -1.93653,
+          "longitude": 29.8061,
+          "translations": []
+        },
+        {
+          "id": 102797,
+          "name": "Gitarama",
+          "latitude": -2.07444,
+          "longitude": 29.75667,
+          "translations": []
+        },
+        {
+          "id": 102802,
+          "name": "Nzega",
+          "latitude": -2.479,
+          "longitude": 29.5564,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "RW-04",
+      "name": "Western",
+      "stateCode": "04",
+      "latitude": null,
+      "longitude": null,
+      "type": "province",
+      "translations": [],
+      "cities": [
+        {
+          "id": 102794,
+          "name": "Cyangugu",
+          "latitude": -2.4846,
+          "longitude": 28.9075,
+          "translations": []
+        },
+        {
+          "id": 102796,
+          "name": "Gisenyi",
+          "latitude": -1.70278,
+          "longitude": 29.25639,
+          "translations": []
+        },
+        {
+          "id": 102799,
+          "name": "Kibuye",
+          "latitude": -2.06028,
+          "longitude": 29.34778,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "RW-02",
+      "name": "Eastern",
+      "stateCode": "02",
+      "latitude": null,
+      "longitude": null,
+      "type": "province",
+      "translations": [],
+      "cities": [
+        {
+          "id": 102798,
+          "name": "Kibungo",
+          "latitude": -2.1597,
+          "longitude": 30.5427,
+          "translations": []
+        },
+        {
+          "id": 102803,
+          "name": "Rwamagana",
+          "latitude": -1.9487,
+          "longitude": 30.4347,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "RW-01",
+      "name": "Kigali",
+      "stateCode": "01",
+      "latitude": -1.9440727,
+      "longitude": 30.0618851,
+      "type": "city",
+      "translations": [],
+      "cities": [
+        {
+          "id": 102800,
+          "name": "Kigali",
+          "latitude": -1.94995,
+          "longitude": 30.05885,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "RW-03",
+      "name": "Northern",
+      "stateCode": "03",
+      "latitude": null,
+      "longitude": null,
+      "type": "province",
+      "translations": [],
+      "cities": [
+        {
+          "id": 102793,
+          "name": "Byumba",
+          "latitude": -1.5763,
+          "longitude": 30.0675,
+          "translations": []
+        },
+        {
+          "id": 102801,
+          "name": "Musanze",
+          "latitude": -1.49984,
+          "longitude": 29.63497,
+          "translations": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,404 @@
+{
+  "id": "LR",
+  "name": "Liberia",
+  "aliases": [
+    "Republic of Liberia"
+  ],
+  "nativeName": "Liberia",
+  "iso3": "LBR",
+  "numericCode": "430",
+  "phoneCode": "231",
+  "tld": ".lr",
+  "latitude": 6.5,
+  "longitude": -9.5,
+  "flagId": "lr",
+  "regionId": "africa",
+  "subregionId": "western-africa",
+  "currencyIds": [
+    "LRD"
+  ],
+  "timezoneIds": [
+    "Africa/Monrovia"
+  ],
+  "officialLanguageIds": [
+    "en"
+  ],
+  "otherLanguageIds": [],
+  "translations": [
+    {
+      "locale": "ko",
+      "name": "라이베리아"
+    },
+    {
+      "locale": "pt-BR",
+      "name": "Libéria",
+      "aliases": [
+        "República da Libéria"
+      ]
+    },
+    {
+      "locale": "pt",
+      "name": "Libéria"
+    },
+    {
+      "locale": "nl",
+      "name": "Liberia",
+      "aliases": [
+        "Republiek Liberia"
+      ]
+    },
+    {
+      "locale": "hr",
+      "name": "Liberija"
+    },
+    {
+      "locale": "fa",
+      "name": "لیبریا"
+    },
+    {
+      "locale": "de",
+      "name": "Liberia"
+    },
+    {
+      "locale": "es",
+      "name": "Liberia",
+      "aliases": [
+        "República de Liberia"
+      ]
+    },
+    {
+      "locale": "fr",
+      "name": "Liberia"
+    },
+    {
+      "locale": "ja",
+      "name": "リベリア",
+      "aliases": [
+        "リベリア共和国"
+      ]
+    },
+    {
+      "locale": "it",
+      "name": "Liberia"
+    },
+    {
+      "locale": "zh-CN",
+      "name": "利比里亚"
+    },
+    {
+      "locale": "tr",
+      "name": "Liberya"
+    },
+    {
+      "locale": "ru",
+      "name": "Либерия",
+      "aliases": [
+        "Республика Либерия"
+      ]
+    },
+    {
+      "locale": "uk",
+      "name": "Ліберія",
+      "aliases": [
+        "Республіка Ліберія"
+      ]
+    },
+    {
+      "locale": "pl",
+      "name": "Liberia"
+    }
+  ],
+  "states": [
+    {
+      "id": "LR-MO",
+      "name": "Montserrado",
+      "stateCode": "MO",
+      "latitude": 6.5525815,
+      "longitude": -10.5296115,
+      "type": "county",
+      "translations": [],
+      "cities": [
+        {
+          "id": 66547,
+          "name": "Bensonville",
+          "latitude": 6.44716,
+          "longitude": -10.61283,
+          "translations": []
+        },
+        {
+          "id": 66557,
+          "name": "Monrovia",
+          "latitude": 6.30054,
+          "longitude": -10.7969,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "LR-RI",
+      "name": "River Cess",
+      "stateCode": "RI",
+      "latitude": 5.9025328,
+      "longitude": -9.456155,
+      "type": "county",
+      "translations": [],
+      "cities": [
+        {
+          "id": 66550,
+          "name": "Cestos City",
+          "latitude": 5.45683,
+          "longitude": -9.58167,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "LR-BG",
+      "name": "Bong",
+      "stateCode": "BG",
+      "latitude": 6.8295019,
+      "longitude": -9.3673084,
+      "type": "county",
+      "translations": [],
+      "cities": [
+        {
+          "id": 66553,
+          "name": "Gbarnga",
+          "latitude": 6.99543,
+          "longitude": -9.47122,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "LR-SI",
+      "name": "Sinoe",
+      "stateCode": "SI",
+      "latitude": 5.49871,
+      "longitude": -8.6600586,
+      "type": "county",
+      "translations": [],
+      "cities": [
+        {
+          "id": 66554,
+          "name": "Greenville",
+          "latitude": 5.01133,
+          "longitude": -9.0388,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "LR-CM",
+      "name": "Grand Cape Mount",
+      "stateCode": "CM",
+      "latitude": 7.0467758,
+      "longitude": -11.0711758,
+      "type": "county",
+      "translations": [],
+      "cities": [
+        {
+          "id": 66559,
+          "name": "Robertsport",
+          "latitude": 6.75329,
+          "longitude": -11.3671,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "LR-LO",
+      "name": "Lofa",
+      "stateCode": "LO",
+      "latitude": 8.1911184,
+      "longitude": -9.7232673,
+      "type": "county",
+      "translations": [],
+      "cities": [
+        {
+          "id": 66562,
+          "name": "Voinjama",
+          "latitude": 8.42194,
+          "longitude": -9.74778,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "LR-RG",
+      "name": "River Gee",
+      "stateCode": "RG",
+      "latitude": 5.2604894,
+      "longitude": -7.87216,
+      "type": "county",
+      "translations": [],
+      "cities": [
+        {
+          "id": 66551,
+          "name": "Fish Town",
+          "latitude": 5.19739,
+          "longitude": -7.87579,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "LR-GG",
+      "name": "Grand Gedeh",
+      "stateCode": "GG",
+      "latitude": 5.9222078,
+      "longitude": -8.2212979,
+      "type": "county",
+      "translations": [],
+      "cities": [
+        {
+          "id": 66563,
+          "name": "Zwedru",
+          "latitude": 6.06846,
+          "longitude": -8.13559,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "LR-GB",
+      "name": "Grand Bassa",
+      "stateCode": "GB",
+      "latitude": 6.2308452,
+      "longitude": -9.8124935,
+      "type": "county",
+      "translations": [],
+      "cities": [
+        {
+          "id": 66549,
+          "name": "Buchanan",
+          "latitude": 5.87693,
+          "longitude": -10.04964,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "LR-BM",
+      "name": "Bomi",
+      "stateCode": "BM",
+      "latitude": 6.7562926,
+      "longitude": -10.8451467,
+      "type": "county",
+      "translations": [],
+      "cities": [
+        {
+          "id": 66561,
+          "name": "Tubmanburg",
+          "latitude": 6.87064,
+          "longitude": -10.8211,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "LR-MY",
+      "name": "Maryland",
+      "stateCode": "MY",
+      "latitude": 39.0457549,
+      "longitude": -76.6412712,
+      "type": "county",
+      "translations": [],
+      "cities": [
+        {
+          "id": 66555,
+          "name": "Harper",
+          "latitude": 4.3782,
+          "longitude": -7.71081,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "LR-MG",
+      "name": "Margibi",
+      "stateCode": "MG",
+      "latitude": 6.5151875,
+      "longitude": -10.3048897,
+      "type": "county",
+      "translations": [],
+      "cities": [
+        {
+          "id": 66556,
+          "name": "Kakata",
+          "latitude": 6.53104,
+          "longitude": -10.35368,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "LR-GP",
+      "name": "Gbarpolu",
+      "stateCode": "GP",
+      "latitude": 7.4952637,
+      "longitude": -10.0807298,
+      "type": "county",
+      "translations": [],
+      "cities": [
+        {
+          "id": 66548,
+          "name": "Bopolu",
+          "latitude": 7.06667,
+          "longitude": -10.4875,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "LR-GK",
+      "name": "Grand Kru",
+      "stateCode": "GK",
+      "latitude": 4.7613862,
+      "longitude": -8.2212979,
+      "type": "county",
+      "translations": [],
+      "cities": [
+        {
+          "id": 66546,
+          "name": "Barclayville",
+          "latitude": 4.67443,
+          "longitude": -8.23306,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "LR-NI",
+      "name": "Nimba",
+      "stateCode": "NI",
+      "latitude": 7.6166667,
+      "longitude": -8.4166667,
+      "type": "county",
+      "translations": [],
+      "cities": [
+        {
+          "id": 66552,
+          "name": "Ganta",
+          "latitude": 7.30222,
+          "longitude": -8.53083,
+          "translations": []
+        },
+        {
+          "id": 66558,
+          "name": "New Yekepa",
+          "latitude": 7.57944,
+          "longitude": -8.53778,
+          "translations": []
+        },
+        {
+          "id": 66560,
+          "name": "Sanniquellie",
+          "latitude": 7.36215,
+          "longitude": -8.71326,
+          "translations": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,251 @@
+{
+  "id": "AI",
+  "name": "Anguilla",
+  "aliases": [],
+  "nativeName": "Anguilla",
+  "iso3": "AIA",
+  "numericCode": "660",
+  "phoneCode": "1",
+  "tld": ".ai",
+  "latitude": 18.25,
+  "longitude": -63.16666666,
+  "flagId": "ai",
+  "regionId": "americas",
+  "subregionId": "caribbean",
+  "currencyIds": [
+    "XCD"
+  ],
+  "timezoneIds": [
+    "America/Anguilla"
+  ],
+  "officialLanguageIds": [
+    "en"
+  ],
+  "otherLanguageIds": [],
+  "translations": [
+    {
+      "locale": "ko",
+      "name": "앵귈라"
+    },
+    {
+      "locale": "pt-BR",
+      "name": "Anguila",
+      "aliases": [
+        "Anguilla"
+      ]
+    },
+    {
+      "locale": "pt",
+      "name": "Anguila",
+      "aliases": [
+        "Anguilla"
+      ]
+    },
+    {
+      "locale": "nl",
+      "name": "Anguilla"
+    },
+    {
+      "locale": "hr",
+      "name": "Angvila"
+    },
+    {
+      "locale": "fa",
+      "name": "آنگویلا"
+    },
+    {
+      "locale": "de",
+      "name": "Anguilla"
+    },
+    {
+      "locale": "es",
+      "name": "Anguilla",
+      "aliases": [
+        "Anguila"
+      ]
+    },
+    {
+      "locale": "fr",
+      "name": "Anguilla"
+    },
+    {
+      "locale": "ja",
+      "name": "アンギラ",
+      "aliases": [
+        "アンギラ島"
+      ]
+    },
+    {
+      "locale": "it",
+      "name": "Anguilla"
+    },
+    {
+      "locale": "zh-CN",
+      "name": "安圭拉",
+      "aliases": [
+        "安圭拉岛"
+      ]
+    },
+    {
+      "locale": "tr",
+      "name": "Anguilla"
+    },
+    {
+      "locale": "ru",
+      "name": "Ангилья",
+      "aliases": [
+        "Ангуилла"
+      ]
+    },
+    {
+      "locale": "uk",
+      "name": "Ангілья"
+    },
+    {
+      "locale": "pl",
+      "name": "Anguilla"
+    }
+  ],
+  "states": [
+    {
+      "id": "AI-BLOWING-POINT",
+      "name": "Blowing Point",
+      "stateCode": null,
+      "latitude": 18.1765553,
+      "longitude": -63.1021296,
+      "type": "district",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "AI-EAST-END",
+      "name": "East End",
+      "stateCode": null,
+      "latitude": 18.2356173,
+      "longitude": -63.0149715,
+      "type": "district",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "AI-GEORGE-HILL",
+      "name": "George Hill",
+      "stateCode": null,
+      "latitude": 18.1997811,
+      "longitude": -63.0776114,
+      "type": "district",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "AI-ISLAND-HARBOUR",
+      "name": "Island Harbour",
+      "stateCode": null,
+      "latitude": 18.2552125,
+      "longitude": -63.014059,
+      "type": "district",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "AI-NORTH-HILL",
+      "name": "North Hill",
+      "stateCode": null,
+      "latitude": 18.2050863,
+      "longitude": -63.0858457,
+      "type": "district",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "AI-NORTH-SIDE",
+      "name": "North Side",
+      "stateCode": null,
+      "latitude": 18.2300544,
+      "longitude": -63.051889,
+      "type": "district",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "AI-SANDY-GROUND",
+      "name": "Sandy Ground",
+      "stateCode": null,
+      "latitude": 18.2018551,
+      "longitude": -63.0973471,
+      "type": "district",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "AI-SANDY-HILL",
+      "name": "Sandy Hill",
+      "stateCode": null,
+      "latitude": 18.218921,
+      "longitude": -63.0129916,
+      "type": "district",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "AI-SOUTH-HILL",
+      "name": "South Hill",
+      "stateCode": null,
+      "latitude": 18.1892475,
+      "longitude": -63.0976367,
+      "type": "district",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "AI-STONEY-GROUND",
+      "name": "Stoney Ground",
+      "stateCode": null,
+      "latitude": 18.2179101,
+      "longitude": -63.0496986,
+      "type": "district",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "AI-FARRINGTON",
+      "name": "The Farrington",
+      "stateCode": null,
+      "latitude": 18.2134701,
+      "longitude": -63.0272162,
+      "type": "district",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "AI-QUARTER",
+      "name": "The Quarter",
+      "stateCode": null,
+      "latitude": 18.2145334,
+      "longitude": -63.0564489,
+      "type": "district",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "AI-VALLEY",
+      "name": "The Valley",
+      "stateCode": null,
+      "latitude": 18.2152166,
+      "longitude": -63.0700628,
+      "type": "district",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "AI-WEST-END",
+      "name": "West End",
+      "stateCode": null,
+      "latitude": 18.1715394,
+      "longitude": -63.1719127,
+      "type": "district",
+      "translations": [],
+      "cities": []
+    }
+  ]
+}

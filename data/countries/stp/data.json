@@ -1,0 +1,184 @@
+{
+  "id": "ST",
+  "name": "São Tomé and Príncipe",
+  "aliases": [
+    "São Tomé & Príncipe",
+    "Democratic Republic of São Tomé and Príncipe"
+  ],
+  "nativeName": "São Tomé e Príncipe",
+  "iso3": "STP",
+  "numericCode": "678",
+  "phoneCode": "239",
+  "tld": ".st",
+  "latitude": 1,
+  "longitude": 7,
+  "flagId": "st",
+  "regionId": "africa",
+  "subregionId": "middle-africa",
+  "currencyIds": [
+    "STN"
+  ],
+  "timezoneIds": [
+    "Africa/Sao_Tome"
+  ],
+  "officialLanguageIds": [
+    "pt"
+  ],
+  "otherLanguageIds": [],
+  "translations": [
+    {
+      "locale": "ko",
+      "name": "상투메 프린시페"
+    },
+    {
+      "locale": "pt-BR",
+      "name": "São Tomé e Príncipe"
+    },
+    {
+      "locale": "pt",
+      "name": "São Tomé e Príncipe",
+      "aliases": [
+        "República Democrática de São Tomé e Príncipe"
+      ]
+    },
+    {
+      "locale": "nl",
+      "name": "Sao Tomé en Principe",
+      "aliases": [
+        "Democratische Republiek Sao Tomé en Principe"
+      ]
+    },
+    {
+      "locale": "hr",
+      "name": "Sveti Toma i Princip"
+    },
+    {
+      "locale": "fa",
+      "name": "سائوتومه و پرینسیپ",
+      "aliases": [
+        "جمهوری دموکراتیک سائوتومه و پرینسیپ"
+      ]
+    },
+    {
+      "locale": "de",
+      "name": "São Tomé und Príncipe",
+      "aliases": [
+        "Demokratische Republik São Tomé und Príncipe"
+      ]
+    },
+    {
+      "locale": "es",
+      "name": "Santo Tomé y Príncipe",
+      "aliases": [
+        "República Democrática de Santo Tomé y Príncipe"
+      ]
+    },
+    {
+      "locale": "fr",
+      "name": "Sao Tomé-et-Principe",
+      "aliases": [
+        "São Tomé e Príncipe"
+      ]
+    },
+    {
+      "locale": "ja",
+      "name": "サントメ・プリンシペ",
+      "aliases": [
+        "サントメ・プリンシペ民主共和国"
+      ]
+    },
+    {
+      "locale": "it",
+      "name": "São Tomé e Príncipe"
+    },
+    {
+      "locale": "zh-CN",
+      "name": "圣多美和普林西比",
+      "aliases": [
+        "圣多美和普林西比民主共和国",
+        "圣普"
+      ]
+    },
+    {
+      "locale": "tr",
+      "name": "Sao Tome ve Principe"
+    },
+    {
+      "locale": "ru",
+      "name": "Сан-Томе и Принсипи",
+      "aliases": [
+        "Демократическая Республика Сан-Томе и Принсипи"
+      ]
+    },
+    {
+      "locale": "uk",
+      "name": "Сан-Томе і Принсіпі",
+      "aliases": [
+        "Демократична Республіка Сан-Томе і Принсіпі"
+      ]
+    },
+    {
+      "locale": "pl",
+      "name": "Wyspy Świętego Tomasza i Książęca"
+    }
+  ],
+  "states": [
+    {
+      "id": "ST-P",
+      "name": "Príncipe",
+      "stateCode": "P",
+      "latitude": 1.6139381,
+      "longitude": 7.4056928,
+      "type": "province",
+      "translations": [],
+      "cities": [
+        {
+          "id": 104837,
+          "name": "Santo António",
+          "latitude": 1.63943,
+          "longitude": 7.41951,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "ST-S",
+      "name": "São Tomé",
+      "stateCode": "S",
+      "latitude": 0.3301924,
+      "longitude": 6.733343,
+      "type": "province",
+      "translations": [],
+      "cities": [
+        {
+          "id": 104835,
+          "name": "Cantagalo District",
+          "latitude": 0.21667,
+          "longitude": 6.7,
+          "translations": []
+        },
+        {
+          "id": 104836,
+          "name": "Caué District",
+          "latitude": 0.13415,
+          "longitude": 6.63825,
+          "translations": []
+        },
+        {
+          "id": 104838,
+          "name": "São Tomé",
+          "latitude": 0.33654,
+          "longitude": 6.72732,
+          "translations": []
+        },
+        {
+          "id": 104839,
+          "name": "Trindade",
+          "latitude": 0.29667,
+          "longitude": 6.68139,
+          "translations": []
+        }
+      ]
+    }
+  ]
+}

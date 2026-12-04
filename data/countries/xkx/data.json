@@ -1,0 +1,197 @@
+{
+  "id": "XK",
+  "name": "Kosovo",
+  "aliases": [
+    "Republic of Kosovo"
+  ],
+  "nativeName": "Republika e Kosovës",
+  "iso3": "XKX",
+  "numericCode": "926",
+  "phoneCode": "383",
+  "tld": ".xk",
+  "latitude": 42.5612909,
+  "longitude": 20.3403035,
+  "flagId": "xk",
+  "regionId": "europe",
+  "subregionId": "eastern-europe",
+  "currencyIds": [
+    "EUR"
+  ],
+  "timezoneIds": [
+    "Europe/Belgrade"
+  ],
+  "officialLanguageIds": [
+    "sq",
+    "sr"
+  ],
+  "otherLanguageIds": [],
+  "translations": [
+    {
+      "locale": "ko",
+      "name": "코소보",
+      "aliases": [
+        "코소보 공화국"
+      ]
+    },
+    {
+      "locale": "zh-CN",
+      "name": "科索沃"
+    },
+    {
+      "locale": "tr",
+      "name": "Kosova"
+    },
+    {
+      "locale": "ru",
+      "name": "Косово",
+      "aliases": [
+        "Республика Косово"
+      ]
+    },
+    {
+      "locale": "uk",
+      "name": "Косово",
+      "aliases": [
+        "Республіка Косово"
+      ]
+    },
+    {
+      "locale": "pl",
+      "name": "Kosowo",
+      "aliases": [
+        "Republika Kosowa"
+      ]
+    },
+    {
+      "locale": "pt-BR",
+      "name": "Kosovo",
+      "aliases": [
+        "República do Kosovo"
+      ]
+    },
+    {
+      "locale": "pt",
+      "name": "Kosovo",
+      "aliases": [
+        "República do Kosovo"
+      ]
+    },
+    {
+      "locale": "nl",
+      "name": "Kosovo",
+      "aliases": [
+        "Republiek Kosovo"
+      ]
+    },
+    {
+      "locale": "hr",
+      "name": "Kosovo"
+    },
+    {
+      "locale": "fa",
+      "name": "کوزوو"
+    },
+    {
+      "locale": "de",
+      "name": "Kosovo",
+      "aliases": [
+        "Republik Kosovo"
+      ]
+    },
+    {
+      "locale": "es",
+      "name": "Kosovo"
+    },
+    {
+      "locale": "fr",
+      "name": "Kosovo",
+      "aliases": [
+        "Kossovo"
+      ]
+    },
+    {
+      "locale": "ja",
+      "name": "コソボ",
+      "aliases": [
+        "コソボ共和国",
+        "コソヴォ共和国"
+      ]
+    },
+    {
+      "locale": "it",
+      "name": "Kosovo"
+    }
+  ],
+  "states": [
+    {
+      "id": "XK-XUF",
+      "name": "Ferizaj",
+      "stateCode": "XUF",
+      "latitude": 42.3701844,
+      "longitude": 21.1483281,
+      "type": "district",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "XK-XDG",
+      "name": "Gjakove",
+      "stateCode": "XDG",
+      "latitude": 42.4375756,
+      "longitude": 20.3785438,
+      "type": "district",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "XK-XGJ",
+      "name": "Gjilan",
+      "stateCode": "XGJ",
+      "latitude": 42.4635206,
+      "longitude": 21.4694011,
+      "type": "district",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "XK-XKM",
+      "name": "Mitrovica",
+      "stateCode": "XKM",
+      "latitude": 42.8913909,
+      "longitude": 20.8659995,
+      "type": "district",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "XK-XPI",
+      "name": "Pristina",
+      "stateCode": "XPI",
+      "latitude": 42.6629138,
+      "longitude": 21.1655028,
+      "type": "district",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "XK-PEJ",
+      "name": "Peja",
+      "stateCode": "PEJ",
+      "latitude": 42.7031709,
+      "longitude": 20.0616855,
+      "type": "district",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "XK-PRI",
+      "name": "Prizren",
+      "stateCode": "PRI",
+      "latitude": 42.2324565,
+      "longitude": 20.4039366,
+      "type": "district",
+      "translations": [],
+      "cities": []
+    }
+  ]
+}

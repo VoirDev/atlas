@@ -1,0 +1,3 @@
+dev.voir.atlas.spring.AtlasAutoConfiguration
+dev.voir.atlas.spring.AtlasCatalogAutoConfiguration
+dev.voir.atlas.spring.AtlasAssetsAutoConfiguration

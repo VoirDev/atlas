@@ -1,0 +1,141 @@
+{
+  "id": "GG",
+  "name": "Guernsey",
+  "aliases": [
+    "Bailiwick of Guernsey"
+  ],
+  "nativeName": "Guernsey",
+  "iso3": "GGY",
+  "numericCode": "831",
+  "phoneCode": "44",
+  "tld": ".gg",
+  "latitude": 49.46666666,
+  "longitude": -2.58333333,
+  "flagId": "gg",
+  "regionId": "europe",
+  "subregionId": "northern-europe",
+  "currencyIds": [
+    "GBP"
+  ],
+  "timezoneIds": [
+    "Europe/Guernsey"
+  ],
+  "officialLanguageIds": [
+    "en",
+    "fr"
+  ],
+  "otherLanguageIds": [],
+  "translations": [
+    {
+      "locale": "ko",
+      "name": "건지",
+      "aliases": [
+        "건지 행정관 관할구"
+      ]
+    },
+    {
+      "locale": "pt-BR",
+      "name": "Guernsey"
+    },
+    {
+      "locale": "pt",
+      "name": "Guernsey",
+      "aliases": [
+        "Guernesey",
+        "Bailiado de Guernsey",
+        "Guernesei",
+        "Guérnsei"
+      ]
+    },
+    {
+      "locale": "nl",
+      "name": "Guernsey",
+      "aliases": [
+        "Baljuwschap Guernsey",
+        "Baljuwschap van Guernsey"
+      ]
+    },
+    {
+      "locale": "hr",
+      "name": "Guernsey"
+    },
+    {
+      "locale": "fa",
+      "name": "گرنزی",
+      "aliases": [
+        "گرنسی"
+      ]
+    },
+    {
+      "locale": "de",
+      "name": "Guernsey",
+      "aliases": [
+        "Vogtei Guernsey"
+      ]
+    },
+    {
+      "locale": "es",
+      "name": "Guernesey",
+      "aliases": [
+        "Guernsey",
+        "Bailía de Guernsey",
+        "Bailiazgo de Guernsey"
+      ]
+    },
+    {
+      "locale": "fr",
+      "name": "Guernesey"
+    },
+    {
+      "locale": "ja",
+      "name": "ガーンジー",
+      "aliases": [
+        "ガーンジー島",
+        "ガンジー島"
+      ]
+    },
+    {
+      "locale": "it",
+      "name": "Guernsey",
+      "aliases": [
+        "Baliato di Guernsey"
+      ]
+    },
+    {
+      "locale": "zh-CN",
+      "name": "根西岛",
+      "aliases": [
+        "根西",
+        "格恩西岛"
+      ]
+    },
+    {
+      "locale": "tr",
+      "name": "Guernsey",
+      "aliases": [
+        "Guernsey Kraliyet Muhafızlığı"
+      ]
+    },
+    {
+      "locale": "ru",
+      "name": "Гернси",
+      "aliases": [
+        "Гернсей",
+        "Бейлвик Гернси"
+      ]
+    },
+    {
+      "locale": "uk",
+      "name": "Гернсі"
+    },
+    {
+      "locale": "pl",
+      "name": "Guernsey",
+      "aliases": [
+        "Baliwat Guernsey",
+        "Wyspa Guernsey"
+      ]
+    }
+  ],
+  "states": []
+}

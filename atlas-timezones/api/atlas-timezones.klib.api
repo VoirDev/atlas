@@ -1,0 +1,46 @@
+// Klib ABI Dump
+// Targets: [iosArm64, iosSimulatorArm64, js, wasmJs]
+// Rendering settings:
+// - Signature version: 2
+// - Show manifest properties: true
+// - Show declarations: true
+
+// Library unique name: <dev.voir.atlas:atlas-timezones>
+final class dev.voir.atlas.timezones/Timezone { // dev.voir.atlas.timezones/Timezone|null[0]
+    final val abbreviation // dev.voir.atlas.timezones/Timezone.abbreviation|{}abbreviation[0]
+        final fun <get-abbreviation>(): kotlin/String // dev.voir.atlas.timezones/Timezone.abbreviation.<get-abbreviation>|<get-abbreviation>(){}[0]
+    final val exemplarCity // dev.voir.atlas.timezones/Timezone.exemplarCity|{}exemplarCity[0]
+        final fun <get-exemplarCity>(): kotlin/String // dev.voir.atlas.timezones/Timezone.exemplarCity.<get-exemplarCity>|<get-exemplarCity>(){}[0]
+    final val id // dev.voir.atlas.timezones/Timezone.id|{}id[0]
+        final fun <get-id>(): dev.voir.atlas/TimezoneId // dev.voir.atlas.timezones/Timezone.id.<get-id>|<get-id>(){}[0]
+    final val name // dev.voir.atlas.timezones/Timezone.name|{}name[0]
+        final fun <get-name>(): dev.voir.atlas/LocalizedName // dev.voir.atlas.timezones/Timezone.name.<get-name>|<get-name>(){}[0]
+    final val utcOffset // dev.voir.atlas.timezones/Timezone.utcOffset|{}utcOffset[0]
+        final fun <get-utcOffset>(): kotlin.time/Duration // dev.voir.atlas.timezones/Timezone.utcOffset.<get-utcOffset>|<get-utcOffset>(){}[0]
+    final val utcOffsetName // dev.voir.atlas.timezones/Timezone.utcOffsetName|{}utcOffsetName[0]
+        final fun <get-utcOffsetName>(): kotlin/String // dev.voir.atlas.timezones/Timezone.utcOffsetName.<get-utcOffsetName>|<get-utcOffsetName>(){}[0]
+
+    final fun toString(): kotlin/String // dev.voir.atlas.timezones/Timezone.toString|toString(){}[0]
+}
+
+final class dev.voir.atlas.timezones/TimezoneCatalog { // dev.voir.atlas.timezones/TimezoneCatalog|null[0]
+    final val all // dev.voir.atlas.timezones/TimezoneCatalog.all|{}all[0]
+        final fun <get-all>(): kotlin.collections/List<dev.voir.atlas.timezones/Timezone> // dev.voir.atlas.timezones/TimezoneCatalog.all.<get-all>|<get-all>(){}[0]
+
+    final fun get(dev.voir.atlas/TimezoneId): dev.voir.atlas.timezones/Timezone? // dev.voir.atlas.timezones/TimezoneCatalog.get|get(dev.voir.atlas.TimezoneId){}[0]
+    final fun get(kotlin/String): dev.voir.atlas.timezones/Timezone? // dev.voir.atlas.timezones/TimezoneCatalog.get|get(kotlin.String){}[0]
+    final fun search(kotlin/String, kotlin/Int? = ...): kotlin.collections/List<dev.voir.atlas.timezones/Timezone> // dev.voir.atlas.timezones/TimezoneCatalog.search|search(kotlin.String;kotlin.Int?){}[0]
+    final fun sortedByName(kotlin/String? = ...): kotlin.collections/List<dev.voir.atlas.timezones/Timezone> // dev.voir.atlas.timezones/TimezoneCatalog.sortedByName|sortedByName(kotlin.String?){}[0]
+}
+
+final object dev.voir.atlas.timezones/Timezones : dev.voir.atlas/Dataset<dev.voir.atlas.timezones/TimezoneCatalog>, dev.voir.atlas/DatasetInstallation<dev.voir.atlas.timezones/TimezoneCatalog> { // dev.voir.atlas.timezones/Timezones|null[0]
+    final val dataset // dev.voir.atlas.timezones/Timezones.dataset|{}dataset[0]
+        final fun <get-dataset>(): dev.voir.atlas/Dataset<dev.voir.atlas.timezones/TimezoneCatalog> // dev.voir.atlas.timezones/Timezones.dataset.<get-dataset>|<get-dataset>(){}[0]
+    final val name // dev.voir.atlas.timezones/Timezones.name|{}name[0]
+        final fun <get-name>(): kotlin/String // dev.voir.atlas.timezones/Timezones.name.<get-name>|<get-name>(){}[0]
+
+    final fun load(dev.voir.atlas/DatasetContext): dev.voir.atlas.timezones/TimezoneCatalog // dev.voir.atlas.timezones/Timezones.load|load(dev.voir.atlas.DatasetContext){}[0]
+}
+
+final val dev.voir.atlas.timezones/timezones // dev.voir.atlas.timezones/timezones|@dev.voir.atlas.Atlas{}timezones[0]
+    final fun (dev.voir.atlas/Atlas).<get-timezones>(): dev.voir.atlas.timezones/TimezoneCatalog // dev.voir.atlas.timezones/timezones.<get-timezones>|<get-timezones>@dev.voir.atlas.Atlas(){}[0]

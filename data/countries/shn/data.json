@@ -1,0 +1,172 @@
+{
+  "id": "SH",
+  "name": "Saint Helena",
+  "aliases": [
+    "St. Helena",
+    "Saint Helena, Ascension and Tristan da Cunha",
+    "Saint Helena and Dependencies"
+  ],
+  "nativeName": "Saint Helena",
+  "iso3": "SHN",
+  "numericCode": "654",
+  "phoneCode": "290",
+  "tld": ".sh",
+  "latitude": -15.95,
+  "longitude": -5.7,
+  "flagId": "sh",
+  "regionId": "africa",
+  "subregionId": "western-africa",
+  "currencyIds": [
+    "SHP"
+  ],
+  "timezoneIds": [
+    "Atlantic/St_Helena"
+  ],
+  "officialLanguageIds": [
+    "en"
+  ],
+  "otherLanguageIds": [],
+  "translations": [
+    {
+      "locale": "ko",
+      "name": "세인트헬레나",
+      "aliases": [
+        "세인트헬레나 어센션 트리스탄다쿠냐",
+        "세인트헬레나 및 속령"
+      ]
+    },
+    {
+      "locale": "pt-BR",
+      "name": "Santa Helena",
+      "aliases": [
+        "Santa Helena, Ascensão e Tristão da Cunha"
+      ]
+    },
+    {
+      "locale": "pt",
+      "name": "Santa Helena",
+      "aliases": [
+        "Santa Helena, Ascensão e Tristão da Cunha",
+        "Santa Helena e Dependências"
+      ]
+    },
+    {
+      "locale": "nl",
+      "name": "Sint-Helena",
+      "aliases": [
+        "Sint-Helena, Ascension en Tristan da Cunha"
+      ]
+    },
+    {
+      "locale": "hr",
+      "name": "Sveta Helena",
+      "aliases": [
+        "Sveta Helena, Ascension i Tristan da Cunha"
+      ]
+    },
+    {
+      "locale": "fa",
+      "name": "سنت هلن",
+      "aliases": [
+        "سنت هلنا، اسنشن و تریستان دا کونا"
+      ]
+    },
+    {
+      "locale": "de",
+      "name": "Sankt Helena",
+      "aliases": [
+        "St. Helena",
+        "St. Helena, Ascension und Tristan da Cunha"
+      ]
+    },
+    {
+      "locale": "es",
+      "name": "Santa Elena",
+      "aliases": [
+        "Santa Elena, Ascensión y Tristán de Acuña"
+      ]
+    },
+    {
+      "locale": "fr",
+      "name": "Sainte-Hélène",
+      "aliases": [
+        "Sainte-Hélène, Ascension et Tristan da Cunha",
+        "Sainte-Hélène et ses dépendances"
+      ]
+    },
+    {
+      "locale": "ja",
+      "name": "セントヘレナ",
+      "aliases": [
+        "セントヘレナ・アセンションおよびトリスタンダクーニャ"
+      ]
+    },
+    {
+      "locale": "it",
+      "name": "Sant'Elena",
+      "aliases": [
+        "Sant'Elena, Ascensione e Tristan da Cunha",
+        "Sant'Elena e dipendenze"
+      ]
+    },
+    {
+      "locale": "zh-CN",
+      "name": "圣赫勒拿",
+      "aliases": [
+        "圣赫勒拿、阿森松和特里斯坦-达库尼亚"
+      ]
+    },
+    {
+      "locale": "tr",
+      "name": "Saint Helena",
+      "aliases": [
+        "Saint Helena, Ascension ve Tristan da Cunha"
+      ]
+    },
+    {
+      "locale": "ru",
+      "name": "Остров Святой Елены",
+      "aliases": [
+        "о-в Св. Елены",
+        "Острова Святой Елены, Вознесения и Тристан-да-Кунья"
+      ]
+    },
+    {
+      "locale": "uk",
+      "name": "Острів Святої Єлени",
+      "aliases": [
+        "Острови Святої Єлени, Вознесіння і Тристан-да-Кунья"
+      ]
+    },
+    {
+      "locale": "pl",
+      "name": "Święta Helena",
+      "aliases": [
+        "Wyspa Świętej Heleny",
+        "Święta Helena i Dependencje"
+      ]
+    }
+  ],
+  "states": [
+    {
+      "id": "SH-AC",
+      "name": "Ascension Island",
+      "stateCode": "AC",
+      "latitude": -7.9467166,
+      "longitude": -14.3559158,
+      "type": "unitary authority",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "SH-HL",
+      "name": "Saint Helena",
+      "stateCode": "HL",
+      "latitude": -15.9650104,
+      "longitude": -5.7089241,
+      "type": "unitary authority",
+      "translations": [],
+      "cities": []
+    }
+  ]
+}

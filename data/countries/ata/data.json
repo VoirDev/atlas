@@ -1,0 +1,126 @@
+{
+  "id": "AQ",
+  "name": "Antarctica",
+  "aliases": [],
+  "nativeName": "Antarctica",
+  "iso3": "ATA",
+  "numericCode": "010",
+  "phoneCode": "672",
+  "tld": ".aq",
+  "latitude": -75.25,
+  "longitude": -0.07,
+  "flagId": "aq",
+  "regionId": "antarctica",
+  "subregionId": "antarctica",
+  "currencyIds": [],
+  "timezoneIds": [
+    "Antarctica/Casey",
+    "Antarctica/Davis",
+    "Antarctica/DumontDUrville",
+    "Antarctica/Mawson",
+    "Antarctica/McMurdo",
+    "Antarctica/Palmer",
+    "Antarctica/Rothera",
+    "Antarctica/Syowa",
+    "Antarctica/Troll",
+    "Antarctica/Vostok"
+  ],
+  "officialLanguageIds": [],
+  "otherLanguageIds": [
+    "en",
+    "fr",
+    "ru",
+    "es"
+  ],
+  "translations": [
+    {
+      "locale": "ko",
+      "name": "남극 대륙"
+    },
+    {
+      "locale": "pt",
+      "name": "Antártida"
+    },
+    {
+      "locale": "pt-BR",
+      "name": "Antártida",
+      "aliases": [
+        "Antártica"
+      ]
+    },
+    {
+      "locale": "nl",
+      "name": "Antarctica"
+    },
+    {
+      "locale": "hr",
+      "name": "Antarktika",
+      "aliases": [
+        "Antarktik"
+      ]
+    },
+    {
+      "locale": "fa",
+      "name": "جنوبگان",
+      "aliases": [
+        "قاره جنوبگان"
+      ]
+    },
+    {
+      "locale": "de",
+      "name": "Antarktis",
+      "aliases": [
+        "Antarktika"
+      ]
+    },
+    {
+      "locale": "es",
+      "name": "Antártida",
+      "aliases": [
+        "Antártica"
+      ]
+    },
+    {
+      "locale": "fr",
+      "name": "Antarctique"
+    },
+    {
+      "locale": "ja",
+      "name": "南極",
+      "aliases": [
+        "南極大陸"
+      ]
+    },
+    {
+      "locale": "it",
+      "name": "Antartide"
+    },
+    {
+      "locale": "zh-CN",
+      "name": "南极洲"
+    },
+    {
+      "locale": "tr",
+      "name": "Antarktika",
+      "aliases": [
+        "Antarktika kıtası"
+      ]
+    },
+    {
+      "locale": "ru",
+      "name": "Антарктида"
+    },
+    {
+      "locale": "uk",
+      "name": "Антарктика",
+      "aliases": [
+        "Антарктида"
+      ]
+    },
+    {
+      "locale": "pl",
+      "name": "Antarktyda"
+    }
+  ],
+  "states": []
+}

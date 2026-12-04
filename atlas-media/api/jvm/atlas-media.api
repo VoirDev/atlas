@@ -1,0 +1,98 @@
+public final class dev/voir/atlas/media/Flag {
+	public final fun getCaption ()Ljava/lang/String;
+	public final fun getEmoji ()Ljava/lang/String;
+	public final fun getId-LvvaHsw ()Ljava/lang/String;
+	public final fun getSquare ()Ldev/voir/atlas/media/MediaAsset;
+	public final fun getWide ()Ldev/voir/atlas/media/MediaAsset;
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/voir/atlas/media/FlagCatalog {
+	public final fun get (Ljava/lang/String;)Ldev/voir/atlas/media/Flag;
+	public final fun get-Eb-6_CE (Ljava/lang/String;)Ldev/voir/atlas/media/Flag;
+	public final fun getAll ()Ljava/util/List;
+	public final fun search (Ljava/lang/String;Ljava/lang/Integer;)Ljava/util/List;
+	public static synthetic fun search$default (Ldev/voir/atlas/media/FlagCatalog;Ljava/lang/String;Ljava/lang/Integer;ILjava/lang/Object;)Ljava/util/List;
+}
+
+public final class dev/voir/atlas/media/Flags : dev/voir/atlas/Dataset, dev/voir/atlas/DatasetInstallation {
+	public static final field INSTANCE Ldev/voir/atlas/media/Flags;
+	public fun getDataset ()Ldev/voir/atlas/Dataset;
+	public fun getName ()Ljava/lang/String;
+	public fun load (Ldev/voir/atlas/DatasetContext;)Ldev/voir/atlas/media/FlagCatalog;
+	public synthetic fun load (Ldev/voir/atlas/DatasetContext;)Ljava/lang/Object;
+}
+
+public final class dev/voir/atlas/media/FlagsKt {
+	public static final fun getFlags (Ldev/voir/atlas/Atlas;)Ldev/voir/atlas/media/FlagCatalog;
+}
+
+public final class dev/voir/atlas/media/ImageAspectRatio : java/lang/Enum {
+	public static final field SQUARE Ldev/voir/atlas/media/ImageAspectRatio;
+	public static final field WIDE Ldev/voir/atlas/media/ImageAspectRatio;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Ldev/voir/atlas/media/ImageAspectRatio;
+	public static fun values ()[Ldev/voir/atlas/media/ImageAspectRatio;
+}
+
+public final class dev/voir/atlas/media/ImageFile {
+	public final fun getFormat ()Ldev/voir/atlas/media/ImageFormat;
+	public final fun getHeight ()Ljava/lang/Integer;
+	public final fun getPath ()Ljava/lang/String;
+	public final fun getUrl ()Ljava/lang/String;
+	public final fun getWidth ()Ljava/lang/Integer;
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/voir/atlas/media/ImageFormat : java/lang/Enum {
+	public static final field JPG Ldev/voir/atlas/media/ImageFormat;
+	public static final field PNG Ldev/voir/atlas/media/ImageFormat;
+	public static final field SVG Ldev/voir/atlas/media/ImageFormat;
+	public static final field WEBP Ldev/voir/atlas/media/ImageFormat;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Ldev/voir/atlas/media/ImageFormat;
+	public static fun values ()[Ldev/voir/atlas/media/ImageFormat;
+}
+
+public final class dev/voir/atlas/media/ImageSize : java/lang/Enum {
+	public static final field LG Ldev/voir/atlas/media/ImageSize;
+	public static final field MD Ldev/voir/atlas/media/ImageSize;
+	public static final field SM Ldev/voir/atlas/media/ImageSize;
+	public static final field XL Ldev/voir/atlas/media/ImageSize;
+	public static final field XS Ldev/voir/atlas/media/ImageSize;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public final fun getPixels ()I
+	public static fun valueOf (Ljava/lang/String;)Ldev/voir/atlas/media/ImageSize;
+	public static fun values ()[Ldev/voir/atlas/media/ImageSize;
+}
+
+public final class dev/voir/atlas/media/MediaAsset {
+	public final fun file (Ldev/voir/atlas/media/ImageFormat;Ldev/voir/atlas/media/ImageSize;)Ldev/voir/atlas/media/ImageFile;
+	public static synthetic fun file$default (Ldev/voir/atlas/media/MediaAsset;Ldev/voir/atlas/media/ImageFormat;Ldev/voir/atlas/media/ImageSize;ILjava/lang/Object;)Ldev/voir/atlas/media/ImageFile;
+	public final fun getAspectRatio ()Ldev/voir/atlas/media/ImageAspectRatio;
+	public final fun getDescription ()Ljava/lang/String;
+	public final fun getFiles ()Ljava/util/List;
+	public final fun getId-C97G4as ()Ljava/lang/String;
+	public final fun getKey ()Ljava/lang/String;
+	public final fun getSvg ()Ldev/voir/atlas/media/ImageFile;
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/voir/atlas/media/MediaAssetCatalog {
+	public final fun get (Ljava/lang/String;)Ldev/voir/atlas/media/MediaAsset;
+	public final fun get-b55KHdg (Ljava/lang/String;)Ldev/voir/atlas/media/MediaAsset;
+	public final fun getAll ()Ljava/util/List;
+}
+
+public final class dev/voir/atlas/media/MediaAssets : dev/voir/atlas/Dataset, dev/voir/atlas/DatasetInstallation {
+	public static final field INSTANCE Ldev/voir/atlas/media/MediaAssets;
+	public fun getDataset ()Ldev/voir/atlas/Dataset;
+	public fun getName ()Ljava/lang/String;
+	public fun load (Ldev/voir/atlas/DatasetContext;)Ldev/voir/atlas/media/MediaAssetCatalog;
+	public synthetic fun load (Ldev/voir/atlas/DatasetContext;)Ljava/lang/Object;
+}
+
+public final class dev/voir/atlas/media/MediaAssetsKt {
+	public static final fun getMediaAssets (Ldev/voir/atlas/Atlas;)Ldev/voir/atlas/media/MediaAssetCatalog;
+}
+

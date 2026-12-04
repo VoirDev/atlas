@@ -1,0 +1,108 @@
+{
+  "id": "RE",
+  "name": "Réunion",
+  "aliases": [
+    "La Réunion",
+    "Reunion Island"
+  ],
+  "nativeName": "La Réunion",
+  "iso3": "REU",
+  "numericCode": "638",
+  "phoneCode": "262",
+  "tld": ".re",
+  "latitude": -21.15,
+  "longitude": 55.5,
+  "flagId": "re",
+  "regionId": "africa",
+  "subregionId": "eastern-africa",
+  "currencyIds": [
+    "EUR"
+  ],
+  "timezoneIds": [
+    "Indian/Reunion"
+  ],
+  "officialLanguageIds": [
+    "fr"
+  ],
+  "otherLanguageIds": [],
+  "translations": [
+    {
+      "locale": "ko",
+      "name": "레위니옹"
+    },
+    {
+      "locale": "pt-BR",
+      "name": "Reunião"
+    },
+    {
+      "locale": "pt",
+      "name": "Reunião"
+    },
+    {
+      "locale": "nl",
+      "name": "Réunion"
+    },
+    {
+      "locale": "hr",
+      "name": "Réunion"
+    },
+    {
+      "locale": "fa",
+      "name": "رئونیون"
+    },
+    {
+      "locale": "de",
+      "name": "Réunion"
+    },
+    {
+      "locale": "es",
+      "name": "Reunión"
+    },
+    {
+      "locale": "fr",
+      "name": "Réunion",
+      "aliases": [
+        "Île de la Réunion",
+        "La Réunion",
+        "Région Réunion"
+      ]
+    },
+    {
+      "locale": "ja",
+      "name": "レユニオン"
+    },
+    {
+      "locale": "it",
+      "name": "Riunione",
+      "aliases": [
+        "Isola della Réunion",
+        "Isola della Riunione",
+        "La Réunion"
+      ]
+    },
+    {
+      "locale": "zh-CN",
+      "name": "留尼汪岛",
+      "aliases": [
+        "留尼汪"
+      ]
+    },
+    {
+      "locale": "tr",
+      "name": "Réunion"
+    },
+    {
+      "locale": "ru",
+      "name": "Реюньон"
+    },
+    {
+      "locale": "uk",
+      "name": "Реюньйон"
+    },
+    {
+      "locale": "pl",
+      "name": "Reunion"
+    }
+  ],
+  "states": []
+}

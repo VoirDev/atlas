@@ -1,0 +1,289 @@
+{
+  "id": "AX",
+  "name": "Åland Islands",
+  "aliases": [
+    "Åland"
+  ],
+  "nativeName": "Åland",
+  "iso3": "ALA",
+  "numericCode": "248",
+  "phoneCode": "358",
+  "tld": ".ax",
+  "latitude": 60.116667,
+  "longitude": 19.9,
+  "flagId": "ax",
+  "regionId": "europe",
+  "subregionId": "northern-europe",
+  "currencyIds": [
+    "EUR"
+  ],
+  "timezoneIds": [
+    "Europe/Mariehamn"
+  ],
+  "officialLanguageIds": [
+    "sv"
+  ],
+  "otherLanguageIds": [],
+  "translations": [
+    {
+      "locale": "ko",
+      "name": "올란드 제도"
+    },
+    {
+      "locale": "pt-BR",
+      "name": "Ilhas de Aland",
+      "aliases": [
+        "Ilhas Aland",
+        "Åland",
+        "Alanda"
+      ]
+    },
+    {
+      "locale": "pt",
+      "name": "Ilhas de Aland",
+      "aliases": [
+        "Alanda",
+        "Åland",
+        "Ilhas Aland"
+      ]
+    },
+    {
+      "locale": "nl",
+      "name": "Ålandeilanden",
+      "aliases": [
+        "Åland",
+        "Ålandseilanden",
+        "Landschap Åland"
+      ]
+    },
+    {
+      "locale": "hr",
+      "name": "Ålandski otoci"
+    },
+    {
+      "locale": "fa",
+      "name": "جزایر آلاند"
+    },
+    {
+      "locale": "de",
+      "name": "Åland",
+      "aliases": [
+        "Ålandinseln"
+      ]
+    },
+    {
+      "locale": "es",
+      "name": "Islas Åland",
+      "aliases": [
+        "Åland"
+      ]
+    },
+    {
+      "locale": "fr",
+      "name": "Îles Åland",
+      "aliases": [
+        "Åland"
+      ]
+    },
+    {
+      "locale": "ja",
+      "name": "オーランド諸島"
+    },
+    {
+      "locale": "it",
+      "name": "Isole Åland"
+    },
+    {
+      "locale": "zh-CN",
+      "name": "奥兰群岛",
+      "aliases": [
+        "奥兰"
+      ]
+    },
+    {
+      "locale": "tr",
+      "name": "Åland Adaları",
+      "aliases": [
+        "Åland"
+      ]
+    },
+    {
+      "locale": "ru",
+      "name": "Аландские острова",
+      "aliases": [
+        "Аландские о-ва",
+        "Ахвенанмаа"
+      ]
+    },
+    {
+      "locale": "uk",
+      "name": "Аландські острови"
+    },
+    {
+      "locale": "pl",
+      "name": "Wyspy Alandzkie"
+    }
+  ],
+  "states": [
+    {
+      "id": "AX-MARIEHAMN",
+      "name": "Mariehamn",
+      "stateCode": null,
+      "latitude": 60.0945578,
+      "longitude": 19.795053,
+      "type": "municipality",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "AX-JOMALA",
+      "name": "Jomala",
+      "stateCode": null,
+      "latitude": 60.1522391,
+      "longitude": 19.8747981,
+      "type": "municipality",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "AX-FINSTROM",
+      "name": "Finström",
+      "stateCode": null,
+      "latitude": 60.2299321,
+      "longitude": 19.9674636,
+      "type": "municipality",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "AX-LEMLAND",
+      "name": "Lemland",
+      "stateCode": null,
+      "latitude": 60.0688705,
+      "longitude": 20.065814,
+      "type": "municipality",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "AX-SALTVIK",
+      "name": "Saltvik",
+      "stateCode": null,
+      "latitude": 60.2755446,
+      "longitude": 20.0413192,
+      "type": "municipality",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "AX-HAMMARLAND",
+      "name": "Hammarland",
+      "stateCode": null,
+      "latitude": 60.2164183,
+      "longitude": 19.7196403,
+      "type": "municipality",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "AX-SUND",
+      "name": "Sund",
+      "stateCode": null,
+      "latitude": 60.2308476,
+      "longitude": 19.8239705,
+      "type": "municipality",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "AX-ECKERO",
+      "name": "Eckerö",
+      "stateCode": null,
+      "latitude": 60.2231814,
+      "longitude": 19.5389379,
+      "type": "municipality",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "AX-FOGLO",
+      "name": "Föglö",
+      "stateCode": null,
+      "latitude": 60.0146277,
+      "longitude": 20.3933407,
+      "type": "municipality",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "AX-GETA",
+      "name": "Geta",
+      "stateCode": null,
+      "latitude": 60.3749727,
+      "longitude": 19.8265962,
+      "type": "municipality",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "AX-VARDO",
+      "name": "Vårdö",
+      "stateCode": null,
+      "latitude": 60.2423396,
+      "longitude": 20.3528105,
+      "type": "municipality",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "AX-BRANDO",
+      "name": "Brändö",
+      "stateCode": null,
+      "latitude": 60.4125908,
+      "longitude": 21.0229942,
+      "type": "municipality",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "AX-LUMPARLAND",
+      "name": "Lumparland",
+      "stateCode": null,
+      "latitude": 60.1152357,
+      "longitude": 20.241428,
+      "type": "municipality",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "AX-KUMLINGE",
+      "name": "Kumlinge",
+      "stateCode": null,
+      "latitude": 60.2599272,
+      "longitude": 20.75875,
+      "type": "municipality",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "AX-KOKAR",
+      "name": "Kökar",
+      "stateCode": null,
+      "latitude": 59.920817,
+      "longitude": 20.8885302,
+      "type": "municipality",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "AX-SOTTUNGA",
+      "name": "Sottunga",
+      "stateCode": null,
+      "latitude": 60.1307977,
+      "longitude": 20.6459821,
+      "type": "municipality",
+      "translations": [],
+      "cities": []
+    }
+  ]
+}

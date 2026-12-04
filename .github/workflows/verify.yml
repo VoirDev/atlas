@@ -1,0 +1,110 @@
+name: Verify
+
+on:
+  pull_request:
+    branches:
+      - main
+    types:
+      - opened
+      - synchronize
+      - reopened
+      - edited
+
+permissions:
+  contents: read
+
+concurrency:
+  group: verify-${{ github.workflow }}-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  linux:
+    name: Build and check on Linux
+    # A release pull request is always verified.
+    if: >-
+      startsWith(github.event.pull_request.head.ref, 'release/v') ||
+      !contains(github.event.pull_request.body || '', '[skip verify]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Set up JDK 21
+        uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v6
+
+      - name: Size Gradle for the runner
+        run: mkdir -p ~/.gradle && cp ci/runner.gradle.properties ~/.gradle/gradle.properties
+
+      - name: Verify whole repository
+        run: ./ci/verify
+
+      - name: Upload test reports
+        if: failure()
+        uses: actions/upload-artifact@v7
+        with:
+          name: test-reports-linux
+          path: "**/build/reports/tests/"
+          retention-days: 7
+
+  apple:
+    name: Build and check Apple targets
+    if: >-
+      startsWith(github.event.pull_request.head.ref, 'release/v') ||
+      !contains(github.event.pull_request.body || '', '[skip verify]')
+    runs-on: macos-latest
+    timeout-minutes: 60
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Set up JDK 21
+        uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v6
+
+      - name: Size Gradle for the runner
+        run: mkdir -p ~/.gradle && cp ci/runner.gradle.properties ~/.gradle/gradle.properties
+
+      - name: Verify Apple targets
+        run: ./ci/verify-apple
+
+      - name: Upload test reports
+        if: failure()
+        uses: actions/upload-artifact@v7
+        with:
+          name: test-reports-apple
+          path: "**/build/reports/tests/"
+          retention-days: 7
+
+  gate:
+    name: Build and check whole repository
+    needs:
+      - linux
+      - apple
+    if: >-
+      always() && (startsWith(github.event.pull_request.head.ref, 'release/v') ||
+      !contains(github.event.pull_request.body || '', '[skip verify]'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Require every verification job to succeed
+        env:
+          RESULTS: ${{ join(needs.*.result, ' ') }}
+        run: |
+          for result in $RESULTS; do
+            if [ "$result" != "success" ]; then
+              echo "A verification job ended with: $result" >&2
+              exit 1
+            fi
+          done

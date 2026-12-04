@@ -1,0 +1,2358 @@
+[
+  {
+    "id": "national-bank-of-abkhazia",
+    "name": "National Bank of the Republic of Abkhazia",
+    "nativeName": "Аԥсны Аҳәынҭқарра Амилаҭтә Банк",
+    "websiteUrl": "https://nb-ra.org/en/",
+    "establishmentYear": 1991,
+    "countryIds": [],
+    "currencyIds": [
+      "RUB"
+    ]
+  },
+  {
+    "id": "da-afghanistan-bank",
+    "name": "Da Afghanistan Bank",
+    "nativeName": "بانک مرکزی افغانستان",
+    "websiteUrl": "https://www.dab.gov.af/",
+    "establishmentYear": 1939,
+    "countryIds": [
+      "AF"
+    ],
+    "currencyIds": [
+      "AFN"
+    ]
+  },
+  {
+    "id": "bank-of-albania",
+    "name": "Bank of Albania",
+    "nativeName": "Banka e Shqipërisë",
+    "websiteUrl": null,
+    "establishmentYear": 1925,
+    "countryIds": [
+      "AL"
+    ],
+    "currencyIds": [
+      "ALL"
+    ]
+  },
+  {
+    "id": "bank-of-algeria",
+    "name": "Bank of Algeria",
+    "nativeName": "بنك الجزائر",
+    "websiteUrl": null,
+    "establishmentYear": 1962,
+    "countryIds": [
+      "DZ"
+    ],
+    "currencyIds": [
+      "DZD"
+    ]
+  },
+  {
+    "id": "national-bank-of-angola",
+    "name": "National Bank of Angola",
+    "nativeName": "Banco Nacional de Angola",
+    "websiteUrl": "https://www.bna.ao/",
+    "establishmentYear": 1926,
+    "countryIds": [
+      "AO"
+    ],
+    "currencyIds": [
+      "AOA"
+    ]
+  },
+  {
+    "id": "eastern-caribbean-central-bank",
+    "name": "Eastern Caribbean Central Bank",
+    "nativeName": null,
+    "websiteUrl": "https://www.eccb-centralbank.org/",
+    "establishmentYear": 1983,
+    "countryIds": [
+      "AI",
+      "AG",
+      "DM",
+      "GD",
+      "KN",
+      "LC",
+      "MS",
+      "VC"
+    ],
+    "currencyIds": [
+      "XCD"
+    ]
+  },
+  {
+    "id": "central-bank-of-argentina",
+    "name": "Central Bank of Argentina",
+    "nativeName": "Banco Central de la República Argentina",
+    "websiteUrl": null,
+    "establishmentYear": 1935,
+    "countryIds": [
+      "AR"
+    ],
+    "currencyIds": [
+      "ARS"
+    ]
+  },
+  {
+    "id": "central-bank-of-armenia",
+    "name": "Central Bank of Armenia",
+    "nativeName": "Հայաստանի Կենտրոնական Բանկ",
+    "websiteUrl": null,
+    "establishmentYear": 1991,
+    "countryIds": [
+      "AM"
+    ],
+    "currencyIds": [
+      "AMD"
+    ]
+  },
+  {
+    "id": "central-bank-of-aruba",
+    "name": "Central Bank of Aruba",
+    "nativeName": "Centrale Bank van Aruba",
+    "websiteUrl": "https://www.cbaruba.org/",
+    "establishmentYear": 1986,
+    "countryIds": [
+      "AW"
+    ],
+    "currencyIds": [
+      "AWG"
+    ]
+  },
+  {
+    "id": "reserve-bank-of-australia",
+    "name": "Reserve Bank of Australia",
+    "nativeName": null,
+    "websiteUrl": "https://www.rba.gov.au/",
+    "establishmentYear": 1960,
+    "countryIds": [
+      "AU"
+    ],
+    "currencyIds": [
+      "AUD"
+    ]
+  },
+  {
+    "id": "oesterreichische-nationalbank",
+    "name": "European Central Bank (Oesterreichische Nationalbank)",
+    "nativeName": "Oesterreichische Nationalbank",
+    "websiteUrl": "https://www.oenb.at/en/",
+    "establishmentYear": 1923,
+    "countryIds": [
+      "AT"
+    ],
+    "currencyIds": [
+      "EUR"
+    ]
+  },
+  {
+    "id": "central-bank-of-azerbaijan",
+    "name": "Central Bank of Azerbaijan",
+    "nativeName": "Azərbaycan Mərkəzi Bankı",
+    "websiteUrl": null,
+    "establishmentYear": 1992,
+    "countryIds": [
+      "AZ"
+    ],
+    "currencyIds": [
+      "AZN"
+    ]
+  },
+  {
+    "id": "central-bank-of-bahamas",
+    "name": "Central Bank of The Bahamas",
+    "nativeName": null,
+    "websiteUrl": null,
+    "establishmentYear": 1974,
+    "countryIds": [
+      "BS"
+    ],
+    "currencyIds": [
+      "BSD"
+    ]
+  },
+  {
+    "id": "central-bank-of-bahrain",
+    "name": "Central Bank of Bahrain",
+    "nativeName": "مصرف البحرين المركزي",
+    "websiteUrl": "https://www.cbb.gov.bh/",
+    "establishmentYear": 2006,
+    "countryIds": [
+      "BH"
+    ],
+    "currencyIds": [
+      "BHD"
+    ]
+  },
+  {
+    "id": "bangladesh-bank",
+    "name": "Bangladesh Bank",
+    "nativeName": "বাংলাদেশ ব্যাংক",
+    "websiteUrl": "https://www.bb.org.bd/en/",
+    "establishmentYear": 1971,
+    "countryIds": [
+      "BD"
+    ],
+    "currencyIds": [
+      "BDT"
+    ]
+  },
+  {
+    "id": "central-bank-of-barbados",
+    "name": "Central Bank of Barbados",
+    "nativeName": null,
+    "websiteUrl": null,
+    "establishmentYear": 1972,
+    "countryIds": [
+      "BB"
+    ],
+    "currencyIds": [
+      "BBD"
+    ]
+  },
+  {
+    "id": "national-bank-of-belarus",
+    "name": "National Bank of the Republic of Belarus",
+    "nativeName": "Нацыянальны банк Рэспублікі Беларусь",
+    "websiteUrl": null,
+    "establishmentYear": 1992,
+    "countryIds": [
+      "BY"
+    ],
+    "currencyIds": [
+      "BYN"
+    ]
+  },
+  {
+    "id": "national-bank-of-belgium",
+    "name": "European Central Bank (National Bank of Belgium)",
+    "nativeName": "Nationale Bank van België /",
+    "websiteUrl": "https://www.nbb.be/",
+    "establishmentYear": 1850,
+    "countryIds": [
+      "BE"
+    ],
+    "currencyIds": [
+      "EUR"
+    ]
+  },
+  {
+    "id": "central-bank-of-belize",
+    "name": "Central Bank of Belize",
+    "nativeName": null,
+    "websiteUrl": null,
+    "establishmentYear": 1982,
+    "countryIds": [
+      "BZ"
+    ],
+    "currencyIds": [
+      "BZD"
+    ]
+  },
+  {
+    "id": "central-bank-of-west-african-states",
+    "name": "Central Bank of West African States",
+    "nativeName": "Banque Centrale des États de l'Afrique de l'Ouest",
+    "websiteUrl": null,
+    "establishmentYear": 1959,
+    "currencyIds": [
+      "XOF"
+    ],
+    "countryIds": [
+      "BJ",
+      "BF",
+      "CI",
+      "GW",
+      "ML",
+      "NE",
+      "SN",
+      "TG"
+    ]
+  },
+  {
+    "id": "bermuda-monetary-authority",
+    "name": "Bermuda Monetary Authority",
+    "nativeName": null,
+    "websiteUrl": null,
+    "establishmentYear": 1969,
+    "countryIds": [
+      "BM"
+    ],
+    "currencyIds": [
+      "BMD"
+    ]
+  },
+  {
+    "id": "royal-monetary-authority-of-bhutan",
+    "name": "Royal Monetary Authority of Bhutan",
+    "nativeName": "བྲུག་རྒྱལ་གཞུང་དངུལ་ལས་དབང་འཛིན་",
+    "websiteUrl": null,
+    "establishmentYear": 1982,
+    "countryIds": [
+      "BT"
+    ],
+    "currencyIds": [
+      "BTN"
+    ]
+  },
+  {
+    "id": "central-bank-of-bolivia",
+    "name": "Central Bank of Bolivia",
+    "nativeName": "Banco Central de Bolivia",
+    "websiteUrl": null,
+    "establishmentYear": 1928,
+    "countryIds": [
+      "BO"
+    ],
+    "currencyIds": [
+      "BOB"
+    ]
+  },
+  {
+    "id": "central-bank-of-bosnia-and-herzegovina",
+    "name": "Central Bank of Bosnia and Herzegovina",
+    "nativeName": "Centralna Banka Bosne i Hercegovine",
+    "websiteUrl": null,
+    "establishmentYear": 1997,
+    "countryIds": [
+      "BA"
+    ],
+    "currencyIds": [
+      "BAM"
+    ]
+  },
+  {
+    "id": "bank-of-botswana",
+    "name": "Bank of Botswana",
+    "nativeName": "Banka ya Botswana",
+    "websiteUrl": null,
+    "establishmentYear": 1975,
+    "countryIds": [
+      "BW"
+    ],
+    "currencyIds": [
+      "BWP"
+    ]
+  },
+  {
+    "id": "central-bank-of-brazil",
+    "name": "Central Bank of Brazil",
+    "nativeName": "Banco Central do Brasil",
+    "websiteUrl": null,
+    "establishmentYear": 1964,
+    "countryIds": [
+      "BR"
+    ],
+    "currencyIds": [
+      "BRL"
+    ]
+  },
+  {
+    "id": "brunei-darussalam-central-bank",
+    "name": "Brunei Darussalam Central Bank",
+    "nativeName": "Bank Pusat Brunei Darussalam",
+    "websiteUrl": "https://www.bdcb.gov.bn/",
+    "establishmentYear": 2011,
+    "countryIds": [
+      "BN"
+    ],
+    "currencyIds": [
+      "BND"
+    ]
+  },
+  {
+    "id": "bulgarian-national-bank",
+    "name": "Bulgarian National Bank",
+    "nativeName": "Българска народна банка",
+    "websiteUrl": "https://www.bnb.bg/",
+    "establishmentYear": 1879,
+    "countryIds": [
+      "BG"
+    ],
+    "currencyIds": []
+  },
+  {
+    "id": "bank-of-burundi",
+    "name": "Bank of the Republic of Burundi",
+    "nativeName": "Banque de la République du Burundi",
+    "websiteUrl": null,
+    "establishmentYear": 1966,
+    "countryIds": [
+      "BI"
+    ],
+    "currencyIds": [
+      "BIF"
+    ]
+  },
+  {
+    "id": "national-bank-of-cambodia",
+    "name": "National Bank of Cambodia",
+    "nativeName": "ធនាគារជាតិ នៃ កម្ពុជា",
+    "websiteUrl": null,
+    "establishmentYear": 1954,
+    "countryIds": [
+      "KH"
+    ],
+    "currencyIds": [
+      "KHR"
+    ]
+  },
+  {
+    "id": "bank-of-central-african-states",
+    "name": "Bank of Central African States",
+    "nativeName": "Banque des États de l'Afrique Centrale",
+    "websiteUrl": null,
+    "establishmentYear": 1972,
+    "countryIds": [
+      "CF",
+      "CM",
+      "CG",
+      "GA",
+      "GQ",
+      "TD"
+    ],
+    "currencyIds": [
+      "XAF"
+    ]
+  },
+  {
+    "id": "bank-of-canada",
+    "name": "Bank of Canada",
+    "nativeName": "Banque du Canada",
+    "websiteUrl": null,
+    "establishmentYear": 1935,
+    "countryIds": [
+      "CA"
+    ],
+    "currencyIds": [
+      "CAD"
+    ]
+  },
+  {
+    "id": "bank-of-cape-verde",
+    "name": "Bank of Cape Verde",
+    "nativeName": "Banco de Cabo Verde",
+    "websiteUrl": null,
+    "establishmentYear": 1975,
+    "countryIds": [
+      "CV"
+    ],
+    "currencyIds": [
+      "CVE"
+    ]
+  },
+  {
+    "id": "cayman-islands-monetary-authority",
+    "name": "Cayman Islands Monetary Authority",
+    "nativeName": null,
+    "websiteUrl": null,
+    "establishmentYear": 1997,
+    "countryIds": [
+      "KY"
+    ],
+    "currencyIds": [
+      "KYD"
+    ]
+  },
+  {
+    "id": "central-bank-of-chile",
+    "name": "Central Bank of Chile",
+    "nativeName": "Banco Central de Chile",
+    "websiteUrl": null,
+    "establishmentYear": 1925,
+    "countryIds": [
+      "CL"
+    ],
+    "currencyIds": [
+      "CLP"
+    ]
+  },
+  {
+    "id": "peoples-bank-of-china",
+    "name": "People's Bank of China",
+    "nativeName": "中国人民銀行",
+    "websiteUrl": null,
+    "establishmentYear": 1948,
+    "countryIds": [
+      "CN"
+    ],
+    "currencyIds": [
+      "CNY"
+    ]
+  },
+  {
+    "id": "banco-de-la-republica",
+    "name": "Bank of the Republic",
+    "nativeName": "Banco de la República",
+    "websiteUrl": null,
+    "establishmentYear": 1923,
+    "countryIds": [
+      "CO"
+    ],
+    "currencyIds": [
+      "COP"
+    ]
+  },
+  {
+    "id": "central-bank-of-comoros",
+    "name": "Central Bank of the Comoros",
+    "nativeName": "Banque Centrale des Comores /",
+    "websiteUrl": null,
+    "establishmentYear": 1981,
+    "countryIds": [
+      "KM"
+    ],
+    "currencyIds": [
+      "KMF"
+    ]
+  },
+  {
+    "id": "central-bank-of-congo",
+    "name": "Central Bank of the Congo",
+    "nativeName": "Banque Centrale du Congo",
+    "websiteUrl": null,
+    "establishmentYear": 1964,
+    "countryIds": [
+      "CD"
+    ],
+    "currencyIds": [
+      "CDF"
+    ]
+  },
+  {
+    "id": "central-bank-of-costa-rica",
+    "name": "Central Bank of Costa Rica",
+    "nativeName": "Banco Central de Costa Rica",
+    "websiteUrl": null,
+    "establishmentYear": 1950,
+    "countryIds": [
+      "CR"
+    ],
+    "currencyIds": [
+      "CRC"
+    ]
+  },
+  {
+    "id": "croatian-national-bank",
+    "name": "European Central Bank (Croatian National Bank)",
+    "nativeName": "Hrvatska narodna banka",
+    "websiteUrl": null,
+    "establishmentYear": 1990,
+    "countryIds": [
+      "HR"
+    ],
+    "currencyIds": [
+      "EUR"
+    ]
+  },
+  {
+    "id": "central-bank-of-cuba",
+    "name": "Central Bank of Cuba",
+    "nativeName": "Banco Central de Cuba",
+    "websiteUrl": null,
+    "establishmentYear": 1948,
+    "countryIds": [
+      "CU"
+    ],
+    "currencyIds": [
+      "CUP"
+    ]
+  },
+  {
+    "id": "central-bank-of-cyprus",
+    "name": "European Central Bank (Central Bank of Cyprus)",
+    "nativeName": "Κεντρική Τράπεζα της Κύπρου /",
+    "websiteUrl": null,
+    "establishmentYear": 1963,
+    "countryIds": [
+      "CY"
+    ],
+    "currencyIds": [
+      "EUR"
+    ]
+  },
+  {
+    "id": "central-bank-of-northern-cyprus",
+    "name": "Central Bank of the Turkish Republic of Northern Cyprus",
+    "nativeName": "Kuzey Kıbrıs Türk Cumhuriyeti Merkez Bankası",
+    "websiteUrl": null,
+    "establishmentYear": 1983,
+    "countryIds": [],
+    "currencyIds": [
+      "TRY"
+    ]
+  },
+  {
+    "id": "czech-national-bank",
+    "name": "Czech National Bank",
+    "nativeName": "Česká národní banka",
+    "websiteUrl": null,
+    "establishmentYear": 1993,
+    "countryIds": [
+      "CZ"
+    ],
+    "currencyIds": [
+      "CZK"
+    ]
+  },
+  {
+    "id": "danmarks-nationalbank",
+    "name": "Danmarks Nationalbank",
+    "nativeName": null,
+    "websiteUrl": null,
+    "establishmentYear": 1818,
+    "countryIds": [
+      "DK",
+      "GL",
+      "FO"
+    ],
+    "currencyIds": [
+      "DKK"
+    ]
+  },
+  {
+    "id": "central-bank-of-djibouti",
+    "name": "Central Bank of Djibouti",
+    "nativeName": "Banque Centrale de Djibouti",
+    "websiteUrl": null,
+    "establishmentYear": 1979,
+    "countryIds": [
+      "DJ"
+    ],
+    "currencyIds": [
+      "DJF"
+    ]
+  },
+  {
+    "id": "central-bank-of-dominican-republic",
+    "name": "Central Bank of the Dominican Republic",
+    "nativeName": "Banco Central de la República Dominicana",
+    "websiteUrl": null,
+    "establishmentYear": 1947,
+    "countryIds": [
+      "DO"
+    ],
+    "currencyIds": [
+      "DOP"
+    ]
+  },
+  {
+    "id": "central-bank-of-timor-leste",
+    "name": "East Timor Central Bank",
+    "nativeName": "Banco Central de Timor-Leste",
+    "websiteUrl": "https://www.bancocentral.tl/en",
+    "establishmentYear": 2011,
+    "countryIds": [
+      "TL"
+    ],
+    "currencyIds": [
+      "USD"
+    ]
+  },
+  {
+    "id": "central-bank-of-ecuador",
+    "name": "Central Bank of Ecuador",
+    "nativeName": "Banco Central del Ecuador",
+    "websiteUrl": null,
+    "establishmentYear": 1927,
+    "countryIds": [
+      "EC"
+    ],
+    "currencyIds": []
+  },
+  {
+    "id": "central-bank-of-egypt",
+    "name": "Central Bank of Egypt",
+    "nativeName": "البنك المركزي المصري",
+    "websiteUrl": null,
+    "establishmentYear": 1961,
+    "countryIds": [
+      "EG"
+    ],
+    "currencyIds": [
+      "EGP"
+    ]
+  },
+  {
+    "id": "central-reserve-bank-of-el-salvador",
+    "name": "Central Reserve Bank of El Salvador",
+    "nativeName": "Banco Central de Reserva de El Salvador",
+    "websiteUrl": null,
+    "establishmentYear": 1934,
+    "countryIds": [
+      "SV"
+    ],
+    "currencyIds": [
+      "USD"
+    ]
+  },
+  {
+    "id": "bank-of-eritrea",
+    "name": "Bank of Eritrea",
+    "nativeName": "ባንክ ኤርትረ",
+    "websiteUrl": null,
+    "establishmentYear": 1993,
+    "countryIds": [
+      "ER"
+    ],
+    "currencyIds": [
+      "ERN"
+    ]
+  },
+  {
+    "id": "bank-of-estonia",
+    "name": "European Central Bank (Bank of Estonia)",
+    "nativeName": "Eesti Pank",
+    "websiteUrl": null,
+    "establishmentYear": 1990,
+    "countryIds": [
+      "EE"
+    ],
+    "currencyIds": [
+      "EUR"
+    ]
+  },
+  {
+    "id": "central-bank-of-eswatini",
+    "name": "Central Bank of Eswatini",
+    "nativeName": "Umntsholi Wemaswati",
+    "websiteUrl": null,
+    "establishmentYear": 1974,
+    "countryIds": [
+      "SZ"
+    ],
+    "currencyIds": [
+      "SZL"
+    ]
+  },
+  {
+    "id": "national-bank-of-ethiopia",
+    "name": "National Bank of Ethiopia",
+    "nativeName": "የኢትዮጵያ ብሔራዊ ባንክ",
+    "websiteUrl": null,
+    "establishmentYear": 1963,
+    "countryIds": [
+      "ET"
+    ],
+    "currencyIds": [
+      "ETB"
+    ]
+  },
+  {
+    "id": "reserve-bank-of-fiji",
+    "name": "Reserve Bank of Fiji",
+    "nativeName": "Maroroi Baqe ni Viti",
+    "websiteUrl": null,
+    "establishmentYear": 1984,
+    "countryIds": [
+      "FJ"
+    ],
+    "currencyIds": [
+      "FJD"
+    ]
+  },
+  {
+    "id": "bank-of-finland",
+    "name": "European Central Bank (Bank of Finland)",
+    "nativeName": "Suomen Pankki",
+    "websiteUrl": null,
+    "establishmentYear": 1812,
+    "countryIds": [
+      "FI"
+    ],
+    "currencyIds": [
+      "EUR"
+    ]
+  },
+  {
+    "id": "bank-of-france",
+    "name": "European Central Bank (Bank of France)",
+    "nativeName": "Banque de France",
+    "websiteUrl": null,
+    "establishmentYear": 1800,
+    "countryIds": [
+      "FR"
+    ],
+    "currencyIds": [
+      "EUR"
+    ]
+  },
+  {
+    "id": "central-bank-of-gambia",
+    "name": "Central Bank of The Gambia",
+    "nativeName": null,
+    "websiteUrl": "https://www.cbg.gm/",
+    "establishmentYear": 1971,
+    "countryIds": [
+      "GM"
+    ],
+    "currencyIds": [
+      "GMD"
+    ]
+  },
+  {
+    "id": "deutsche-bundesbank",
+    "name": "European Central Bank (Deutsche Bundesbank)",
+    "nativeName": null,
+    "websiteUrl": null,
+    "establishmentYear": 1957,
+    "countryIds": [
+      "DE"
+    ],
+    "currencyIds": [
+      "EUR"
+    ]
+  },
+  {
+    "id": "national-bank-of-georgia",
+    "name": "National Bank of Georgia",
+    "nativeName": "საქართველოს ეროვნული ბანკი",
+    "websiteUrl": null,
+    "establishmentYear": 1991,
+    "countryIds": [
+      "GE"
+    ],
+    "currencyIds": [
+      "GEL"
+    ]
+  },
+  {
+    "id": "bank-of-ghana",
+    "name": "Bank of Ghana",
+    "nativeName": null,
+    "websiteUrl": null,
+    "establishmentYear": 1957,
+    "countryIds": [
+      "GH"
+    ],
+    "currencyIds": [
+      "GHS"
+    ]
+  },
+  {
+    "id": "bank-of-greece",
+    "name": "European Central Bank (Bank of Greece)",
+    "nativeName": "Τράπεζα της Ελλάδος",
+    "websiteUrl": null,
+    "establishmentYear": 1928,
+    "countryIds": [
+      "GR"
+    ],
+    "currencyIds": [
+      "EUR"
+    ]
+  },
+  {
+    "id": "bank-of-guatemala",
+    "name": "Bank of Guatemala",
+    "nativeName": "Banco de Guatemala",
+    "websiteUrl": null,
+    "establishmentYear": 1945,
+    "countryIds": [
+      "GT"
+    ],
+    "currencyIds": [
+      "GTQ"
+    ]
+  },
+  {
+    "id": "central-bank-of-guinea",
+    "name": "Central Bank of the Republic of Guinea",
+    "nativeName": "Banque Centrale de la République de Guinée",
+    "websiteUrl": null,
+    "establishmentYear": 1960,
+    "countryIds": [
+      "GN"
+    ],
+    "currencyIds": [
+      "GNF"
+    ]
+  },
+  {
+    "id": "bank-of-guyana",
+    "name": "Bank of Guyana",
+    "nativeName": null,
+    "websiteUrl": null,
+    "establishmentYear": 1965,
+    "countryIds": [
+      "GY"
+    ],
+    "currencyIds": []
+  },
+  {
+    "id": "bank-of-haiti",
+    "name": "Bank of the Republic of Haiti",
+    "nativeName": "Banque de la République d'Haïti",
+    "websiteUrl": null,
+    "establishmentYear": 1979,
+    "countryIds": [
+      "HT"
+    ],
+    "currencyIds": [
+      "HTG"
+    ]
+  },
+  {
+    "id": "hong-kong-monetary-authority",
+    "name": "Hong Kong Monetary Authority",
+    "nativeName": "香港金融管理局",
+    "websiteUrl": null,
+    "establishmentYear": 1993,
+    "countryIds": [
+      "HK"
+    ],
+    "currencyIds": [
+      "HKD"
+    ]
+  },
+  {
+    "id": "central-bank-of-honduras",
+    "name": "Central Bank of Honduras",
+    "nativeName": "Banco Central de Honduras",
+    "websiteUrl": null,
+    "establishmentYear": 1950,
+    "countryIds": [
+      "HN"
+    ],
+    "currencyIds": [
+      "HNL"
+    ]
+  },
+  {
+    "id": "hungarian-national-bank",
+    "name": "Hungarian National Bank",
+    "nativeName": "Magyar Nemzeti Bank",
+    "websiteUrl": null,
+    "establishmentYear": 1924,
+    "countryIds": [
+      "HU"
+    ],
+    "currencyIds": [
+      "HUF"
+    ]
+  },
+  {
+    "id": "central-bank-of-iceland",
+    "name": "Central Bank of Iceland",
+    "nativeName": "Seðlabanki Íslands",
+    "websiteUrl": null,
+    "establishmentYear": 1961,
+    "countryIds": [
+      "IS"
+    ],
+    "currencyIds": [
+      "ISK"
+    ]
+  },
+  {
+    "id": "reserve-bank-of-india",
+    "name": "Reserve Bank of India",
+    "nativeName": "भारतीय रिज़र्व बैंक",
+    "websiteUrl": null,
+    "establishmentYear": 1935,
+    "countryIds": [
+      "IN"
+    ],
+    "currencyIds": [
+      "INR"
+    ]
+  },
+  {
+    "id": "bank-indonesia",
+    "name": "Bank Indonesia",
+    "nativeName": null,
+    "websiteUrl": null,
+    "establishmentYear": 1953,
+    "countryIds": [
+      "ID"
+    ],
+    "currencyIds": [
+      "IDR"
+    ]
+  },
+  {
+    "id": "central-bank-of-iran",
+    "name": "Central Bank of the Islamic Republic of Iran",
+    "nativeName": "بانک مرکزی ایران",
+    "websiteUrl": null,
+    "establishmentYear": 1960,
+    "countryIds": [
+      "IR"
+    ],
+    "currencyIds": [
+      "IRR"
+    ]
+  },
+  {
+    "id": "central-bank-of-iraq",
+    "name": "Central Bank of Iraq",
+    "nativeName": "البنك المركزي العراقي",
+    "websiteUrl": null,
+    "establishmentYear": 1947,
+    "countryIds": [
+      "IQ"
+    ],
+    "currencyIds": [
+      "IQD"
+    ]
+  },
+  {
+    "id": "central-bank-of-ireland",
+    "name": "European Central Bank (Central Bank of Ireland)",
+    "nativeName": "Banc Ceannais na hÉireann",
+    "websiteUrl": null,
+    "establishmentYear": 1943,
+    "countryIds": [
+      "IE"
+    ],
+    "currencyIds": [
+      "EUR"
+    ]
+  },
+  {
+    "id": "bank-of-israel",
+    "name": "Bank of Israel",
+    "nativeName": "בנק ישראל",
+    "websiteUrl": null,
+    "establishmentYear": 1954,
+    "countryIds": [
+      "IL"
+    ],
+    "currencyIds": [
+      "ILS"
+    ]
+  },
+  {
+    "id": "bank-of-italy",
+    "name": "European Central Bank (Bank of Italy)",
+    "nativeName": "Banca d'Italia",
+    "websiteUrl": null,
+    "establishmentYear": 1893,
+    "countryIds": [
+      "IT"
+    ],
+    "currencyIds": [
+      "EUR"
+    ]
+  },
+  {
+    "id": "bank-of-jamaica",
+    "name": "Bank of Jamaica",
+    "nativeName": null,
+    "websiteUrl": null,
+    "establishmentYear": 1961,
+    "countryIds": [
+      "JM"
+    ],
+    "currencyIds": [
+      "JMD"
+    ]
+  },
+  {
+    "id": "bank-of-japan",
+    "name": "Bank of Japan",
+    "nativeName": "日本銀行",
+    "websiteUrl": null,
+    "establishmentYear": 1882,
+    "countryIds": [
+      "JP"
+    ],
+    "currencyIds": [
+      "JPY"
+    ]
+  },
+  {
+    "id": "central-bank-of-jordan",
+    "name": "Central Bank of Jordan",
+    "nativeName": "البنك المركزي الاردني",
+    "websiteUrl": null,
+    "establishmentYear": 1964,
+    "countryIds": [
+      "JO"
+    ],
+    "currencyIds": [
+      "JOD"
+    ]
+  },
+  {
+    "id": "national-bank-of-kazakhstan",
+    "name": "National Bank of Kazakhstan",
+    "nativeName": "Қазақстан Ұлттық Банкі",
+    "websiteUrl": null,
+    "establishmentYear": 1993,
+    "countryIds": [
+      "KZ"
+    ],
+    "currencyIds": [
+      "KZT"
+    ]
+  },
+  {
+    "id": "central-bank-of-kenya",
+    "name": "Central Bank of Kenya",
+    "nativeName": "Benki Kuu ya Kenya",
+    "websiteUrl": null,
+    "establishmentYear": 1966,
+    "countryIds": [
+      "KE"
+    ],
+    "currencyIds": [
+      "KES"
+    ]
+  },
+  {
+    "id": "central-bank-of-north-korea",
+    "name": "Central Bank of the Democratic People's Republic of Korea",
+    "nativeName": "조선민주주의인민공화국중앙은행",
+    "websiteUrl": null,
+    "establishmentYear": 1947,
+    "countryIds": [
+      "KP"
+    ],
+    "currencyIds": [
+      "KPW"
+    ]
+  },
+  {
+    "id": "bank-of-korea",
+    "name": "Bank of Korea",
+    "nativeName": "한국은행",
+    "websiteUrl": null,
+    "establishmentYear": 1950,
+    "countryIds": [
+      "KR"
+    ],
+    "currencyIds": [
+      "KRW"
+    ]
+  },
+  {
+    "id": "central-bank-of-kosovo",
+    "name": "Central Bank of Kosovo",
+    "nativeName": "Banka Qendrore e Republikës së Kosovës",
+    "websiteUrl": null,
+    "establishmentYear": 2008,
+    "countryIds": [],
+    "currencyIds": []
+  },
+  {
+    "id": "central-bank-of-kuwait",
+    "name": "Central Bank of Kuwait",
+    "nativeName": "بنك الكويت المركزي",
+    "websiteUrl": null,
+    "establishmentYear": 1969,
+    "countryIds": [
+      "KW"
+    ],
+    "currencyIds": [
+      "KWD"
+    ]
+  },
+  {
+    "id": "national-bank-of-kyrgyzstan",
+    "name": "National Bank of the Kyrgyz Republic",
+    "nativeName": "Кыргыз Республикасынын Улуттук банкы",
+    "websiteUrl": null,
+    "establishmentYear": 1991,
+    "countryIds": [
+      "KG"
+    ],
+    "currencyIds": [
+      "KGS"
+    ]
+  },
+  {
+    "id": "bank-of-laos",
+    "name": "Bank of the Lao People's Democratic Republic",
+    "nativeName": "ທະນາຄານ ແຫ່ງ ສ. ປ. ປ. ລາວ",
+    "websiteUrl": null,
+    "establishmentYear": 1968,
+    "countryIds": [
+      "LA"
+    ],
+    "currencyIds": [
+      "LAK"
+    ]
+  },
+  {
+    "id": "bank-of-latvia",
+    "name": "European Central Bank (Bank of Latvia)",
+    "nativeName": "Latvijas Banka",
+    "websiteUrl": null,
+    "establishmentYear": 1991,
+    "countryIds": [
+      "LV"
+    ],
+    "currencyIds": [
+      "EUR"
+    ]
+  },
+  {
+    "id": "banque-du-liban",
+    "name": "Banque du Liban",
+    "nativeName": "مصرف لبنان",
+    "websiteUrl": null,
+    "establishmentYear": 1963,
+    "countryIds": [
+      "LB"
+    ],
+    "currencyIds": [
+      "LBP"
+    ]
+  },
+  {
+    "id": "central-bank-of-lesotho",
+    "name": "Central Bank of Lesotho",
+    "nativeName": "Banka e Kholo ea Lesotho",
+    "websiteUrl": null,
+    "establishmentYear": 1978,
+    "countryIds": [
+      "LS"
+    ],
+    "currencyIds": [
+      "LSL"
+    ]
+  },
+  {
+    "id": "central-bank-of-liberia",
+    "name": "Central Bank of Liberia",
+    "nativeName": null,
+    "websiteUrl": null,
+    "establishmentYear": 2000,
+    "countryIds": [
+      "LR"
+    ],
+    "currencyIds": [
+      "LRD"
+    ]
+  },
+  {
+    "id": "central-bank-of-libya",
+    "name": "Central Bank of Libya",
+    "nativeName": "مصرف ليبيا المركزي",
+    "websiteUrl": null,
+    "establishmentYear": 1956,
+    "countryIds": [
+      "LY"
+    ],
+    "currencyIds": [
+      "LYD"
+    ]
+  },
+  {
+    "id": "national-bank-of-liechtenstein",
+    "name": "National Bank of Liechtenstein",
+    "nativeName": "Liechtensteinische Landesbank",
+    "websiteUrl": null,
+    "establishmentYear": 1861,
+    "countryIds": [
+      "LI"
+    ],
+    "currencyIds": [
+      "CHF"
+    ]
+  },
+  {
+    "id": "bank-of-lithuania",
+    "name": "European Central Bank (Bank of Lithuania)",
+    "nativeName": "Lietuvos Bankas",
+    "websiteUrl": null,
+    "establishmentYear": 1990,
+    "countryIds": [
+      "LT"
+    ],
+    "currencyIds": [
+      "EUR"
+    ]
+  },
+  {
+    "id": "central-bank-of-luxembourg",
+    "name": "European Central Bank (Central Bank of Luxembourg)",
+    "nativeName": "Banque centrale du Luxembourg",
+    "websiteUrl": null,
+    "establishmentYear": 1998,
+    "countryIds": [
+      "LU"
+    ],
+    "currencyIds": [
+      "EUR"
+    ]
+  },
+  {
+    "id": "monetary-authority-of-macao",
+    "name": "Monetary Authority of Macao",
+    "nativeName": "澳門金融管理局",
+    "websiteUrl": null,
+    "establishmentYear": 1999,
+    "countryIds": [],
+    "currencyIds": []
+  },
+  {
+    "id": "central-bank-of-madagascar",
+    "name": "Central Bank of Madagascar",
+    "nativeName": "Banque Centrale de Madagascar",
+    "websiteUrl": null,
+    "establishmentYear": 1974,
+    "countryIds": [
+      "MG"
+    ],
+    "currencyIds": [
+      "MGA"
+    ]
+  },
+  {
+    "id": "reserve-bank-of-malawi",
+    "name": "Reserve Bank of Malawi",
+    "nativeName": null,
+    "websiteUrl": null,
+    "establishmentYear": 1964,
+    "countryIds": [
+      "MW"
+    ],
+    "currencyIds": [
+      "MWK"
+    ]
+  },
+  {
+    "id": "central-bank-of-malaysia",
+    "name": "Central Bank of Malaysia",
+    "nativeName": "Bank Negara Malaysia",
+    "websiteUrl": null,
+    "establishmentYear": 1959,
+    "countryIds": [
+      "MY"
+    ],
+    "currencyIds": [
+      "MYR"
+    ]
+  },
+  {
+    "id": "maldives-monetary-authority",
+    "name": "Maldives Monetary Authority",
+    "nativeName": null,
+    "websiteUrl": null,
+    "establishmentYear": 1981,
+    "countryIds": [
+      "MV"
+    ],
+    "currencyIds": [
+      "MVR"
+    ]
+  },
+  {
+    "id": "central-bank-of-malta",
+    "name": "European Central Bank (Central Bank of Malta)",
+    "nativeName": "Bank Ċentrali ta’ Malta",
+    "websiteUrl": null,
+    "establishmentYear": 1968,
+    "countryIds": [
+      "MT"
+    ],
+    "currencyIds": [
+      "EUR"
+    ]
+  },
+  {
+    "id": "central-bank-of-mauritania",
+    "name": "Central Bank of Mauritania",
+    "nativeName": "Banque Centrale de Mauritanie",
+    "websiteUrl": null,
+    "establishmentYear": 1973,
+    "countryIds": [
+      "MR"
+    ],
+    "currencyIds": [
+      "MRU"
+    ]
+  },
+  {
+    "id": "bank-of-mauritius",
+    "name": "Bank of Mauritius",
+    "nativeName": "Banque de Maurice",
+    "websiteUrl": "https://www.bom.mu/",
+    "establishmentYear": 1967,
+    "countryIds": [
+      "MU"
+    ],
+    "currencyIds": [
+      "MUR"
+    ]
+  },
+  {
+    "id": "bank-of-mexico",
+    "name": "Bank of Mexico",
+    "nativeName": "Banco de México",
+    "websiteUrl": null,
+    "establishmentYear": 1925,
+    "countryIds": [
+      "MX"
+    ],
+    "currencyIds": [
+      "MXN"
+    ]
+  },
+  {
+    "id": "national-bank-of-moldova",
+    "name": "National Bank of Moldova",
+    "nativeName": "Banca Națională a Moldovei",
+    "websiteUrl": null,
+    "establishmentYear": 1991,
+    "countryIds": [
+      "MD"
+    ],
+    "currencyIds": [
+      "MDL"
+    ]
+  },
+  {
+    "id": "bank-of-mongolia",
+    "name": "Bank of Mongolia",
+    "nativeName": "Монголбанк",
+    "websiteUrl": null,
+    "establishmentYear": 1924,
+    "countryIds": [
+      "MN"
+    ],
+    "currencyIds": [
+      "MNT"
+    ]
+  },
+  {
+    "id": "central-bank-of-montenegro",
+    "name": "Central Bank of Montenegro",
+    "nativeName": "Centralna Banka Crne Gore",
+    "websiteUrl": null,
+    "establishmentYear": 2001,
+    "countryIds": [
+      "ME"
+    ],
+    "currencyIds": [
+      "EUR"
+    ]
+  },
+  {
+    "id": "bank-al-maghrib",
+    "name": "Bank Al-Maghrib",
+    "nativeName": "بنك المغرب",
+    "websiteUrl": null,
+    "establishmentYear": 1959,
+    "countryIds": [
+      "MA"
+    ],
+    "currencyIds": [
+      "MAD"
+    ]
+  },
+  {
+    "id": "bank-of-mozambique",
+    "name": "Bank of Mozambique",
+    "nativeName": "Banco de Moçambique",
+    "websiteUrl": null,
+    "establishmentYear": 1975,
+    "countryIds": [
+      "MZ"
+    ],
+    "currencyIds": [
+      "MZN"
+    ]
+  },
+  {
+    "id": "central-bank-of-myanmar",
+    "name": "Central Bank of Myanmar",
+    "nativeName": "မြန်မာနိုင်ငံတော်ဗဟိုဘဏ်",
+    "websiteUrl": null,
+    "establishmentYear": 1948,
+    "countryIds": [
+      "MM"
+    ],
+    "currencyIds": [
+      "MMK"
+    ]
+  },
+  {
+    "id": "bank-of-namibia",
+    "name": "Bank of Namibia",
+    "nativeName": null,
+    "websiteUrl": null,
+    "establishmentYear": 1990,
+    "countryIds": [
+      "NA"
+    ],
+    "currencyIds": [
+      "NAD"
+    ]
+  },
+  {
+    "id": "nepal-rastra-bank",
+    "name": "Nepal Rastra Bank",
+    "nativeName": "नेपाल राष्ट्र बैंक",
+    "websiteUrl": null,
+    "establishmentYear": 1956,
+    "countryIds": [
+      "NP"
+    ],
+    "currencyIds": [
+      "NPR"
+    ]
+  },
+  {
+    "id": "de-nederlandsche-bank",
+    "name": "European Central Bank (De Nederlandsche Bank)",
+    "nativeName": null,
+    "websiteUrl": null,
+    "establishmentYear": 1814,
+    "countryIds": [
+      "NL"
+    ],
+    "currencyIds": [
+      "EUR"
+    ]
+  },
+  {
+    "id": "overseas-issuing-institute",
+    "name": "Overseas Issuing Institute",
+    "nativeName": "Institut d'émission d'outre-mer",
+    "websiteUrl": null,
+    "establishmentYear": null,
+    "countryIds": [
+      "NC",
+      "WF",
+      "PF"
+    ],
+    "currencyIds": [
+      "XPF"
+    ]
+  },
+  {
+    "id": "reserve-bank-of-new-zealand",
+    "name": "Reserve Bank of New Zealand",
+    "nativeName": "Te Pūtea Matua",
+    "websiteUrl": null,
+    "establishmentYear": 1934,
+    "countryIds": [
+      "NZ"
+    ],
+    "currencyIds": [
+      "NZD"
+    ]
+  },
+  {
+    "id": "central-bank-of-nicaragua",
+    "name": "Central Bank of Nicaragua",
+    "nativeName": "Banco Central de Nicaragua",
+    "websiteUrl": null,
+    "establishmentYear": 1960,
+    "countryIds": [
+      "NI"
+    ],
+    "currencyIds": [
+      "NIO"
+    ]
+  },
+  {
+    "id": "central-bank-of-nigeria",
+    "name": "Central Bank of Nigeria",
+    "nativeName": "Babban Bankin Najeriya",
+    "websiteUrl": null,
+    "establishmentYear": 1959,
+    "countryIds": [
+      "NG"
+    ],
+    "currencyIds": [
+      "NGN"
+    ]
+  },
+  {
+    "id": "national-bank-of-north-macedonia",
+    "name": "National Bank of North Macedonia",
+    "nativeName": "Народна банка на Република Северна Македонија",
+    "websiteUrl": null,
+    "establishmentYear": 1991,
+    "countryIds": [
+      "MK"
+    ],
+    "currencyIds": [
+      "MKD"
+    ]
+  },
+  {
+    "id": "norges-bank",
+    "name": "Norges Bank",
+    "nativeName": "Noregs Bank",
+    "websiteUrl": null,
+    "establishmentYear": 1816,
+    "countryIds": [
+      "NO"
+    ],
+    "currencyIds": [
+      "NOK"
+    ]
+  },
+  {
+    "id": "central-bank-of-oman",
+    "name": "Central Bank of Oman",
+    "nativeName": "البنك المركزي العماني",
+    "websiteUrl": null,
+    "establishmentYear": 1974,
+    "countryIds": [
+      "OM"
+    ],
+    "currencyIds": [
+      "OMR"
+    ]
+  },
+  {
+    "id": "state-bank-of-pakistan",
+    "name": "State Bank of Pakistan",
+    "nativeName": "بینک دولت پاکستان",
+    "websiteUrl": null,
+    "establishmentYear": 1948,
+    "countryIds": [
+      "PK"
+    ],
+    "currencyIds": [
+      "PKR"
+    ]
+  },
+  {
+    "id": "palestine-monetary-authority",
+    "name": "Palestine Monetary Authority",
+    "nativeName": "سلطة النقد الفلسطينية",
+    "websiteUrl": "https://www.pma.ps/ar/",
+    "establishmentYear": 1994,
+    "countryIds": [],
+    "currencyIds": []
+  },
+  {
+    "id": "bank-of-papua-new-guinea",
+    "name": "Bank of Papua New Guinea",
+    "nativeName": "Beng bilong Papua Niugini",
+    "websiteUrl": null,
+    "establishmentYear": 1973,
+    "countryIds": [
+      "PG"
+    ],
+    "currencyIds": [
+      "PGK"
+    ]
+  },
+  {
+    "id": "central-bank-of-paraguay",
+    "name": "Central Bank of Paraguay",
+    "nativeName": "Banco Central del Paraguay",
+    "websiteUrl": null,
+    "establishmentYear": 1952,
+    "countryIds": [
+      "PY"
+    ],
+    "currencyIds": [
+      "PYG"
+    ]
+  },
+  {
+    "id": "central-reserve-bank-of-peru",
+    "name": "Central Reserve Bank of Peru",
+    "nativeName": "Banco Central de Reserva del Perú",
+    "websiteUrl": "https://www.bcrp.gob.pe/",
+    "establishmentYear": 1922,
+    "countryIds": [
+      "PE"
+    ],
+    "currencyIds": [
+      "PEN"
+    ]
+  },
+  {
+    "id": "bangko-sentral-ng-pilipinas",
+    "name": "Bangko Sentral ng Pilipinas",
+    "nativeName": null,
+    "websiteUrl": null,
+    "establishmentYear": 1949,
+    "countryIds": [
+      "PH"
+    ],
+    "currencyIds": [
+      "PHP"
+    ]
+  },
+  {
+    "id": "national-bank-of-poland",
+    "name": "National Bank of Poland",
+    "nativeName": "Narodowy Bank Polski",
+    "websiteUrl": null,
+    "establishmentYear": 1945,
+    "countryIds": [
+      "PL"
+    ],
+    "currencyIds": [
+      "PLN"
+    ]
+  },
+  {
+    "id": "bank-of-portugal",
+    "name": "European Central Bank (Bank of Portugal)",
+    "nativeName": "Banco de Portugal",
+    "websiteUrl": null,
+    "establishmentYear": 1846,
+    "countryIds": [
+      "PT"
+    ],
+    "currencyIds": [
+      "EUR"
+    ]
+  },
+  {
+    "id": "qatar-central-bank",
+    "name": "Qatar Central Bank",
+    "nativeName": "مصرف قطر المركزي",
+    "websiteUrl": null,
+    "establishmentYear": 1973,
+    "countryIds": [
+      "QA"
+    ],
+    "currencyIds": [
+      "QAR"
+    ]
+  },
+  {
+    "id": "national-bank-of-romania",
+    "name": "National Bank of Romania",
+    "nativeName": "Banca Națională a României",
+    "websiteUrl": null,
+    "establishmentYear": 1880,
+    "countryIds": [
+      "RO"
+    ],
+    "currencyIds": [
+      "RON"
+    ]
+  },
+  {
+    "id": "central-bank-of-russia",
+    "name": "Central Bank of Russia",
+    "nativeName": "Центральный банк Российской Федерации",
+    "websiteUrl": null,
+    "establishmentYear": 1990,
+    "countryIds": [
+      "RU"
+    ],
+    "currencyIds": [
+      "RUB"
+    ]
+  },
+  {
+    "id": "national-bank-of-rwanda",
+    "name": "National Bank of Rwanda",
+    "nativeName": "Banque Nationale du Rwanda /",
+    "websiteUrl": null,
+    "establishmentYear": 1964,
+    "countryIds": [
+      "RW"
+    ],
+    "currencyIds": [
+      "RWF"
+    ]
+  },
+  {
+    "id": "central-bank-of-samoa",
+    "name": "Central Bank of Samoa",
+    "nativeName": "Faletupe Tutotonu o Sāmoa",
+    "websiteUrl": "https://cbs.gov.ws/",
+    "establishmentYear": 1984,
+    "countryIds": [
+      "WS"
+    ],
+    "currencyIds": [
+      "WST"
+    ]
+  },
+  {
+    "id": "central-bank-of-san-marino",
+    "name": "Central Bank of the Republic of San Marino",
+    "nativeName": "Banca Centrale della Repubblica di San Marino",
+    "websiteUrl": null,
+    "establishmentYear": 2005,
+    "countryIds": [
+      "SM"
+    ],
+    "currencyIds": [
+      "EUR"
+    ]
+  },
+  {
+    "id": "central-bank-of-sao-tome-and-principe",
+    "name": "Central Bank of São Tomé and Príncipe",
+    "nativeName": "Banco Central de São Tomé e Príncipe",
+    "websiteUrl": "https://www.bcstp.st/",
+    "establishmentYear": 1975,
+    "countryIds": [
+      "ST"
+    ],
+    "currencyIds": [
+      "STN"
+    ]
+  },
+  {
+    "id": "saudi-central-bank",
+    "name": "Saudi Central Bank",
+    "nativeName": "البنك المركزي السعودي",
+    "websiteUrl": null,
+    "establishmentYear": 1952,
+    "countryIds": [
+      "SA"
+    ],
+    "currencyIds": [
+      "SAR"
+    ]
+  },
+  {
+    "id": "national-bank-of-serbia",
+    "name": "National Bank of Serbia",
+    "nativeName": "Народна банка Србије",
+    "websiteUrl": null,
+    "establishmentYear": 1884,
+    "countryIds": [
+      "RS"
+    ],
+    "currencyIds": [
+      "RSD"
+    ]
+  },
+  {
+    "id": "central-bank-of-seychelles",
+    "name": "Central Bank of Seychelles",
+    "nativeName": "Banque centrale des Seychelles",
+    "websiteUrl": null,
+    "establishmentYear": 1983,
+    "countryIds": [
+      "SC"
+    ],
+    "currencyIds": [
+      "SCR"
+    ]
+  },
+  {
+    "id": "bank-of-sierra-leone",
+    "name": "Bank of Sierra Leone",
+    "nativeName": null,
+    "websiteUrl": "https://bsl.gov.sl/",
+    "establishmentYear": 1963,
+    "countryIds": [
+      "SL"
+    ],
+    "currencyIds": [
+      "SLE"
+    ]
+  },
+  {
+    "id": "monetary-authority-of-singapore",
+    "name": "Monetary Authority of Singapore",
+    "nativeName": "新加坡金融管理局",
+    "websiteUrl": null,
+    "establishmentYear": 1971,
+    "countryIds": [
+      "SG"
+    ],
+    "currencyIds": [
+      "SGD"
+    ]
+  },
+  {
+    "id": "central-bank-of-curacao-and-sint-maarten",
+    "name": "Central Bank of Curaçao and Sint Maarten",
+    "nativeName": "Centrale Bank van Curaçao en Sint Maarten",
+    "websiteUrl": "https://www.centralbank.cw/",
+    "establishmentYear": 1828,
+    "countryIds": [
+      "CW",
+      "SX"
+    ],
+    "currencyIds": [
+      "XCG"
+    ]
+  },
+  {
+    "id": "national-bank-of-slovakia",
+    "name": "European Central Bank (National Bank of Slovakia)",
+    "nativeName": "Národná banka Slovenska",
+    "websiteUrl": null,
+    "establishmentYear": 1993,
+    "countryIds": [
+      "SK"
+    ],
+    "currencyIds": [
+      "EUR"
+    ]
+  },
+  {
+    "id": "bank-of-slovenia",
+    "name": "European Central Bank (Bank of Slovenia)",
+    "nativeName": "Banka Slovenije",
+    "websiteUrl": null,
+    "establishmentYear": 1991,
+    "countryIds": [
+      "SI"
+    ],
+    "currencyIds": [
+      "EUR"
+    ]
+  },
+  {
+    "id": "central-bank-of-solomon-islands",
+    "name": "Central Bank of Solomon Islands",
+    "nativeName": null,
+    "websiteUrl": null,
+    "establishmentYear": 1983,
+    "countryIds": [
+      "SB"
+    ],
+    "currencyIds": [
+      "SBD"
+    ]
+  },
+  {
+    "id": "central-bank-of-somalia",
+    "name": "Central Bank of Somalia",
+    "nativeName": "Bankiga Dhexe ee Soomaaliya",
+    "websiteUrl": null,
+    "establishmentYear": 1960,
+    "countryIds": [
+      "SO"
+    ],
+    "currencyIds": [
+      "SOS"
+    ]
+  },
+  {
+    "id": "bank-of-somaliland",
+    "name": "Bank of Somaliland",
+    "nativeName": "Baanka Somaliland",
+    "websiteUrl": "https://cb.govsomaliland.org/",
+    "establishmentYear": 1994,
+    "countryIds": [],
+    "currencyIds": []
+  },
+  {
+    "id": "south-african-reserve-bank",
+    "name": "South African Reserve Bank",
+    "nativeName": "iBhange-ngodla laseNingizimu Afrika",
+    "websiteUrl": null,
+    "establishmentYear": 1921,
+    "countryIds": [
+      "ZA"
+    ],
+    "currencyIds": [
+      "ZAR"
+    ]
+  },
+  {
+    "id": "national-bank-of-south-ossetia",
+    "name": "National Bank of the Republic of South Ossetia",
+    "nativeName": "Респуликӕ Хуссар Ирыстоны Националон банк",
+    "websiteUrl": null,
+    "establishmentYear": 2013,
+    "countryIds": [],
+    "currencyIds": []
+  },
+  {
+    "id": "bank-of-south-sudan",
+    "name": "Bank of South Sudan",
+    "nativeName": null,
+    "websiteUrl": null,
+    "establishmentYear": 2011,
+    "countryIds": [
+      "SS"
+    ],
+    "currencyIds": [
+      "SSP"
+    ]
+  },
+  {
+    "id": "bank-of-spain",
+    "name": "European Central Bank (Bank of Spain)",
+    "nativeName": "Banco de España",
+    "websiteUrl": null,
+    "establishmentYear": 1782,
+    "countryIds": [
+      "ES"
+    ],
+    "currencyIds": [
+      "EUR"
+    ]
+  },
+  {
+    "id": "central-bank-of-sri-lanka",
+    "name": "Central Bank of Sri Lanka",
+    "nativeName": "ශ්‍රී ලංකා මහ බැංකුව",
+    "websiteUrl": null,
+    "establishmentYear": 1950,
+    "countryIds": [
+      "LK"
+    ],
+    "currencyIds": [
+      "LKR"
+    ]
+  },
+  {
+    "id": "central-bank-of-sudan",
+    "name": "Central Bank of Sudan",
+    "nativeName": "بنك السودان المركزي",
+    "websiteUrl": null,
+    "establishmentYear": 1960,
+    "countryIds": [
+      "SD"
+    ],
+    "currencyIds": [
+      "SDG"
+    ]
+  },
+  {
+    "id": "central-bank-of-suriname",
+    "name": "Central Bank of Suriname",
+    "nativeName": "Centrale Bank van Suriname",
+    "websiteUrl": "https://www.cbvs.sr/",
+    "establishmentYear": 1957,
+    "countryIds": [
+      "SR"
+    ],
+    "currencyIds": [
+      "SRD"
+    ]
+  },
+  {
+    "id": "sveriges-riksbank",
+    "name": "Sveriges Riksbank",
+    "nativeName": null,
+    "websiteUrl": null,
+    "establishmentYear": 1668,
+    "countryIds": [
+      "SE"
+    ],
+    "currencyIds": [
+      "SEK"
+    ]
+  },
+  {
+    "id": "swiss-national-bank",
+    "name": "Swiss National Bank",
+    "nativeName": "Schweizerische Nationalbank",
+    "websiteUrl": null,
+    "establishmentYear": 1906,
+    "countryIds": [
+      "CH"
+    ],
+    "currencyIds": [
+      "CHF"
+    ]
+  },
+  {
+    "id": "central-bank-of-syria",
+    "name": "Central Bank of Syria",
+    "nativeName": "مصرف سورية المركزي",
+    "websiteUrl": "https://www.cb.gov.sy/",
+    "establishmentYear": 1953,
+    "countryIds": [
+      "SY"
+    ],
+    "currencyIds": [
+      "SYP"
+    ]
+  },
+  {
+    "id": "central-bank-of-taiwan",
+    "name": "Central Bank of the Republic of China (Taiwan)",
+    "nativeName": "中華民國中央銀行",
+    "websiteUrl": null,
+    "establishmentYear": 1961,
+    "countryIds": [
+      "TW"
+    ],
+    "currencyIds": [
+      "TWD"
+    ]
+  },
+  {
+    "id": "national-bank-of-tajikistan",
+    "name": "National Bank of Tajikistan",
+    "nativeName": "Бонки миллии Тоҷикистон",
+    "websiteUrl": null,
+    "establishmentYear": 1991,
+    "countryIds": [
+      "TJ"
+    ],
+    "currencyIds": [
+      "TJS"
+    ]
+  },
+  {
+    "id": "bank-of-tanzania",
+    "name": "Bank of Tanzania",
+    "nativeName": "Benki Kuu ya Tanzania",
+    "websiteUrl": null,
+    "establishmentYear": 1965,
+    "countryIds": [
+      "TZ"
+    ],
+    "currencyIds": [
+      "TZS"
+    ]
+  },
+  {
+    "id": "bank-of-thailand",
+    "name": "Bank of Thailand",
+    "nativeName": "ธนาคารแห่งประเทศไทย",
+    "websiteUrl": null,
+    "establishmentYear": 1942,
+    "countryIds": [
+      "TH"
+    ],
+    "currencyIds": [
+      "THB"
+    ]
+  },
+  {
+    "id": "national-reserve-bank-of-tonga",
+    "name": "National Reserve Bank of Tonga",
+    "nativeName": "Pangikē Pule Fakafonua ʻo Tonga",
+    "websiteUrl": "http://www.reservebank.to/",
+    "establishmentYear": 1989,
+    "countryIds": [
+      "TO"
+    ],
+    "currencyIds": [
+      "TOP"
+    ]
+  },
+  {
+    "id": "transnistrian-republican-bank",
+    "name": "Transnistrian Republican Bank",
+    "nativeName": "Банка Републиканэ Нистрянэ",
+    "websiteUrl": null,
+    "establishmentYear": 1992,
+    "countryIds": [],
+    "currencyIds": []
+  },
+  {
+    "id": "central-bank-of-trinidad-and-tobago",
+    "name": "Central Bank of Trinidad and Tobago",
+    "nativeName": null,
+    "websiteUrl": null,
+    "establishmentYear": 1964,
+    "countryIds": [
+      "TT"
+    ],
+    "currencyIds": [
+      "TTD"
+    ]
+  },
+  {
+    "id": "central-bank-of-tunisia",
+    "name": "Central Bank of Tunisia",
+    "nativeName": "البنك المركزي التونسي",
+    "websiteUrl": null,
+    "establishmentYear": 1958,
+    "countryIds": [
+      "TN"
+    ],
+    "currencyIds": [
+      "TND"
+    ]
+  },
+  {
+    "id": "central-bank-of-turkey",
+    "name": "Central Bank of the Republic of Turkey",
+    "nativeName": "Türkiye Cumhuriyet Merkez Bankası",
+    "websiteUrl": null,
+    "establishmentYear": 1930,
+    "countryIds": [
+      "TR"
+    ],
+    "currencyIds": [
+      "TRY"
+    ]
+  },
+  {
+    "id": "central-bank-of-turkmenistan",
+    "name": "Central Bank of Turkmenistan",
+    "nativeName": "Türkmenistanyň Merkezi Banky",
+    "websiteUrl": null,
+    "establishmentYear": 1991,
+    "countryIds": [
+      "TM"
+    ],
+    "currencyIds": [
+      "TMT"
+    ]
+  },
+  {
+    "id": "bank-of-uganda",
+    "name": "Bank of Uganda",
+    "nativeName": "Benki Kuu ya Uganda",
+    "websiteUrl": null,
+    "establishmentYear": 1966,
+    "countryIds": [
+      "UG"
+    ],
+    "currencyIds": [
+      "UGX"
+    ]
+  },
+  {
+    "id": "national-bank-of-ukraine",
+    "name": "National Bank of Ukraine",
+    "nativeName": "Національний банк України",
+    "websiteUrl": null,
+    "establishmentYear": 1991,
+    "countryIds": [
+      "UA"
+    ],
+    "currencyIds": [
+      "UAH"
+    ]
+  },
+  {
+    "id": "central-bank-of-united-arab-emirates",
+    "name": "Central Bank of the United Arab Emirates",
+    "nativeName": "مصرف الإمارات العربية المتحدة المركزي",
+    "websiteUrl": "https://centralbank.ae/en",
+    "establishmentYear": 1980,
+    "countryIds": [
+      "AE"
+    ],
+    "currencyIds": [
+      "AED"
+    ]
+  },
+  {
+    "id": "bank-of-england",
+    "name": "Bank of England",
+    "nativeName": null,
+    "websiteUrl": null,
+    "establishmentYear": 1694,
+    "countryIds": [
+      "GB"
+    ],
+    "currencyIds": [
+      "GBP"
+    ]
+  },
+  {
+    "id": "federal-reserve",
+    "name": "Federal Reserve",
+    "nativeName": null,
+    "websiteUrl": null,
+    "establishmentYear": 1913,
+    "countryIds": [
+      "US"
+    ],
+    "currencyIds": [
+      "USD"
+    ]
+  },
+  {
+    "id": "central-bank-of-uruguay",
+    "name": "Central Bank of Uruguay",
+    "nativeName": "Banco Central del Uruguay",
+    "websiteUrl": null,
+    "establishmentYear": 1967,
+    "countryIds": [
+      "UY"
+    ],
+    "currencyIds": [
+      "UYU"
+    ]
+  },
+  {
+    "id": "central-bank-of-uzbekistan",
+    "name": "Central Bank of the Republic of Uzbekistan",
+    "nativeName": "O‘zbekiston Respublikasi Markaziy Banki",
+    "websiteUrl": null,
+    "establishmentYear": 1991,
+    "countryIds": [
+      "UZ"
+    ],
+    "currencyIds": [
+      "UZS"
+    ]
+  },
+  {
+    "id": "reserve-bank-of-vanuatu",
+    "name": "Reserve Bank of Vanuatu",
+    "nativeName": "Reserve Bank blong Vanuatu",
+    "websiteUrl": null,
+    "establishmentYear": 1981,
+    "countryIds": [
+      "VU"
+    ],
+    "currencyIds": [
+      "VUV"
+    ]
+  },
+  {
+    "id": "central-bank-of-venezuela",
+    "name": "Central Bank of Venezuela",
+    "nativeName": "Banco Central de Venezuela",
+    "websiteUrl": null,
+    "establishmentYear": 1939,
+    "countryIds": [
+      "VE"
+    ],
+    "currencyIds": [
+      "VES"
+    ]
+  },
+  {
+    "id": "state-bank-of-vietnam",
+    "name": "State Bank of Vietnam",
+    "nativeName": "Ngân hàng nhà nước Việt Nam",
+    "websiteUrl": null,
+    "establishmentYear": 1951,
+    "countryIds": [
+      "VN"
+    ],
+    "currencyIds": [
+      "VND"
+    ]
+  },
+  {
+    "id": "central-bank-of-yemen",
+    "name": "Central Bank of Yemen",
+    "nativeName": "البنك المركزي اليمني",
+    "websiteUrl": "https://cby-ye.com/",
+    "establishmentYear": 1971,
+    "countryIds": [
+      "YE"
+    ],
+    "currencyIds": [
+      "YER"
+    ]
+  },
+  {
+    "id": "bank-of-zambia",
+    "name": "Bank of Zambia",
+    "nativeName": null,
+    "websiteUrl": null,
+    "establishmentYear": 1964,
+    "countryIds": [
+      "ZM"
+    ],
+    "currencyIds": [
+      "ZMW"
+    ]
+  },
+  {
+    "id": "reserve-bank-of-zimbabwe",
+    "name": "Reserve Bank of Zimbabwe",
+    "nativeName": null,
+    "websiteUrl": null,
+    "establishmentYear": 1964,
+    "countryIds": [
+      "ZW"
+    ],
+    "currencyIds": [
+      "ZWG"
+    ]
+  }
+]

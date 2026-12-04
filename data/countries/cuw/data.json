@@ -1,0 +1,122 @@
+{
+  "id": "CW",
+  "name": "Curaçao",
+  "aliases": [
+    "Country of Curaçao",
+    "Island Territory of Curaçao"
+  ],
+  "nativeName": "Curaçao",
+  "iso3": "CUW",
+  "numericCode": "531",
+  "phoneCode": "599",
+  "tld": ".cw",
+  "latitude": 12.116667,
+  "longitude": -68.933333,
+  "flagId": "cw",
+  "regionId": "americas",
+  "subregionId": "caribbean",
+  "currencyIds": [
+    "XCG"
+  ],
+  "timezoneIds": [
+    "America/Curacao"
+  ],
+  "officialLanguageIds": [
+    "nl",
+    "en"
+  ],
+  "otherLanguageIds": [],
+  "translations": [
+    {
+      "locale": "ko",
+      "name": "퀴라소",
+      "aliases": [
+        "쿠라사오",
+        "퀴라소 섬"
+      ]
+    },
+    {
+      "locale": "pt-BR",
+      "name": "Curaçao"
+    },
+    {
+      "locale": "pt",
+      "name": "Curaçao",
+      "aliases": [
+        "Curaçau"
+      ]
+    },
+    {
+      "locale": "nl",
+      "name": "Curaçao",
+      "aliases": [
+        "Land Curaçao"
+      ]
+    },
+    {
+      "locale": "fa",
+      "name": "کوراسائو"
+    },
+    {
+      "locale": "de",
+      "name": "Curaçao"
+    },
+    {
+      "locale": "fr",
+      "name": "Curaçao"
+    },
+    {
+      "locale": "it",
+      "name": "Curaçao"
+    },
+    {
+      "locale": "zh-CN",
+      "name": "库拉索",
+      "aliases": [
+        "库拉索岛"
+      ]
+    },
+    {
+      "locale": "tr",
+      "name": "Curaçao",
+      "aliases": [
+        "Kurasao"
+      ]
+    },
+    {
+      "locale": "ru",
+      "name": "Кюрасао"
+    },
+    {
+      "locale": "uk",
+      "name": "Кюрасао",
+      "aliases": [
+        "Курасао"
+      ]
+    },
+    {
+      "locale": "pl",
+      "name": "Curaçao"
+    },
+    {
+      "locale": "hr",
+      "name": "Curaçao"
+    },
+    {
+      "locale": "es",
+      "name": "Curazao",
+      "aliases": [
+        "Isla de Curazao"
+      ]
+    },
+    {
+      "locale": "ja",
+      "name": "キュラソー",
+      "aliases": [
+        "オランダ領キュラソー",
+        "キュラソー島"
+      ]
+    }
+  ],
+  "states": []
+}

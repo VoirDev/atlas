@@ -1,0 +1,48 @@
+public final class dev/voir/atlas/spring/AtlasAssetsAutoConfiguration {
+	public fun <init> ()V
+	public final fun atlasAssetsWebMvcConfigurer (Ldev/voir/atlas/spring/AtlasProperties;Lorg/springframework/core/io/ResourceLoader;)Lorg/springframework/web/servlet/config/annotation/WebMvcConfigurer;
+}
+
+public final class dev/voir/atlas/spring/AtlasAutoConfiguration {
+	public fun <init> ()V
+	public final fun atlas (Ldev/voir/atlas/spring/AtlasProperties;Lorg/springframework/beans/factory/ObjectProvider;Lorg/springframework/context/ApplicationContext;)Ldev/voir/atlas/Atlas;
+}
+
+public final class dev/voir/atlas/spring/AtlasCatalogAutoConfiguration {
+	public fun <init> ()V
+}
+
+public abstract interface class dev/voir/atlas/spring/AtlasCustomizer {
+	public abstract fun customize (Ldev/voir/atlas/AtlasBuilder;)V
+}
+
+public final class dev/voir/atlas/spring/AtlasProperties {
+	public fun <init> ()V
+	public final fun getAssetBaseUrl ()Ljava/lang/String;
+	public final fun getAssets ()Ldev/voir/atlas/spring/AtlasProperties$Assets;
+	public final fun getCities ()Ldev/voir/atlas/spring/AtlasProperties$CountryList;
+	public final fun getDatasets ()Ljava/util/List;
+	public final fun getLocales ()Ljava/util/List;
+	public final fun getStates ()Ldev/voir/atlas/spring/AtlasProperties$CountryList;
+	public final fun setAssetBaseUrl (Ljava/lang/String;)V
+	public final fun setAssets (Ldev/voir/atlas/spring/AtlasProperties$Assets;)V
+	public final fun setCities (Ldev/voir/atlas/spring/AtlasProperties$CountryList;)V
+	public final fun setDatasets (Ljava/util/List;)V
+	public final fun setLocales (Ljava/util/List;)V
+	public final fun setStates (Ldev/voir/atlas/spring/AtlasProperties$CountryList;)V
+}
+
+public final class dev/voir/atlas/spring/AtlasProperties$Assets {
+	public fun <init> ()V
+	public final fun getPath ()Ljava/lang/String;
+	public final fun getServe ()Z
+	public final fun setPath (Ljava/lang/String;)V
+	public final fun setServe (Z)V
+}
+
+public final class dev/voir/atlas/spring/AtlasProperties$CountryList {
+	public fun <init> ()V
+	public final fun getCountries ()Ljava/util/List;
+	public final fun setCountries (Ljava/util/List;)V
+}
+

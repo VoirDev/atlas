@@ -1,0 +1,98 @@
+{
+  "id": "MS",
+  "name": "Montserrat",
+  "aliases": [],
+  "nativeName": "Montserrat",
+  "iso3": "MSR",
+  "numericCode": "500",
+  "phoneCode": "1",
+  "tld": ".ms",
+  "latitude": 16.75,
+  "longitude": -62.2,
+  "flagId": "ms",
+  "regionId": "americas",
+  "subregionId": "caribbean",
+  "currencyIds": [
+    "XCD"
+  ],
+  "timezoneIds": [
+    "America/Montserrat"
+  ],
+  "officialLanguageIds": [
+    "en"
+  ],
+  "otherLanguageIds": [],
+  "translations": [
+    {
+      "locale": "ko",
+      "name": "몬트세라트",
+      "aliases": [
+        "몬트세랫"
+      ]
+    },
+    {
+      "locale": "pt-BR",
+      "name": "Montserrat"
+    },
+    {
+      "locale": "pt",
+      "name": "Monserrate",
+      "aliases": [
+        "Montserrat"
+      ]
+    },
+    {
+      "locale": "nl",
+      "name": "Montserrat"
+    },
+    {
+      "locale": "hr",
+      "name": "Montserrat"
+    },
+    {
+      "locale": "fa",
+      "name": "مونت‌سرات"
+    },
+    {
+      "locale": "de",
+      "name": "Montserrat"
+    },
+    {
+      "locale": "es",
+      "name": "Montserrat"
+    },
+    {
+      "locale": "fr",
+      "name": "Montserrat"
+    },
+    {
+      "locale": "ja",
+      "name": "モントセラト"
+    },
+    {
+      "locale": "it",
+      "name": "Montserrat"
+    },
+    {
+      "locale": "zh-CN",
+      "name": "蒙特塞拉特"
+    },
+    {
+      "locale": "tr",
+      "name": "Montserrat"
+    },
+    {
+      "locale": "ru",
+      "name": "Монтсеррат"
+    },
+    {
+      "locale": "uk",
+      "name": "Монтсеррат"
+    },
+    {
+      "locale": "pl",
+      "name": "Montserrat"
+    }
+  ],
+  "states": []
+}

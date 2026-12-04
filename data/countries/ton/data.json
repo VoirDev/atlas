@@ -1,0 +1,222 @@
+{
+  "id": "TO",
+  "name": "Tonga",
+  "aliases": [
+    "Kingdom of Tonga"
+  ],
+  "nativeName": "Tonga",
+  "iso3": "TON",
+  "numericCode": "776",
+  "phoneCode": "676",
+  "tld": ".to",
+  "latitude": -20,
+  "longitude": -175,
+  "flagId": "to",
+  "regionId": "oceania",
+  "subregionId": "polynesia",
+  "currencyIds": [
+    "TOP"
+  ],
+  "timezoneIds": [
+    "Pacific/Tongatapu"
+  ],
+  "officialLanguageIds": [
+    "to",
+    "en"
+  ],
+  "otherLanguageIds": [],
+  "translations": [
+    {
+      "locale": "ko",
+      "name": "통가"
+    },
+    {
+      "locale": "pt-BR",
+      "name": "Tonga"
+    },
+    {
+      "locale": "pt",
+      "name": "Tonga"
+    },
+    {
+      "locale": "nl",
+      "name": "Tonga",
+      "aliases": [
+        "Koninkrijk Tonga"
+      ]
+    },
+    {
+      "locale": "hr",
+      "name": "Tonga"
+    },
+    {
+      "locale": "fa",
+      "name": "تونگا"
+    },
+    {
+      "locale": "de",
+      "name": "Tonga"
+    },
+    {
+      "locale": "es",
+      "name": "Tonga",
+      "aliases": [
+        "Reino de Tonga"
+      ]
+    },
+    {
+      "locale": "fr",
+      "name": "Tonga",
+      "aliases": [
+        "Royaume des Tonga"
+      ]
+    },
+    {
+      "locale": "ja",
+      "name": "トンガ",
+      "aliases": [
+        "トンガ王国"
+      ]
+    },
+    {
+      "locale": "it",
+      "name": "Tonga"
+    },
+    {
+      "locale": "zh-CN",
+      "name": "汤加"
+    },
+    {
+      "locale": "tr",
+      "name": "Tonga"
+    },
+    {
+      "locale": "ru",
+      "name": "Тонга",
+      "aliases": [
+        "Королевство Тонга"
+      ]
+    },
+    {
+      "locale": "uk",
+      "name": "Тонга"
+    },
+    {
+      "locale": "pl",
+      "name": "Tonga"
+    }
+  ],
+  "states": [
+    {
+      "id": "TO-05",
+      "name": "Vavaʻu",
+      "stateCode": "05",
+      "latitude": -18.622756,
+      "longitude": -173.9902982,
+      "type": "division",
+      "translations": [],
+      "cities": [
+        {
+          "id": 107047,
+          "name": "Neiafu",
+          "latitude": -18.6506,
+          "longitude": -173.98404,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "TO-04",
+      "name": "Tongatapu",
+      "stateCode": "04",
+      "latitude": -21.1465968,
+      "longitude": -175.2515482,
+      "type": "division",
+      "translations": [],
+      "cities": [
+        {
+          "id": 107044,
+          "name": "Haveluloto",
+          "latitude": -21.15216,
+          "longitude": -175.21333,
+          "translations": []
+        },
+        {
+          "id": 107046,
+          "name": "Kolonga",
+          "latitude": -21.13333,
+          "longitude": -175.06667,
+          "translations": []
+        },
+        {
+          "id": 107048,
+          "name": "Nuku‘alofa",
+          "latitude": -21.13938,
+          "longitude": -175.2018,
+          "translations": []
+        },
+        {
+          "id": 107050,
+          "name": "Vaini",
+          "latitude": -21.19292,
+          "longitude": -175.17678,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "TO-02",
+      "name": "Haʻapai",
+      "stateCode": "02",
+      "latitude": -19.75,
+      "longitude": -174.366667,
+      "type": "division",
+      "translations": [],
+      "cities": [
+        {
+          "id": 107049,
+          "name": "Pangai",
+          "latitude": -19.81468,
+          "longitude": -174.35423,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "TO-03",
+      "name": "Niuas",
+      "stateCode": "03",
+      "latitude": -15.9594,
+      "longitude": -173.783,
+      "type": "division",
+      "translations": [],
+      "cities": [
+        {
+          "id": 107045,
+          "name": "Hihifo",
+          "latitude": -15.9544,
+          "longitude": -173.79616,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "TO-01",
+      "name": "ʻEua",
+      "stateCode": "01",
+      "latitude": 37.09024,
+      "longitude": -95.712891,
+      "type": "division",
+      "translations": [],
+      "cities": [
+        {
+          "id": 107051,
+          "name": "‘Ohonua",
+          "latitude": -21.33333,
+          "longitude": -174.95,
+          "translations": []
+        }
+      ]
+    }
+  ]
+}

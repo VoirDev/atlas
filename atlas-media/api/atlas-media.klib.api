@@ -1,0 +1,135 @@
+// Klib ABI Dump
+// Targets: [iosArm64, iosSimulatorArm64, js, wasmJs]
+// Rendering settings:
+// - Signature version: 2
+// - Show manifest properties: true
+// - Show declarations: true
+
+// Library unique name: <dev.voir.atlas:atlas-media>
+final enum class dev.voir.atlas.media/ImageAspectRatio : kotlin/Enum<dev.voir.atlas.media/ImageAspectRatio> { // dev.voir.atlas.media/ImageAspectRatio|null[0]
+    enum entry SQUARE // dev.voir.atlas.media/ImageAspectRatio.SQUARE|null[0]
+    enum entry WIDE // dev.voir.atlas.media/ImageAspectRatio.WIDE|null[0]
+
+    final val entries // dev.voir.atlas.media/ImageAspectRatio.entries|#static{}entries[0]
+        final fun <get-entries>(): kotlin.enums/EnumEntries<dev.voir.atlas.media/ImageAspectRatio> // dev.voir.atlas.media/ImageAspectRatio.entries.<get-entries>|<get-entries>#static(){}[0]
+
+    final fun valueOf(kotlin/String): dev.voir.atlas.media/ImageAspectRatio // dev.voir.atlas.media/ImageAspectRatio.valueOf|valueOf#static(kotlin.String){}[0]
+    final fun values(): kotlin/Array<dev.voir.atlas.media/ImageAspectRatio> // dev.voir.atlas.media/ImageAspectRatio.values|values#static(){}[0]
+}
+
+final enum class dev.voir.atlas.media/ImageFormat : kotlin/Enum<dev.voir.atlas.media/ImageFormat> { // dev.voir.atlas.media/ImageFormat|null[0]
+    enum entry JPG // dev.voir.atlas.media/ImageFormat.JPG|null[0]
+    enum entry PNG // dev.voir.atlas.media/ImageFormat.PNG|null[0]
+    enum entry SVG // dev.voir.atlas.media/ImageFormat.SVG|null[0]
+    enum entry WEBP // dev.voir.atlas.media/ImageFormat.WEBP|null[0]
+
+    final val entries // dev.voir.atlas.media/ImageFormat.entries|#static{}entries[0]
+        final fun <get-entries>(): kotlin.enums/EnumEntries<dev.voir.atlas.media/ImageFormat> // dev.voir.atlas.media/ImageFormat.entries.<get-entries>|<get-entries>#static(){}[0]
+
+    final fun valueOf(kotlin/String): dev.voir.atlas.media/ImageFormat // dev.voir.atlas.media/ImageFormat.valueOf|valueOf#static(kotlin.String){}[0]
+    final fun values(): kotlin/Array<dev.voir.atlas.media/ImageFormat> // dev.voir.atlas.media/ImageFormat.values|values#static(){}[0]
+}
+
+final enum class dev.voir.atlas.media/ImageSize : kotlin/Enum<dev.voir.atlas.media/ImageSize> { // dev.voir.atlas.media/ImageSize|null[0]
+    enum entry LG // dev.voir.atlas.media/ImageSize.LG|null[0]
+    enum entry MD // dev.voir.atlas.media/ImageSize.MD|null[0]
+    enum entry SM // dev.voir.atlas.media/ImageSize.SM|null[0]
+    enum entry XL // dev.voir.atlas.media/ImageSize.XL|null[0]
+    enum entry XS // dev.voir.atlas.media/ImageSize.XS|null[0]
+
+    final val entries // dev.voir.atlas.media/ImageSize.entries|#static{}entries[0]
+        final fun <get-entries>(): kotlin.enums/EnumEntries<dev.voir.atlas.media/ImageSize> // dev.voir.atlas.media/ImageSize.entries.<get-entries>|<get-entries>#static(){}[0]
+    final val pixels // dev.voir.atlas.media/ImageSize.pixels|{}pixels[0]
+        final fun <get-pixels>(): kotlin/Int // dev.voir.atlas.media/ImageSize.pixels.<get-pixels>|<get-pixels>(){}[0]
+
+    final fun valueOf(kotlin/String): dev.voir.atlas.media/ImageSize // dev.voir.atlas.media/ImageSize.valueOf|valueOf#static(kotlin.String){}[0]
+    final fun values(): kotlin/Array<dev.voir.atlas.media/ImageSize> // dev.voir.atlas.media/ImageSize.values|values#static(){}[0]
+}
+
+final class dev.voir.atlas.media/Flag { // dev.voir.atlas.media/Flag|null[0]
+    final val caption // dev.voir.atlas.media/Flag.caption|{}caption[0]
+        final fun <get-caption>(): kotlin/String // dev.voir.atlas.media/Flag.caption.<get-caption>|<get-caption>(){}[0]
+    final val emoji // dev.voir.atlas.media/Flag.emoji|{}emoji[0]
+        final fun <get-emoji>(): kotlin/String // dev.voir.atlas.media/Flag.emoji.<get-emoji>|<get-emoji>(){}[0]
+    final val id // dev.voir.atlas.media/Flag.id|{}id[0]
+        final fun <get-id>(): dev.voir.atlas/FlagId // dev.voir.atlas.media/Flag.id.<get-id>|<get-id>(){}[0]
+    final val square // dev.voir.atlas.media/Flag.square|{}square[0]
+        final fun <get-square>(): dev.voir.atlas.media/MediaAsset? // dev.voir.atlas.media/Flag.square.<get-square>|<get-square>(){}[0]
+    final val wide // dev.voir.atlas.media/Flag.wide|{}wide[0]
+        final fun <get-wide>(): dev.voir.atlas.media/MediaAsset? // dev.voir.atlas.media/Flag.wide.<get-wide>|<get-wide>(){}[0]
+
+    final fun toString(): kotlin/String // dev.voir.atlas.media/Flag.toString|toString(){}[0]
+}
+
+final class dev.voir.atlas.media/FlagCatalog { // dev.voir.atlas.media/FlagCatalog|null[0]
+    final val all // dev.voir.atlas.media/FlagCatalog.all|{}all[0]
+        final fun <get-all>(): kotlin.collections/List<dev.voir.atlas.media/Flag> // dev.voir.atlas.media/FlagCatalog.all.<get-all>|<get-all>(){}[0]
+
+    final fun get(dev.voir.atlas/FlagId): dev.voir.atlas.media/Flag? // dev.voir.atlas.media/FlagCatalog.get|get(dev.voir.atlas.FlagId){}[0]
+    final fun get(kotlin/String): dev.voir.atlas.media/Flag? // dev.voir.atlas.media/FlagCatalog.get|get(kotlin.String){}[0]
+    final fun search(kotlin/String, kotlin/Int? = ...): kotlin.collections/List<dev.voir.atlas.media/Flag> // dev.voir.atlas.media/FlagCatalog.search|search(kotlin.String;kotlin.Int?){}[0]
+}
+
+final class dev.voir.atlas.media/ImageFile { // dev.voir.atlas.media/ImageFile|null[0]
+    final val format // dev.voir.atlas.media/ImageFile.format|{}format[0]
+        final fun <get-format>(): dev.voir.atlas.media/ImageFormat // dev.voir.atlas.media/ImageFile.format.<get-format>|<get-format>(){}[0]
+    final val height // dev.voir.atlas.media/ImageFile.height|{}height[0]
+        final fun <get-height>(): kotlin/Int? // dev.voir.atlas.media/ImageFile.height.<get-height>|<get-height>(){}[0]
+    final val path // dev.voir.atlas.media/ImageFile.path|{}path[0]
+        final fun <get-path>(): kotlin/String // dev.voir.atlas.media/ImageFile.path.<get-path>|<get-path>(){}[0]
+    final val url // dev.voir.atlas.media/ImageFile.url|{}url[0]
+        final fun <get-url>(): kotlin/String // dev.voir.atlas.media/ImageFile.url.<get-url>|<get-url>(){}[0]
+    final val width // dev.voir.atlas.media/ImageFile.width|{}width[0]
+        final fun <get-width>(): kotlin/Int? // dev.voir.atlas.media/ImageFile.width.<get-width>|<get-width>(){}[0]
+
+    final fun toString(): kotlin/String // dev.voir.atlas.media/ImageFile.toString|toString(){}[0]
+}
+
+final class dev.voir.atlas.media/MediaAsset { // dev.voir.atlas.media/MediaAsset|null[0]
+    final val aspectRatio // dev.voir.atlas.media/MediaAsset.aspectRatio|{}aspectRatio[0]
+        final fun <get-aspectRatio>(): dev.voir.atlas.media/ImageAspectRatio // dev.voir.atlas.media/MediaAsset.aspectRatio.<get-aspectRatio>|<get-aspectRatio>(){}[0]
+    final val description // dev.voir.atlas.media/MediaAsset.description|{}description[0]
+        final fun <get-description>(): kotlin/String // dev.voir.atlas.media/MediaAsset.description.<get-description>|<get-description>(){}[0]
+    final val files // dev.voir.atlas.media/MediaAsset.files|{}files[0]
+        final fun <get-files>(): kotlin.collections/List<dev.voir.atlas.media/ImageFile> // dev.voir.atlas.media/MediaAsset.files.<get-files>|<get-files>(){}[0]
+    final val id // dev.voir.atlas.media/MediaAsset.id|{}id[0]
+        final fun <get-id>(): dev.voir.atlas/MediaAssetId // dev.voir.atlas.media/MediaAsset.id.<get-id>|<get-id>(){}[0]
+    final val key // dev.voir.atlas.media/MediaAsset.key|{}key[0]
+        final fun <get-key>(): kotlin/String // dev.voir.atlas.media/MediaAsset.key.<get-key>|<get-key>(){}[0]
+    final val svg // dev.voir.atlas.media/MediaAsset.svg|{}svg[0]
+        final fun <get-svg>(): dev.voir.atlas.media/ImageFile // dev.voir.atlas.media/MediaAsset.svg.<get-svg>|<get-svg>(){}[0]
+
+    final fun file(dev.voir.atlas.media/ImageFormat, dev.voir.atlas.media/ImageSize = ...): dev.voir.atlas.media/ImageFile? // dev.voir.atlas.media/MediaAsset.file|file(dev.voir.atlas.media.ImageFormat;dev.voir.atlas.media.ImageSize){}[0]
+    final fun toString(): kotlin/String // dev.voir.atlas.media/MediaAsset.toString|toString(){}[0]
+}
+
+final class dev.voir.atlas.media/MediaAssetCatalog { // dev.voir.atlas.media/MediaAssetCatalog|null[0]
+    final val all // dev.voir.atlas.media/MediaAssetCatalog.all|{}all[0]
+        final fun <get-all>(): kotlin.collections/List<dev.voir.atlas.media/MediaAsset> // dev.voir.atlas.media/MediaAssetCatalog.all.<get-all>|<get-all>(){}[0]
+
+    final fun get(dev.voir.atlas/MediaAssetId): dev.voir.atlas.media/MediaAsset? // dev.voir.atlas.media/MediaAssetCatalog.get|get(dev.voir.atlas.MediaAssetId){}[0]
+    final fun get(kotlin/String): dev.voir.atlas.media/MediaAsset? // dev.voir.atlas.media/MediaAssetCatalog.get|get(kotlin.String){}[0]
+}
+
+final object dev.voir.atlas.media/Flags : dev.voir.atlas/Dataset<dev.voir.atlas.media/FlagCatalog>, dev.voir.atlas/DatasetInstallation<dev.voir.atlas.media/FlagCatalog> { // dev.voir.atlas.media/Flags|null[0]
+    final val dataset // dev.voir.atlas.media/Flags.dataset|{}dataset[0]
+        final fun <get-dataset>(): dev.voir.atlas/Dataset<dev.voir.atlas.media/FlagCatalog> // dev.voir.atlas.media/Flags.dataset.<get-dataset>|<get-dataset>(){}[0]
+    final val name // dev.voir.atlas.media/Flags.name|{}name[0]
+        final fun <get-name>(): kotlin/String // dev.voir.atlas.media/Flags.name.<get-name>|<get-name>(){}[0]
+
+    final fun load(dev.voir.atlas/DatasetContext): dev.voir.atlas.media/FlagCatalog // dev.voir.atlas.media/Flags.load|load(dev.voir.atlas.DatasetContext){}[0]
+}
+
+final object dev.voir.atlas.media/MediaAssets : dev.voir.atlas/Dataset<dev.voir.atlas.media/MediaAssetCatalog>, dev.voir.atlas/DatasetInstallation<dev.voir.atlas.media/MediaAssetCatalog> { // dev.voir.atlas.media/MediaAssets|null[0]
+    final val dataset // dev.voir.atlas.media/MediaAssets.dataset|{}dataset[0]
+        final fun <get-dataset>(): dev.voir.atlas/Dataset<dev.voir.atlas.media/MediaAssetCatalog> // dev.voir.atlas.media/MediaAssets.dataset.<get-dataset>|<get-dataset>(){}[0]
+    final val name // dev.voir.atlas.media/MediaAssets.name|{}name[0]
+        final fun <get-name>(): kotlin/String // dev.voir.atlas.media/MediaAssets.name.<get-name>|<get-name>(){}[0]
+
+    final fun load(dev.voir.atlas/DatasetContext): dev.voir.atlas.media/MediaAssetCatalog // dev.voir.atlas.media/MediaAssets.load|load(dev.voir.atlas.DatasetContext){}[0]
+}
+
+final val dev.voir.atlas.media/flags // dev.voir.atlas.media/flags|@dev.voir.atlas.Atlas{}flags[0]
+    final fun (dev.voir.atlas/Atlas).<get-flags>(): dev.voir.atlas.media/FlagCatalog // dev.voir.atlas.media/flags.<get-flags>|<get-flags>@dev.voir.atlas.Atlas(){}[0]
+final val dev.voir.atlas.media/mediaAssets // dev.voir.atlas.media/mediaAssets|@dev.voir.atlas.Atlas{}mediaAssets[0]
+    final fun (dev.voir.atlas/Atlas).<get-mediaAssets>(): dev.voir.atlas.media/MediaAssetCatalog // dev.voir.atlas.media/mediaAssets.<get-mediaAssets>|<get-mediaAssets>@dev.voir.atlas.Atlas(){}[0]

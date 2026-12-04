@@ -1,0 +1,317 @@
+{
+  "id": "QA",
+  "name": "Qatar",
+  "aliases": [
+    "State of Qatar"
+  ],
+  "nativeName": "قطر",
+  "iso3": "QAT",
+  "numericCode": "634",
+  "phoneCode": "974",
+  "tld": ".qa",
+  "latitude": 25.5,
+  "longitude": 51.25,
+  "flagId": "qa",
+  "regionId": "asia",
+  "subregionId": "western-asia",
+  "currencyIds": [
+    "QAR"
+  ],
+  "timezoneIds": [
+    "Asia/Qatar"
+  ],
+  "officialLanguageIds": [
+    "ar"
+  ],
+  "otherLanguageIds": [],
+  "translations": [
+    {
+      "locale": "ko",
+      "name": "카타르"
+    },
+    {
+      "locale": "pt-BR",
+      "name": "Catar",
+      "aliases": [
+        "Estado do Catar",
+        "Qatar"
+      ]
+    },
+    {
+      "locale": "pt",
+      "name": "Catar",
+      "aliases": [
+        "Estado do Catar",
+        "Qatar"
+      ]
+    },
+    {
+      "locale": "nl",
+      "name": "Qatar",
+      "aliases": [
+        "Staat Qatar"
+      ]
+    },
+    {
+      "locale": "hr",
+      "name": "Katar"
+    },
+    {
+      "locale": "fa",
+      "name": "قطر"
+    },
+    {
+      "locale": "de",
+      "name": "Katar",
+      "aliases": [
+        "Qatar",
+        "Staat Katar"
+      ]
+    },
+    {
+      "locale": "es",
+      "name": "Catar",
+      "aliases": [
+        "Estado de Catar"
+      ]
+    },
+    {
+      "locale": "fr",
+      "name": "Qatar",
+      "aliases": [
+        "Katar"
+      ]
+    },
+    {
+      "locale": "ja",
+      "name": "カタール",
+      "aliases": [
+        "カタール国"
+      ]
+    },
+    {
+      "locale": "it",
+      "name": "Qatar"
+    },
+    {
+      "locale": "zh-CN",
+      "name": "卡塔尔",
+      "aliases": [
+        "卡塔尔国"
+      ]
+    },
+    {
+      "locale": "tr",
+      "name": "Katar"
+    },
+    {
+      "locale": "ru",
+      "name": "Катар",
+      "aliases": [
+        "Государство Катар"
+      ]
+    },
+    {
+      "locale": "uk",
+      "name": "Катар"
+    },
+    {
+      "locale": "pl",
+      "name": "Katar"
+    }
+  ],
+  "states": [
+    {
+      "id": "QA-RA",
+      "name": "Al Rayyan",
+      "stateCode": "RA",
+      "latitude": 25.2522551,
+      "longitude": 51.4388713,
+      "type": "municipality",
+      "translations": [],
+      "cities": [
+        {
+          "id": 89861,
+          "name": "Ar Rayyān",
+          "latitude": 25.29194,
+          "longitude": 51.42444,
+          "translations": []
+        },
+        {
+          "id": 89869,
+          "name": "Umm Bāb",
+          "latitude": 25.21417,
+          "longitude": 50.80722,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "QA-SH",
+      "name": "Al-Shahaniya",
+      "stateCode": "SH",
+      "latitude": 25.4106386,
+      "longitude": 51.1846025,
+      "type": "municipality",
+      "translations": [],
+      "cities": [
+        {
+          "id": 89857,
+          "name": "Al Jumaylīyah",
+          "latitude": 25.61068,
+          "longitude": 51.09108,
+          "translations": []
+        },
+        {
+          "id": 89863,
+          "name": "Ash Shīḩānīyah",
+          "latitude": 25.37088,
+          "longitude": 51.22264,
+          "translations": []
+        },
+        {
+          "id": 89865,
+          "name": "Dukhān",
+          "latitude": 25.42485,
+          "longitude": 50.78227,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "QA-WA",
+      "name": "Al Wakrah",
+      "stateCode": "WA",
+      "latitude": 25.1659314,
+      "longitude": 51.5975524,
+      "type": "municipality",
+      "translations": [],
+      "cities": [
+        {
+          "id": 89859,
+          "name": "Al Wakrah",
+          "latitude": 25.17151,
+          "longitude": 51.60337,
+          "translations": []
+        },
+        {
+          "id": 89860,
+          "name": "Al Wukayr",
+          "latitude": 25.15107,
+          "longitude": 51.53718,
+          "translations": []
+        },
+        {
+          "id": 89868,
+          "name": "Musay‘īd",
+          "latitude": 24.99226,
+          "longitude": 51.55067,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "QA-MS",
+      "name": "Madinat ash Shamal",
+      "stateCode": "MS",
+      "latitude": 26.1182743,
+      "longitude": 51.2157265,
+      "type": "municipality",
+      "translations": [],
+      "cities": [
+        {
+          "id": 89862,
+          "name": "Ar Ruways",
+          "latitude": 26.13978,
+          "longitude": 51.21493,
+          "translations": []
+        },
+        {
+          "id": 89866,
+          "name": "Fuwayriţ",
+          "latitude": 26.02565,
+          "longitude": 51.36971,
+          "translations": []
+        },
+        {
+          "id": 89867,
+          "name": "Madīnat ash Shamāl",
+          "latitude": 26.12933,
+          "longitude": 51.2009,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "QA-DA",
+      "name": "Doha",
+      "stateCode": "DA",
+      "latitude": 25.2854473,
+      "longitude": 51.5310398,
+      "type": "municipality",
+      "translations": [],
+      "cities": [
+        {
+          "id": 89864,
+          "name": "Doha",
+          "latitude": 25.28545,
+          "longitude": 51.53096,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "QA-ZA",
+      "name": "Al Daayen",
+      "stateCode": "ZA",
+      "latitude": 25.5784559,
+      "longitude": 51.4821387,
+      "type": "municipality",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "QA-KH",
+      "name": "Al Khor",
+      "stateCode": "KH",
+      "latitude": 25.6804078,
+      "longitude": 51.4968502,
+      "type": "municipality",
+      "translations": [],
+      "cities": [
+        {
+          "id": 89856,
+          "name": "Al Ghuwayrīyah",
+          "latitude": 25.82882,
+          "longitude": 51.24567,
+          "translations": []
+        },
+        {
+          "id": 89858,
+          "name": "Al Khawr",
+          "latitude": 25.68389,
+          "longitude": 51.50583,
+          "translations": []
+        }
+      ]
+    },
+    {
+      "id": "QA-US",
+      "name": "Umm Salal",
+      "stateCode": "US",
+      "latitude": 25.4875242,
+      "longitude": 51.396568,
+      "type": "municipality",
+      "translations": [],
+      "cities": [
+        {
+          "id": 89870,
+          "name": "Umm Şalāl Muḩammad",
+          "latitude": 25.41524,
+          "longitude": 51.40647,
+          "translations": []
+        }
+      ]
+    }
+  ]
+}

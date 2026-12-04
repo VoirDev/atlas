@@ -1,0 +1,60 @@
+// Klib ABI Dump
+// Targets: [iosArm64, iosSimulatorArm64, js, wasmJs]
+// Rendering settings:
+// - Signature version: 2
+// - Show manifest properties: true
+// - Show declarations: true
+
+// Library unique name: <dev.voir.atlas:atlas-currencies>
+final class dev.voir.atlas.currencies/Currency { // dev.voir.atlas.currencies/Currency|null[0]
+    final val code // dev.voir.atlas.currencies/Currency.code|{}code[0]
+        final fun <get-code>(): dev.voir.atlas/CurrencyCode // dev.voir.atlas.currencies/Currency.code.<get-code>|<get-code>(){}[0]
+    final val decimalDigits // dev.voir.atlas.currencies/Currency.decimalDigits|{}decimalDigits[0]
+        final fun <get-decimalDigits>(): kotlin/Int // dev.voir.atlas.currencies/Currency.decimalDigits.<get-decimalDigits>|<get-decimalDigits>(){}[0]
+    final val flagId // dev.voir.atlas.currencies/Currency.flagId|{}flagId[0]
+        final fun <get-flagId>(): dev.voir.atlas/FlagId // dev.voir.atlas.currencies/Currency.flagId.<get-flagId>|<get-flagId>(){}[0]
+    final val introducedDate // dev.voir.atlas.currencies/Currency.introducedDate|{}introducedDate[0]
+        final fun <get-introducedDate>(): kotlinx.datetime/LocalDate? // dev.voir.atlas.currencies/Currency.introducedDate.<get-introducedDate>|<get-introducedDate>(){}[0]
+    final val isObsolete // dev.voir.atlas.currencies/Currency.isObsolete|{}isObsolete[0]
+        final fun <get-isObsolete>(): kotlin/Boolean // dev.voir.atlas.currencies/Currency.isObsolete.<get-isObsolete>|<get-isObsolete>(){}[0]
+    final val name // dev.voir.atlas.currencies/Currency.name|{}name[0]
+        final fun <get-name>(): dev.voir.atlas/LocalizedName // dev.voir.atlas.currencies/Currency.name.<get-name>|<get-name>(){}[0]
+    final val nativeName // dev.voir.atlas.currencies/Currency.nativeName|{}nativeName[0]
+        final fun <get-nativeName>(): kotlin/String // dev.voir.atlas.currencies/Currency.nativeName.<get-nativeName>|<get-nativeName>(){}[0]
+    final val numericCode // dev.voir.atlas.currencies/Currency.numericCode|{}numericCode[0]
+        final fun <get-numericCode>(): kotlin/String // dev.voir.atlas.currencies/Currency.numericCode.<get-numericCode>|<get-numericCode>(){}[0]
+    final val obsoleteAt // dev.voir.atlas.currencies/Currency.obsoleteAt|{}obsoleteAt[0]
+        final fun <get-obsoleteAt>(): kotlinx.datetime/LocalDate? // dev.voir.atlas.currencies/Currency.obsoleteAt.<get-obsoleteAt>|<get-obsoleteAt>(){}[0]
+    final val popularity // dev.voir.atlas.currencies/Currency.popularity|{}popularity[0]
+        final fun <get-popularity>(): kotlin/Int // dev.voir.atlas.currencies/Currency.popularity.<get-popularity>|<get-popularity>(){}[0]
+    final val replacedBy // dev.voir.atlas.currencies/Currency.replacedBy|{}replacedBy[0]
+        final fun <get-replacedBy>(): dev.voir.atlas/CurrencyCode? // dev.voir.atlas.currencies/Currency.replacedBy.<get-replacedBy>|<get-replacedBy>(){}[0]
+    final val symbol // dev.voir.atlas.currencies/Currency.symbol|{}symbol[0]
+        final fun <get-symbol>(): kotlin/String // dev.voir.atlas.currencies/Currency.symbol.<get-symbol>|<get-symbol>(){}[0]
+    final val year // dev.voir.atlas.currencies/Currency.year|{}year[0]
+        final fun <get-year>(): kotlin/Int? // dev.voir.atlas.currencies/Currency.year.<get-year>|<get-year>(){}[0]
+
+    final fun toString(): kotlin/String // dev.voir.atlas.currencies/Currency.toString|toString(){}[0]
+}
+
+final class dev.voir.atlas.currencies/CurrencyCatalog { // dev.voir.atlas.currencies/CurrencyCatalog|null[0]
+    final val all // dev.voir.atlas.currencies/CurrencyCatalog.all|{}all[0]
+        final fun <get-all>(): kotlin.collections/List<dev.voir.atlas.currencies/Currency> // dev.voir.atlas.currencies/CurrencyCatalog.all.<get-all>|<get-all>(){}[0]
+
+    final fun get(dev.voir.atlas/CurrencyCode): dev.voir.atlas.currencies/Currency? // dev.voir.atlas.currencies/CurrencyCatalog.get|get(dev.voir.atlas.CurrencyCode){}[0]
+    final fun get(kotlin/String): dev.voir.atlas.currencies/Currency? // dev.voir.atlas.currencies/CurrencyCatalog.get|get(kotlin.String){}[0]
+    final fun search(kotlin/String, kotlin/Int? = ...): kotlin.collections/List<dev.voir.atlas.currencies/Currency> // dev.voir.atlas.currencies/CurrencyCatalog.search|search(kotlin.String;kotlin.Int?){}[0]
+    final fun sortedByName(kotlin/String? = ...): kotlin.collections/List<dev.voir.atlas.currencies/Currency> // dev.voir.atlas.currencies/CurrencyCatalog.sortedByName|sortedByName(kotlin.String?){}[0]
+}
+
+final object dev.voir.atlas.currencies/Currencies : dev.voir.atlas/Dataset<dev.voir.atlas.currencies/CurrencyCatalog>, dev.voir.atlas/DatasetInstallation<dev.voir.atlas.currencies/CurrencyCatalog> { // dev.voir.atlas.currencies/Currencies|null[0]
+    final val dataset // dev.voir.atlas.currencies/Currencies.dataset|{}dataset[0]
+        final fun <get-dataset>(): dev.voir.atlas/Dataset<dev.voir.atlas.currencies/CurrencyCatalog> // dev.voir.atlas.currencies/Currencies.dataset.<get-dataset>|<get-dataset>(){}[0]
+    final val name // dev.voir.atlas.currencies/Currencies.name|{}name[0]
+        final fun <get-name>(): kotlin/String // dev.voir.atlas.currencies/Currencies.name.<get-name>|<get-name>(){}[0]
+
+    final fun load(dev.voir.atlas/DatasetContext): dev.voir.atlas.currencies/CurrencyCatalog // dev.voir.atlas.currencies/Currencies.load|load(dev.voir.atlas.DatasetContext){}[0]
+}
+
+final val dev.voir.atlas.currencies/currencies // dev.voir.atlas.currencies/currencies|@dev.voir.atlas.Atlas{}currencies[0]
+    final fun (dev.voir.atlas/Atlas).<get-currencies>(): dev.voir.atlas.currencies/CurrencyCatalog // dev.voir.atlas.currencies/currencies.<get-currencies>|<get-currencies>@dev.voir.atlas.Atlas(){}[0]

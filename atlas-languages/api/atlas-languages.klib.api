@@ -1,0 +1,42 @@
+// Klib ABI Dump
+// Targets: [iosArm64, iosSimulatorArm64, js, wasmJs]
+// Rendering settings:
+// - Signature version: 2
+// - Show manifest properties: true
+// - Show declarations: true
+
+// Library unique name: <dev.voir.atlas:atlas-languages>
+final class dev.voir.atlas.languages/Language { // dev.voir.atlas.languages/Language|null[0]
+    final val code // dev.voir.atlas.languages/Language.code|{}code[0]
+        final fun <get-code>(): dev.voir.atlas/LanguageCode // dev.voir.atlas.languages/Language.code.<get-code>|<get-code>(){}[0]
+    final val flagId // dev.voir.atlas.languages/Language.flagId|{}flagId[0]
+        final fun <get-flagId>(): dev.voir.atlas/FlagId? // dev.voir.atlas.languages/Language.flagId.<get-flagId>|<get-flagId>(){}[0]
+    final val name // dev.voir.atlas.languages/Language.name|{}name[0]
+        final fun <get-name>(): dev.voir.atlas/LocalizedName // dev.voir.atlas.languages/Language.name.<get-name>|<get-name>(){}[0]
+    final val nativeName // dev.voir.atlas.languages/Language.nativeName|{}nativeName[0]
+        final fun <get-nativeName>(): kotlin/String // dev.voir.atlas.languages/Language.nativeName.<get-nativeName>|<get-nativeName>(){}[0]
+
+    final fun toString(): kotlin/String // dev.voir.atlas.languages/Language.toString|toString(){}[0]
+}
+
+final class dev.voir.atlas.languages/LanguageCatalog { // dev.voir.atlas.languages/LanguageCatalog|null[0]
+    final val all // dev.voir.atlas.languages/LanguageCatalog.all|{}all[0]
+        final fun <get-all>(): kotlin.collections/List<dev.voir.atlas.languages/Language> // dev.voir.atlas.languages/LanguageCatalog.all.<get-all>|<get-all>(){}[0]
+
+    final fun get(dev.voir.atlas/LanguageCode): dev.voir.atlas.languages/Language? // dev.voir.atlas.languages/LanguageCatalog.get|get(dev.voir.atlas.LanguageCode){}[0]
+    final fun get(kotlin/String): dev.voir.atlas.languages/Language? // dev.voir.atlas.languages/LanguageCatalog.get|get(kotlin.String){}[0]
+    final fun search(kotlin/String, kotlin/Int? = ...): kotlin.collections/List<dev.voir.atlas.languages/Language> // dev.voir.atlas.languages/LanguageCatalog.search|search(kotlin.String;kotlin.Int?){}[0]
+    final fun sortedByName(kotlin/String? = ...): kotlin.collections/List<dev.voir.atlas.languages/Language> // dev.voir.atlas.languages/LanguageCatalog.sortedByName|sortedByName(kotlin.String?){}[0]
+}
+
+final object dev.voir.atlas.languages/Languages : dev.voir.atlas/Dataset<dev.voir.atlas.languages/LanguageCatalog>, dev.voir.atlas/DatasetInstallation<dev.voir.atlas.languages/LanguageCatalog> { // dev.voir.atlas.languages/Languages|null[0]
+    final val dataset // dev.voir.atlas.languages/Languages.dataset|{}dataset[0]
+        final fun <get-dataset>(): dev.voir.atlas/Dataset<dev.voir.atlas.languages/LanguageCatalog> // dev.voir.atlas.languages/Languages.dataset.<get-dataset>|<get-dataset>(){}[0]
+    final val name // dev.voir.atlas.languages/Languages.name|{}name[0]
+        final fun <get-name>(): kotlin/String // dev.voir.atlas.languages/Languages.name.<get-name>|<get-name>(){}[0]
+
+    final fun load(dev.voir.atlas/DatasetContext): dev.voir.atlas.languages/LanguageCatalog // dev.voir.atlas.languages/Languages.load|load(dev.voir.atlas.DatasetContext){}[0]
+}
+
+final val dev.voir.atlas.languages/languages // dev.voir.atlas.languages/languages|@dev.voir.atlas.Atlas{}languages[0]
+    final fun (dev.voir.atlas/Atlas).<get-languages>(): dev.voir.atlas.languages/LanguageCatalog // dev.voir.atlas.languages/languages.<get-languages>|<get-languages>@dev.voir.atlas.Atlas(){}[0]

@@ -1,0 +1,157 @@
+{
+  "id": "MC",
+  "name": "Monaco",
+  "aliases": [
+    "Principality of Monaco"
+  ],
+  "nativeName": "Monaco",
+  "iso3": "MCO",
+  "numericCode": "492",
+  "phoneCode": "377",
+  "tld": ".mc",
+  "latitude": 43.73333333,
+  "longitude": 7.4,
+  "flagId": "mc",
+  "regionId": "europe",
+  "subregionId": "western-europe",
+  "currencyIds": [
+    "EUR"
+  ],
+  "timezoneIds": [
+    "Europe/Monaco"
+  ],
+  "officialLanguageIds": [
+    "fr"
+  ],
+  "otherLanguageIds": [
+    "it"
+  ],
+  "translations": [
+    {
+      "locale": "ko",
+      "name": "모나코"
+    },
+    {
+      "locale": "pt-BR",
+      "name": "Mônaco",
+      "aliases": [
+        "Principado de Mônaco"
+      ]
+    },
+    {
+      "locale": "pt",
+      "name": "Mónaco",
+      "aliases": [
+        "Principado do Mónaco"
+      ]
+    },
+    {
+      "locale": "nl",
+      "name": "Monaco",
+      "aliases": [
+        "Vorstendom Monaco"
+      ]
+    },
+    {
+      "locale": "hr",
+      "name": "Monako"
+    },
+    {
+      "locale": "fa",
+      "name": "موناکو"
+    },
+    {
+      "locale": "de",
+      "name": "Monaco",
+      "aliases": [
+        "Fürstentum Monaco"
+      ]
+    },
+    {
+      "locale": "es",
+      "name": "Mónaco",
+      "aliases": [
+        "Principado de Mónaco"
+      ]
+    },
+    {
+      "locale": "fr",
+      "name": "Monaco",
+      "aliases": [
+        "Principauté de Monaco"
+      ]
+    },
+    {
+      "locale": "ja",
+      "name": "モナコ",
+      "aliases": [
+        "モナコ公国"
+      ]
+    },
+    {
+      "locale": "it",
+      "name": "Principato di Monaco",
+      "aliases": [
+        "Monaco"
+      ]
+    },
+    {
+      "locale": "zh-CN",
+      "name": "摩纳哥"
+    },
+    {
+      "locale": "tr",
+      "name": "Monako",
+      "aliases": [
+        "Monako Prensliği"
+      ]
+    },
+    {
+      "locale": "ru",
+      "name": "Монако",
+      "aliases": [
+        "Княжество Монако"
+      ]
+    },
+    {
+      "locale": "uk",
+      "name": "Монако"
+    },
+    {
+      "locale": "pl",
+      "name": "Monako"
+    }
+  ],
+  "states": [
+    {
+      "id": "MC-CL",
+      "name": "La Colle",
+      "stateCode": "CL",
+      "latitude": 43.7327465,
+      "longitude": 7.4137276,
+      "type": "quarter",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "MC-CO",
+      "name": "La Condamine",
+      "stateCode": "CO",
+      "latitude": 43.7350665,
+      "longitude": 7.419906,
+      "type": "quarter",
+      "translations": [],
+      "cities": []
+    },
+    {
+      "id": "MC-MG",
+      "name": "Moneghetti",
+      "stateCode": "MG",
+      "latitude": 43.7364927,
+      "longitude": 7.4153383,
+      "type": "quarter",
+      "translations": [],
+      "cities": []
+    }
+  ]
+}
