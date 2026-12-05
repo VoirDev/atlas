@@ -39,5 +39,11 @@ if [ "${#present[@]}" -gt 0 ]; then
   fail "Only some artifacts of $version are published (${present[*]}); see docs/releasing.md."
 fi
 
+# GitHub Packages takes about a second per request, and each publication is some 25 requests
+# (every file with its checksums). The build runs first with the runner's worker limit; the upload
+# then runs on its own, with only network-bound tasks left, so it can run many at once.
+echo "==> Build"
+./gradlew publishAllPublicationsToLocalReleaseRepository --no-daemon
+
 echo "==> Publish"
-./gradlew publishAllPublicationsToGitHubPackagesRepository --no-daemon
+./gradlew publishAllPublicationsToGitHubPackagesRepository --no-daemon --max-workers=8
