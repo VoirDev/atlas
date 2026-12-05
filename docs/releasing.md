@@ -42,11 +42,18 @@ artifacts:
 
 ## One-time setup
 
-- A ruleset on `main` requires `Verify / Build and check whole repository` and up-to-date
-  branches.
-- Workflow permissions allow `GITHUB_TOKEN` to write packages and contents; Publish Release grants
-  them per job.
-- A tag ruleset restricts creating `v*` tags to maintainers.
+- Repository admins are the maintainers. Two rulesets let only them change `main` and release
+  tags; everyone else works through pull requests:
+
+  | Ruleset | Applies to | Rules | Bypass |
+  | --- | --- | --- | --- |
+  | Protect main | The default branch | No deletion or force push. Changes go through a pull request with one approval from someone with write access, given after the last push; stale approvals are dismissed and review threads must be resolved. Squash merges only. `Build and check whole repository` must pass on a branch that is up to date | Repository admins |
+  | Protect release tags | `refs/tags/v*` | No creating, moving or deleting | Repository admins |
+
+- Workflows of pull requests from outside contributors wait for a maintainer's approval before
+  they run.
+- `GITHUB_TOKEN` is read-only by default and cannot approve pull requests; Publish Release grants
+  each job the `contents` or `packages` write access it needs.
 - The hosted images live in an R2 bucket served at `https://atlas-assets.voir.dev`. Publish Release
   uploads to it with an R2 API token that has Object Read & Write on that bucket only:
 
